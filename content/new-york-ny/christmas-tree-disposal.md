@@ -1,16 +1,16 @@
 ---
 title: "Christmas Tree Pickup and Drop-Off in NYC"
-description: "Christmas tree pickup in New York City: DSNY takes bare trees every week on your recycling day. Mulchfest status for 2026-27, prep rules and local haulers."
-verified: 2026-11-16
+description: "Christmas tree pickup in NYC: DSNY takes bare trees weekly on your recycling day. Mulchfest runs December 26, 2026-January 10, 2027. Prep rules, local haulers."
+verified: 2026-12-01
 short: "Christmas Tree Disposal"
 parent_city: new-york-ny
 exclude_partners: ["Habitat NYC and Westchester ReStore"]
 ---
 # Christmas Tree Pickup and Drop-Off in New York City (2026-27)
 
-**Quick answer:** Set a bare real tree at the curb on your weekly recycling and compost day and the Department of Sanitation (DSNY) collects it for free, in any week of the year. If you can't carry it down yourself, call one of the local junk removal companies below. NYC Parks has not posted its 2026-27 Mulchfest drop-off dates yet.
+**Quick answer:** Set a bare real tree at the curb on your weekly recycling and compost day and the Department of Sanitation (DSNY) collects it for free, in any week of the year. If you can't carry it down yourself, call one of the local junk removal companies below. NYC Parks' Mulchfest takes trees at park sites from December 26, 2026, through January 10, 2027.
 
-*Last verified November 16, 2026, against official New York City pages, linked in each section below.*
+*Last verified December 1, 2026, against official New York City pages, linked in each section below.*
 
 ## Free: DSNY Curbside Collection {#curbside}
 
@@ -22,9 +22,10 @@ exclude_partners: ["Habitat NYC and Westchester ReStore"]
 
 ## Drop It Off Yourself: NYC Parks Mulchfest {#mulchfest}
 
-**2026-27 dates: not published.** On November 16, 2026, the official Mulchfest page still showed last season. ([NYC Parks: Mulchfest](https://www.nyc.gov/mulchfest))
+**2026-27 dates: published.** NYC Parks' Mulchfest runs from December 26, 2026, through January 10, 2027. Drop off your tree at any Mulchfest location during park hours, with sites in all five boroughs listed on the official page. ([NYC Parks: Mulchfest](https://www.nyc.gov/mulchfest), checked December 1, 2026)
 
-Last season (2025-26), NYC Parks took trees from December 26, 2025, through January 11, 2026, during park hours at sites in all five boroughs. On Chipping Weekend, January 10 and 11, 2026, from 10 a.m. to 2 p.m., chipping sites handed out free bags of mulch. Parks asked people to remove all lights, ornaments and netting first.
+- **Chipping Weekend:** Saturday, January 9, and Sunday, January 10, 2027, from 10 a.m. to 2 p.m. Chipping sites chip your tree and give you a bag of mulch to take home.
+- **Prep:** remove all lights, ornaments and netting before you bring the tree.
 
 **The catch:** you have to get the tree to a park site, and the window lasts about two weeks.
 
@@ -34,7 +35,7 @@ Last season (2025-26), NYC Parks took trees from December 26, 2025, through Janu
 |---|---|---|---|
 | Local junk removal company | Ask for a quote (we don't post prices) | When the company can book you | They carry it out for you |
 | DSNY curbside compost | Free | Weekly, on your recycling day | Carry it to the curb bare and unbagged |
-| Mulchfest drop-off | Free | 2026-27 dates not yet posted | Get it to a park site |
+| Mulchfest drop-off | Free | December 26, 2026-January 10, 2027, during park hours | Get it to a park site |
 
 ## Artificial Trees {#artificial}
 
@@ -60,7 +61,7 @@ No. DSNY only composts trees and wreaths that are unwrapped and have nothing att
 
 ### When is Mulchfest 2026-27?
 
-NYC Parks had not announced it when we checked on November 16, 2026. Last season ran from December 26 to January 11.
+From December 26, 2026, through January 10, 2027, with Chipping Weekend on January 9 and 10, 2027, from 10 a.m. to 2 p.m. (NYC Parks, checked December 1, 2026).
 
 ### Who can take a Christmas tree out of my apartment?
 

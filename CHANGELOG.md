@@ -1,3 +1,19 @@
+## 12/01/2026 (Christmas tree early-December recheck, run late after the 11/30-12/01 operations pause)
+
+- Rechecked the 33-city early-December list plus Albuquerque, Mesa, Phoenix and Tucson on official pages, December 1, 2026 (Sydney). Updated only where a new official fact was posted:
+  - /austin-tx/: Zilker Park drop-off Sunday, January 3, 2027, 10 a.m.-4 p.m.; Hornsby Bend now listed by the City under drop-off locations with varying fees (no longer "free").
+  - /colorado-springs-co/: 2026-27 TreeCycle posted: six El Paso County sites January 2-3 and 9-10, 9:30 a.m.-4 p.m.; Rocky Top Resources December 28-January 30; $5 suggested minimum donation (costreecycle.org).
+  - /new-york-ny/ and /new-york-ny/christmas-tree-disposal/: Mulchfest December 26, 2026-January 10, 2027; Chipping Weekend January 9-10, 10 a.m.-2 p.m.
+  - /raleigh-nc/: City curbside December 29, 2026-February 1, 2027; Wake County drop-off December 26, 2026-January 31, 2027 (sites and hours listed).
+  - /san-diego-ca/: drop-off December 26, 2026-January 16, 2027, at 16 sites (all listed; Chollas Lake back on the list).
+  - /san-francisco-ca/: Recology curbside January 4-15, 2027.
+  - /portland-or/: Metro per-tree charge for whole trees in Portland now $5.60 (was $5.45); flocked/artificial trees go as garbage (call hauler for a cost estimate).
+  - /louisville-ky/: Seasonal Programs page now loads: free tree drop-off locations open after Christmas until mid-January (2026-27 sites not listed); curbside yard waste through January 15, 2027, then winter pause to March 22.
+  - /cambridge-somerville-ma/ and its tree page: Cambridge standing rule (Yard Waste Pick Up page): trees collected curbside on your collection day during the first two weeks of January; exact 2026-27 dates still not posted.
+  - Hub rows and intro updated to match; verified 2026-12-01.
+- Still no 2026-27 dates on official pages: Baltimore, Dallas, Denver, Detroit, Houston, Indianapolis, Los Angeles, Memphis, Nashville, Philadelphia, San Antonio, Seattle, Washington DC, Sacramento (Claw/events), Oklahoma City (park mulch), Omaha (Wasteline sites), Cambridge (exact dates), El Paso, Fort Worth, Kansas City, Miami.
+- Consistency check 95 pages 0 problems; mobile check 95 pages x 5 widths 0 FAIL 0 WARN.
+
 ## 11/26/2026 (Daytime SEO slot: five page-2 pushes and the first item × city page, from Anne's 11/26 weekly check)
 
 - /oklahoma-city-ok/ (site 3ce1af4, title refined in the follow-up commit): title "Junk Disposal in Oklahoma City, OK" -> "Oklahoma City Bulk Trash & Bulky Waste Pickup"; new description, H1 ("Oklahoma City Bulky Waste and Bulk Trash Pickup (OKC Big Trash Guide)") and answer-first intro built on the Search Console queries "city of oklahoma city bulk trash", "big trash okc", "oklahoma city bulk item pickup", "mattress disposal okc"; 7-question FAQ (FAQPage JSON-LD). Facts rechecked on okc.gov Bulky Waste and Utilities Rates & Fees ($29.88 bundled fee and $15.32 excess bulky fee from November 2026).

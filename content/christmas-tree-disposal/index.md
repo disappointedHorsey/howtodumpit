@@ -1,14 +1,14 @@
 ---
 title: "Christmas Tree Disposal by City: Curbside Pickup, Drop-Off and Treecycling"
 description: "How to get rid of a real Christmas tree in each city we cover: official curbside collection, drop-off and mulching sites, and prep rules, with dates cited to city or utility pages. Where 2026-27 dates are not posted yet, we show the latest published season and say so."
-verified: 2026-11-10
+verified: 2026-12-01
 short: "Christmas Trees"
 ---
 # Christmas Tree Disposal by City
 
 After the holidays, most US cities will take a real Christmas tree for a few weeks and turn it into mulch or compost. The details are local: some cities collect at the curb on your regular day, some open drop-off corrals in parks, and some only take a tree if it is cut to fit an organics cart. A few cities have already posted 2026-27 dates. Many have not, and for those we show the latest published season and label it clearly.
 
-This page was checked on November 10, 2026. Rules, hours, sites and fees change. Confirm on the official page linked in your city's section before you set a tree out or drive anywhere.
+This page was first checked on November 10, 2026, and the cities that had no 2026-27 dates were rechecked on December 1, 2026. Rules, hours, sites and fees change. Confirm on the official page linked in your city's section before you set a tree out or drive anywhere.
 
 ## Your Options
 
@@ -30,20 +30,20 @@ These are the rules that show up again and again on official pages. Your city ma
 
 ## City Guides
 
-Each row links to that city's own Christmas tree page where we have one (new pages are being added city by city through December 10, 2026), or otherwise to the Christmas tree section of the city's junk disposal guide. "2026-27 dates published" means the official page already names this coming season. "Standing official rule" means the current official page describes an ongoing collection method (for example weekly compost or a green cart) that does not depend on a missing calendar. "Last season only" means the official page still describes 2025-26 dates, and 2026-27 dates were not posted as of November 10, 2026. We will recheck those cities in early December.
+Each row links to that city's own Christmas tree page where we have one (new pages are being added city by city through December 10, 2026), or otherwise to the Christmas tree section of the city's junk disposal guide. "2026-27 dates published" means the official page already names this coming season. "Standing official rule" means the current official page describes an ongoing collection method (for example weekly compost or a green cart) that does not depend on a missing calendar. "Last season only" means the official page still describes 2025-26 dates, and 2026-27 dates were not posted when we last checked (December 1, 2026, unless the row gives another date). We will check those cities again in mid-December.
 
 | City | 2026-27 Status | What We Verified |
 |---|---|---|
 | [Albuquerque, NM](/albuquerque-nm/#christmas-trees) | 2026-27 dates published | Drop-off December 28, 2026-January 10, 2027, 8 a.m.-4:30 p.m., at three sites |
 | [Atlanta, GA](/atlanta-ga/#christmas-trees) | Standing official rule | Yard trimmings collection; discarded Christmas trees are on the official accepted list |
-| [Austin, TX](/austin-tx/#christmas-trees) | Standing official rule; Zilker 2026 dates not yet published | Curbside composting day starting December 26; Zilker Park 2026 dates to be announced |
+| [Austin, TX](/austin-tx/#christmas-trees) | Standing official rule; Zilker 2026-27 date published (checked December 1, 2026) | Curbside composting day starting December 26; Zilker Park drop-off Sunday, January 3, 2027, 10 a.m.-4 p.m. |
 | [Baltimore, MD](/baltimore-md/christmas-tree-disposal/) | Last season only (rechecked November 16, 2026) | Last season: Sisson Street mulching and weekly trash collection through February 7, 2026; Christmas 2026 make-up day for Friday routes is Saturday, December 26 |
 | [Boise, ID](/boise-id/#christmas-trees) | Standing cart option; 2026-27 landfill dates not published (checked November 25, 2026) | Cut to fit the City compost cart; last season free whole-tree drop-off at the Ada County Landfill December 26, 2025-January 10, 2026 |
 | [Boston, MA](/boston-ma/#christmas-trees) | Standing official rule | Curbside on your normal trash day during the two weeks after Christmas |
-| [Cambridge and Somerville, MA](/cambridge-somerville-ma/christmas-tree-disposal/) | Somerville standing January rule; Cambridge last season only (rechecked November 16, 2026) | Somerville: regular trash day through January; Cambridge last season: January 2-14, 2026, then the Recycle Center through January 31, 2026 |
+| [Cambridge and Somerville, MA](/cambridge-somerville-ma/christmas-tree-disposal/) | Somerville standing January rule; Cambridge standing two-week January rule, exact 2026-27 dates not published (checked December 1, 2026) | Somerville: regular trash day through January; Cambridge: collection day during the first two weeks of January (last season January 2-14, 2026, then the Recycle Center through January 31, 2026) |
 | [Charlotte, NC](/charlotte-nc/christmas-tree-disposal/) | Standing official rule; 2026-27 start date not published (rechecked November 17, 2026) | Single-family: yard waste on your regular collection day (last season from January 5, 2026); multifamily: scheduled bulky collection; Christmas 2026: Friday routes collected Saturday, December 26 |
 | [Chicago, IL](/chicago-il/christmas-tree-disposal/) | 2026-27 dates published (checked November 19, 2026) | Drop-off at 27 park corrals January 9-23, 2027, 7 a.m.-11 p.m.; free mulch at six sites from January 12; Christmas Day 2026: no trash service |
-| [Colorado Springs, CO](/colorado-springs-co/#christmas-trees) | Last season only | Last season: TreeCycle drop-off January 3-4 and 10-11, 2026, plus Rocky Top Resources through January 31, 2026 |
+| [Colorado Springs, CO](/colorado-springs-co/#christmas-trees) | 2026-27 dates published (checked December 1, 2026) | TreeCycle drop-off at six sites January 2-3 and 9-10, 2027, 9:30 a.m.-4 p.m.; Rocky Top Resources December 28-January 30 |
 | [Columbus, OH](/columbus-oh/christmas-tree-disposal/) | Standing official rule (rechecked November 25, 2026) | Biweekly yard-waste collection; cut trees taller than 8 feet in half; SWACO Jackson Pike center takes live trees; Christmas 2026: Friday yard waste collected Saturday |
 | [Dallas, TX](/dallas-tx/#christmas-trees) | Last season only | Last season: drop-off December 26, 2025-January 24, 2026, at the landfill and transfer stations |
 | [Denver, CO](/denver-co/#christmas-trees) | Last season only | Last season: Treecycle drop-off December 29, 2025-January 30, 2026; also large-item pickup (not mulched) |
@@ -59,24 +59,24 @@ Each row links to that city's own Christmas tree page where we have one (new pag
 | [Las Vegas, NV](/las-vegas-nv/christmas-tree-disposal/) | Standing official seasonal window (rechecked November 25, 2026) | Valley drop-off each year December 26-January 15, at 30-plus sites (Springs Preserve and the Christmas Tree Recycling Committee); flocked trees not accepted |
 | [Lincoln, NE](/lincoln-ne/#christmas-trees) | Standing official seasonal window; 2026-27 sites not published (checked November 25, 2026) | City drop-off sites from Christmas Day to mid-January; last season December 25, 2025-January 19, 2026, at six parks |
 | [Los Angeles, CA](/los-angeles-ca/christmas-tree-disposal/) | Last season only; 2026-27 not published (rechecked November 18, 2026) | Last season: curbside on trash day through January 31, 2026, plus park, fire station and Lopez Canyon drop-off; Christmas 2026: Friday routes collected Saturday, December 26 |
-| [Louisville, KY](/louisville-ky/#christmas-trees) | Official page could not be verified this check | LouisvilleKY.gov Seasonal Programs page did not load; confirm with Metro 311 |
+| [Louisville, KY](/louisville-ky/#christmas-trees) | Standing seasonal window; 2026-27 sites not published (checked December 1, 2026) | Free drop-off locations open after Christmas until mid-January; confirm sites with Metro 311 |
 | [Madison, WI](/madison-wi/#christmas-trees) | Last season only; 2026-27 not published (checked November 25, 2026) | Last season: two City curbside rounds (set out by January 5 and January 20, 2026); trees also taken at Streets drop-off sites |
 | [Memphis, TN](/memphis-tn/#christmas-trees) | Last season only | Last season: City curbside with trash, plus Shelby County drop-off December 26, 2025-January 16, 2026 |
 | [Mesa, AZ](/mesa-az/#christmas-trees) | 2026-27 dates published | Drop-off December 26, 2026-January 18, 2027, 24 hours, at five sites; small trees may go in the green barrel |
 | [Miami, FL](/miami-fl/#christmas-trees) | No dedicated City of Miami tree program found | City of Miami has no dedicated tree page; Miami-Dade's program is only for County-serviced homes |
 | [Milwaukee, WI](/milwaukee-wi/#christmas-trees) | Standing official seasonal window | Special curbside collection December 26-January 31 by request, or a Drop Off Center |
 | [Nashville, TN](/nashville-tn/christmas-tree-disposal/) | Last season only (rechecked November 17, 2026); 2026-27 brush dates published | Last season: drop-off December 26, 2025-February 13, 2026, at 14 sites; brush crew may also collect on its regular schedule; Christmas 2026: Friday routes collected Monday, December 28 |
-| [New York City, NY](/new-york-ny/christmas-tree-disposal/) | Standing official rule | Weekly curbside compost on your recycling day |
+| [New York City, NY](/new-york-ny/christmas-tree-disposal/) | Standing official rule; Mulchfest 2026-27 dates published (checked December 1, 2026) | Weekly curbside compost on your recycling day; Mulchfest park drop-off December 26, 2026-January 10, 2027 |
 | [Oklahoma City, OK](/oklahoma-city-ok/christmas-tree-disposal/) | Standing bulky-waste rule; last-season park mulch dates | Monthly bulky waste (standing); last season also free park drop-off December 26, 2025-January 15, 2026 |
 | [Omaha, NE](/omaha-ne/#christmas-trees) | Standing cart option; last-season drop-off dates | Cut to fit the black-lid waste cart anytime; last season's drop-off sites closed January 9, 2026 |
 | [Philadelphia, PA](/philadelphia-pa/christmas-tree-disposal/) | Last season only; 2026-27 not published (rechecked November 25, 2026) | Last season: recycling drop-off January 5-17, 2026; curbside trees taken as trash; sanitation convenience centers take trees Monday-Saturday |
 | [Phoenix, AZ](/phoenix-az/christmas-tree-disposal/) | 2026-27 dates published (rechecked November 25, 2026) | Drop-off December 28, 2026-January 11, 2027, at 14 City parks and two transfer stations; Christmas 2026: Friday routes collected Saturday, December 26 |
 | [Portland, OR](/portland-or/#christmas-trees) | Standing official rule | Green compost cart, or a whole tree next to the cart for a published per-tree charge |
-| [Raleigh, NC](/raleigh-nc/#christmas-trees) | Last season only | Last season: City curbside December 26, 2025-February 1, 2026; Wake County drop-off through January 31, 2026 |
+| [Raleigh, NC](/raleigh-nc/#christmas-trees) | 2026-27 dates published (checked December 1, 2026) | City curbside December 29, 2026-February 1, 2027; Wake County drop-off December 26, 2026-January 31, 2027 |
 | [Sacramento, CA](/sacramento-ca/#christmas-trees) | Standing organics-cart rule; last-season Claw and drop-off dates | Cut to fit the organics cart (standing); last season's Claw pickup ended February 1, 2026 |
 | [San Antonio, TX](/san-antonio-tx/christmas-tree-disposal/) | Last season only; 2026-27 not published (rechecked November 25, 2026) | Last season: drop-off January 3-14, 2026, at four centers; first two weeks of January each year; Christmas 2026: Friday routes collected Saturday, December 26 |
-| [San Diego, CA](/san-diego-ca/#christmas-trees) | Standing official rule; last-season drop-off dates | Green bin on collection day (standing rule); last season also had drop-off December 26, 2025-January 16, 2026 |
-| [San Francisco, CA](/san-francisco-ca/#christmas-trees) | Last season only | Last season: curbside January 2-16, 2026, next to the green compost bin |
+| [San Diego, CA](/san-diego-ca/#christmas-trees) | Standing official rule; 2026-27 drop-off dates published (checked December 1, 2026) | Green bin on collection day; drop-off December 26, 2026-January 16, 2027, at 16 sites |
+| [San Francisco, CA](/san-francisco-ca/#christmas-trees) | 2026-27 dates published (checked December 1, 2026) | Recology curbside January 4-15, 2027, next to the green compost bin |
 | [San Jose, CA](/san-jose-ca/#christmas-trees) | Standing official rule | Regular collection day; cut into 5-foot pieces and set at the curb |
 | [Seattle, WA](/seattle-wa/#christmas-trees) | Last season only | Last season: free curbside or transfer-station drop-off through January 31, 2026 |
 | [St. Paul, MN](/st-paul-mn/#christmas-trees) | Standing official rule (checked November 25, 2026) | City curbside tree collection January 2-15 each year, next to your garbage cart; or free Ramsey County yard waste sites |

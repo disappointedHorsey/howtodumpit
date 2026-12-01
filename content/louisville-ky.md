@@ -56,7 +56,7 @@ Here's how to legally get rid of bulky junk in Louisville, item by item. Every o
 | Fridge / AC (freon) | Not allowed in Large Item Pickup; take up to 4 items to the Waste Reduction Center for free |
 | TV / computer | Not allowed in Large Item Pickup; Waste Reduction Center takes up to 3 electronic items per day free from residents |
 | Paint / chemicals | Oil-based or lead paint and other household chemicals to Haz Bin (free for residents); dried-out latex paint can go in the garbage |
-| Christmas tree | Official 2026-27 dates could not be verified this check; confirm with Metro 311 |
+| Christmas tree | Free drop-off sites open after Christmas until mid-January; 2026-27 sites not yet posted, so confirm with Metro 311 |
 
 ## Mattresses and Box Springs {#mattresses}
 
@@ -108,10 +108,9 @@ Hours: Tuesday to Friday, 8 a.m. to 12 p.m. and 1 p.m. to 4:30 p.m. (closed for 
 **Latex paint:** The city says there is no longer a latex paint recycling program. To get rid of used or opened latex paint, let small amounts dry out with the lid off in a well-ventilated area away from kids and pets, then put the dried can in a tightly sealed plastic bag in your garbage. The metal lid can be recycled. Habitat ReStore at 4044 Taylorsville Road accepts **new, unopened** paint with a complete label only. ([Haz Bin: Paint disposal](https://louisvilleky.gov/government/public-works/services/hazardous-materials-disposal-haz-bin))
 
 ## Christmas Trees {#christmas-trees}
+**Christmas tree short answer:** Louisville Metro's Seasonal Programs page says free Christmas tree drop-off locations open after Christmas and stay open until mid-January. As of December 1, 2026, the page did not yet list 2026-27 sites or exact dates. Call Metro 311 or open [Louisville Public Works: Seasonal Programs](https://louisvilleky.gov/government/public-works/seasonal-programs) before you drive.
 
-**Christmas tree short answer:** We could not verify current Christmas tree dates or drop-off sites on an official LouisvilleKY.gov page during this November 10, 2026 check. The City's Seasonal Programs page did not load for us. Call Metro 311 or open [Louisville Public Works: Seasonal Programs](https://louisvilleky.gov/government/public-works/seasonal-programs) before you set a tree out or drive.
-
-Until that page can be checked and dated, we are not listing last season's hours, sites or fees. Unofficial write-ups are not a substitute for the City's own schedule.
+The same page says curbside yard waste collection continues as usual through Friday, January 15, 2027, then pauses for the winter and resumes Monday, March 22. During the break, residents can drop off yard waste for free at the Waste Reduction Center, 636 Meriwether Avenue. We are not listing last season's tree sites, because the City page does not show them and unofficial write-ups are not a substitute for the City's own schedule.
 
 If you need a tree taken from the house, a junk removal company listed on this page may offer Christmas tree pickup. HowToDumpIt does not haul anything. Other cities are in our [Christmas Tree Disposal](/christmas-tree-disposal/) guide.
 

@@ -125,7 +125,7 @@ A December 24, 2025 DSNY notice says citywide Curbside Composting replaced the o
 
 **Artificial trees:** Separate the metal base and trunk and put those parts out with metal, glass, plastic and carton recycling. The rest goes out as trash on a regular collection day.
 
-**Mulchfest:** NYC Parks also chipped trees during Mulchfest from December 26, 2025 through January 11, 2026. 2026-27 Mulchfest dates were not published as of November 10, 2026. Check [nyc.gov/mulchfest](https://www.nyc.gov/mulchfest) closer to the holidays.
+**Mulchfest:** NYC Parks' 2026-27 Mulchfest runs from December 26, 2026, through January 10, 2027. Drop a bare tree at any Mulchfest location during park hours, or bring it to a chipping site on Chipping Weekend, Saturday, January 9, and Sunday, January 10, from 10 a.m. to 2 p.m. Remove all lights, ornaments and netting first. ([NYC Parks: Mulchfest](https://www.nyc.gov/mulchfest), checked December 1, 2026)
 
 For a side-by-side look at every option, see [Christmas tree pickup and drop-off in New York City](/new-york-ny/christmas-tree-disposal/).
 

@@ -58,7 +58,7 @@ Here's how to legally get rid of bulky junk in Austin, item by item. Every optio
 | Fridge / AC (freon) | On-demand bulk (doors removed) or Recycle and Reuse Center (ACs) |
 | TV / computer | Recycle and Reuse Center |
 | Paint / chemicals | On-demand curbside HHW pickup or Recycle and Reuse Center (appointment) |
-| Christmas tree | Curbside on your composting day starting December 26; cut trees 6 feet or taller in half |
+| Christmas tree | Curbside on your composting day starting December 26; Zilker Park drop-off Sunday, January 3, 2027 |
 
 ## Mattresses and Box Springs {#mattresses}
 
@@ -102,13 +102,13 @@ ARR curbside customers can schedule **on-demand household hazardous waste collec
 
 ## Christmas Trees {#christmas-trees}
 
-**Christmas tree short answer:** Starting December 26, City of Austin curbside customers can recycle a natural Christmas or holiday tree at the curb on their regular composting collection day. Set the tree out by 5:30 a.m. Zilker Park drop-off dates for 2026 had not been announced as of November 10, 2026.
+**Christmas tree short answer:** Starting December 26, City of Austin curbside customers can recycle a natural Christmas or holiday tree at the curb on their regular composting collection day. Set the tree out by 5:30 a.m. Anyone can also drop a tree at the Zilker Park holiday tree recycling event on Sunday, January 3, 2027, from 10 a.m. to 4 p.m.
 
 Austin Resource Recovery says to remove all ornaments, decorations (including tinsel), lights and tree stands, and not to bag the tree. Only natural trees are accepted. Trees sprayed with flocking (artificial snow) are not accepted. Trees 6 feet or taller should be cut in half. ([Austin Resource Recovery: Holiday Tree Recycling](https://www.austintexas.gov/resource-recovery/programs/holiday-tree-recycling))
 
-**Zilker Park:** All Austinites, including people who are not City curbside customers, can drop off all-natural holiday trees, wreaths and garlands at Zilker Park when the event is running. Remove wreaths and garlands from wire frames. The official page says "2026 dates will be announced later in 2026" and tells volunteers to check back in early December 2026.
+**Zilker Park (2026-27, checked December 1, 2026):** All Austinites, including people who are not City curbside customers, can drop off all-natural holiday trees, wreaths and garlands on Sunday, January 3, 2027, from 10 a.m. to 4 p.m., at Zilker Park near the polo fields on Andrew Zilker Road. Enter off Barton Springs Road and follow the signs. Remove wreaths and garlands from wire frames. Flocked trees are not accepted.
 
-**Other drop-off:** Individual trees are listed as free at several sites, with a contamination fee if tags, decorations or plastic are left on. Those sites include Hornsby Bend Biosolids Management Plant, 2210 FM 973 (photo ID required; free for Austin and Travis County residents; 512-974-4343), plus Travis County service centers and other locations named on the City page, including some private businesses (see Other options at the bottom of this page). Call the site before you go, especially if you have more than one tree.
+**Other drop-off:** The City page lists free drop-off for individual trees at several sites, with a contamination fee if tags, decorations or plastic are left on. They include the Travis County West and East service centers, the Travis County Collection Center in Cedar Park, Del Valle Softball Complex, Northeast Metro Park in Pflugerville, and some private businesses (see Other options at the bottom of this page). As of December 1, 2026, the City page lists Hornsby Bend Biosolids Management, 2210 FM 973 (512-974-4343), under drop-off locations with varying fees, so call before you go. Call any site first if you have more than one tree.
 
 If you missed collection or cannot move the tree yourself, a junk removal company listed on this page may offer Christmas tree pickup. HowToDumpIt does not haul anything. Other cities are in our [Christmas Tree Disposal](/christmas-tree-disposal/) guide.
 
