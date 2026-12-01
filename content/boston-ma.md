@@ -186,6 +186,8 @@ Place the tree on the curb by 6 a.m. on collection day. Any Christmas tree that 
 
 The page does not list a separate numbered calendar for 2026-27 tree days beyond that standing "two weeks following Christmas" rule, checked November 10, 2026. Use the City app for the exact dates on your street.
 
+For a side-by-side look at every option, including the Christmas week 2026 schedule, see [Christmas tree recycling in Boston](/boston-ma/christmas-tree-disposal/).
+
 If your tree is missed or you cannot get it to the curb, a junk removal company listed on this page may offer Christmas tree pickup. HowToDumpIt does not haul anything. Other cities are in our [Christmas Tree Disposal](/christmas-tree-disposal/) guide.
 
 *Rules, schedules and event dates change. Confirm on the linked official page or with Boston 311 before you set anything out or drive anywhere.*

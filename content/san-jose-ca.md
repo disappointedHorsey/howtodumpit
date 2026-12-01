@@ -140,7 +140,9 @@ Not sure where something goes? Use San José 311 ([311.SanJoseCA.gov](https://31
 
 Remove all tinsel, decorations and the tree stand. Cut the tree into 5-foot pieces. Place it in the street 1 foot from the curb and 5 feet from your garbage and recycling carts and parked vehicles, and set it out by 6 a.m. on your collection days. Multifamily residents should ask their property manager. For collection or service questions, the page lists GreenWaste Recovery at 408-283-4800. ([San Jose Recycles: Christmas Trees (Real)](https://sanjoserecycles.org/guide/christmas-trees-real/))
 
-No 2026-27 special-event dates were listed on that page as of November 10, 2026. If your tree is not collected, contact GreenWaste Recovery.
+**2026-27:** the City says curbside holiday tree collection is on your regular collection day from **December 26, 2026, through January 29, 2027** (checked December 1, 2026). ([City of San José: Residential Homes Collection & Setouts](https://www.sanjoseca.gov/your-government/departments-offices/environmental-services/recycling-garbage/residents/residential-homes-collection-setouts)) If your tree is not collected, contact GreenWaste Recovery.
+
+For a side-by-side look at every option, including the Christmas week 2026 schedule, see [Christmas tree recycling in San Jose](/san-jose-ca/christmas-tree-disposal/).
 
 If you cannot get the tree to the street, a junk removal company listed on this page may offer Christmas tree pickup. HowToDumpIt does not haul anything. See our [Christmas Tree Disposal](/christmas-tree-disposal/) guide for other cities.
 
