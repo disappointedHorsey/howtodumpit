@@ -32,3 +32,18 @@ The first-pitch outreach template is locked exactly as sent to Oakland on 13/11/
 ## First-pitch outreach is an AIDA hook (HARD RULE, Adam, 13/11/2026, 9:35 AM Sydney; paragraph break 9:37 AM Sydney)
 
 First-pitch outreach emails are AIDA hook emails and must NOT include the $14.99 price paragraph or any dollar price. Price only goes in the rate card after they reply. This narrows the 13/11/2026, 8:20 AM full-upsell rule: the full price block applies to replies and check-ins, not first-pitch hooks. Desire paragraph break: end the competition paragraph after "customers usually call whoever they see first." and start a new paragraph with "There is one exclusive Recommended spot...". Nudge template pending Adam's call (nudges still include the $14.99 paragraph for now).
+
+
+## Email opt-out line in 8 point type (HARD RULE, Adam, 01/12/2026)
+
+Every HowToDumpIt email must end with the line "If you'd rather not hear from us again, just let me know." in 8 point font, with a blank space above it. Emails therefore need an HTML body where that final line is its own paragraph styled font-size:8pt with a blank line or margin above, and the same words in the plain-text body (with a blank line above them).
+
+Standard footer HTML snippet:
+
+```html
+<p style="font-size:8pt;margin-top:16px">If you'd rather not hear from us again, just let me know.</p>
+```
+
+Draft cards use the DraftExternalMessage `htmlBody` field for the 8pt formatting. Connectors that send queued mail must send an HTML body too. Do not rewrite already-sent emails.
+
+Canonical send format and copy: company `outreach/TEMPLATE-prospect-pitch.md` and this repo's `PITCH-TEMPLATE.md`.

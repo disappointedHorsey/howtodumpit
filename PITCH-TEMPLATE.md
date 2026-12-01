@@ -1,5 +1,13 @@
 # Featured Partner Pitch Templates
 
+**SEND FORMAT (HARD RULE, Adam 01/12/2026):** every nudge, pitch and reminder is sent with an HTML body in which the last paragraph, "If you'd rather not hear from us again, just let me know.", is styled font-size:8pt with a blank space above it (e.g. margin-top:16px), and the plain-text body has the same words. Standard footer HTML snippet:
+
+```html
+<p style="font-size:8pt;margin-top:16px">If you'd rather not hear from us again, just let me know.</p>
+```
+
+Draft cards use the DraftExternalMessage `htmlBody` field for this formatting. Connectors that send queued mail must send an HTML body too. In the plain-text body, put a blank line above the same sentence. Already-sent emails are not rewritten.
+
 > **NOTE (10/21/2026):** Signature, intro paragraph and format rules now live in `/workspace/company/email/` (`signature.txt` for the plain-text body, `signature.html` for htmlBody, `intro-boilerplate.txt`, `EXAMPLE-habitat-portland-reply.txt`, `README.md`). Every pitch goes from adam@howtodumpit.com. Use those files for the signature block instead of the short sign-off below.
 >
 > **NOTE (10/24/2026, STATUS rule 19c, HARD RULE):** Greet by first name when known: `{Name}` is the person's first name (e.g. "Hi Tom,") whenever we have one, from a reply's signature or From header or from the org's own site (see the First name column in PITCHES.md). Use "{Org short} team" only when no name is known. Anyone who replies gets their first name recorded in PITCHES.md and is greeted by it in every later email. Never guess a name from an email handle.
@@ -12,12 +20,14 @@
 >
 > **NOTE (10/27/2026, comms rule):** Subjects always start "Adam from HowToDumpIt: ". Never put "Re:" after the prefix. A follow-up that is a reply in the same thread keeps the thread's subject; a follow-up that would lose the prefix goes as a new email with the follow-up subject below. Use the canonical terms in /workspace/company/rules/comms-consistency.md ("calls or emails", not "leads" or "customers", in anything a prospect reads).
 
-> **NOTE (10/28/2026, HARD RULE):** Every email ends with exactly these four lines (blank line after Best regards; comma after Adam Wells; nothing else — no title, email, website, or tagline):
+> **NOTE (10/28/2026, HARD RULE):** The sign-off is exactly these four lines (blank line after Best regards; comma after Adam Wells; nothing else in the signature — no title, email, website, or tagline):
 >
 > Best regards
 >
 > Adam Wells,
 > Founder
+>
+> **NOTE (01/12/2026, HARD RULE):** After the signature and postal address, every email must end with "If you'd rather not hear from us again, just let me know." in 8 point font, with a blank space above it. See the SEND FORMAT block at the top of this file. Drafts use `htmlBody`. Do not rewrite historical templates in this file.
 >
 
 > **NOTE (11/11/2026, Adam):** The standing first-pitch and nudge copy is the section immediately below. Older sections in this file are historical and must not be used for new outreach. Canonical copy also lives in `/workspace/company/outreach/TEMPLATE-prospect-pitch.md`.
@@ -61,6 +71,7 @@ Adam Wells,
 Founder
 
 HowToDumpIt, 102 Cremorne Rd, Sydney, 2090, Australia
+
 If you'd rather not hear from us again, just let me know.
 
 ### Nudge (pending Adam's call on whether the $14.99 paragraph also drops)
@@ -91,6 +102,7 @@ Adam Wells,
 Founder
 
 HowToDumpIt, 102 Cremorne Rd, Sydney, 2090, Australia
+
 If you'd rather not hear from us again, just let me know.
 
 ### Variants
