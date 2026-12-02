@@ -389,3 +389,13 @@ Drafts: /workspace/company/outreach/new-pitches-02-12-2026.md. Locked first-pitc
 | Treasure Valley Haul Away | Boise, ID | – (team greeting) | info@treasurevalleyhaulaway.com | (208) 999-0895; 'Junk Removal & Cleanouts in Boise & Meridian, Idaho'; info@treasurevalleyhaulaway.com on own homepage and contact page. No owner first name (team greeting). Source: https://treasurevalleyhaulaway.com/contact/ | Listing LIVE. Pitch SENT 02/12/2026 (Gmail msg 1a2337edf42cd15b). |
 
 **03/12/2026 Sydney nudge run:** 56 nudges sent from adam@ (ledger company/outreach/NUDGE-SEND-LEDGER-03-12-2026.md). 29 prospects are now at the 3-nudge limit (no further contact). No replies, bounces or opt-outs found in Gmail Inbox/Spam/Trash.
+
+## First pitches DRAFTED, NOT SENT 03/12/2026 (Sydney): Richmond, VA
+Drafts: /workspace/company/outreach/new-pitches-03-12-2026.md. Locked first-pitch AIDA hook, no price. Prior-contact check 03/12/2026 clean (Gmail all mail, SUPPRESSION-LIST.md, PITCHES.md, outreach/). Listings already LIVE. Awaiting Adam's approval.
+
+| Org | City | First name (source) | To | Verified location / source | Status |
+|---|---|---|---|---|---|
+| Get My Junk | Richmond, VA | – (team greeting) | info@getmyjunk.com | (804) 789-5865; 'Veteran-owned, family-run hauling company based in Glen Allen, VA, serving Greater Richmond'; info@getmyjunk.com in own site footer/contact block; © 2026; Mon–Sat 8–6. Team greeting. Source: https://getmyjunk.com/ | Listing LIVE. Pitch DRAFTED, NOT SENT 03/12/2026. |
+| Urban Junk Masters | Richmond, VA | – (team greeting) | hello@urbanjunkmasters.com | 804-844-7655; 'Locally Owned & Operated · Richmond, VA', 'Family owned and operated in Richmond, VA'; hello@urbanjunkmasters.com on own contact page; © 2026; Mon–Sat 7–7. Source: https://www.urbanjunkmasters.com/contact | Listing LIVE. Pitch DRAFTED, NOT SENT 03/12/2026. |
+| Salem Junk Removal | Richmond, VA | Mohammad (owner Mohammad Salem, own site) | salemrvajunk@gmail.com | (804) 822-7662; Richmond-owned, family-run, owner-run crew; salemrvajunk@gmail.com on own about/contact blocks and in LocalBusiness JSON-LD; © 2026. Source: https://salemjunk.com/about | Listing LIVE. Pitch DRAFTED, NOT SENT 03/12/2026. |
+| Elias Junk Removal | Richmond, VA | – (team greeting) | eliasjunkremoval@gmail.com | (804) 372-3167; 'We are the Elias Family, owners of Elias Junk Removal LLC', serves Richmond and surrounding counties; eliasjunkremoval@gmail.com on own About Us page. Site rate-limited plain curl (HTTP 429) on some pages; /about-us returned 200. Source: https://eliasjunkremoval.com/about-us | Listing LIVE. Pitch DRAFTED, NOT SENT 03/12/2026. |
