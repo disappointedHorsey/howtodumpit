@@ -10,7 +10,7 @@ listings:
 - name: Bulky Waste Collection Centers (4 Sites)
   type: Drop-off
   cost: Free if you pay the City's environmental fee
-  details: 'Mattresses accepted (not ones with blood stains or bed bugs). Bring a recent CPS Energy bill showing the Environmental Fee and a photo ID. Bulky items limited to 4 cubic yards. Tue-Fri 8 a.m.-5 p.m., Sat 8 a.m.-12 p.m. Locations: Bitters (1800 Wurzbach Pkwy), Frio City Rd (1531 Frio City Rd), Culebra (7030 Culebra Rd), Rigsby (2755 Rigsby Rd).'
+  details: 'Mattresses accepted (not ones with blood stains or bed bugs). Bring a recent CPS Energy bill showing the Environmental Fee and a photo ID. Bulky items limited to 4 cubic yards. Tue-Fri 8 a.m.-5 p.m., Sat 8 a.m.-4 p.m. Locations: Bitters (1800 Wurzbach Pkwy), Frio City Rd (1531 Frio City Rd), Culebra (7030 Culebra Rd), Rigsby (2755 Rigsby Rd).'
   source: https://www.sa.gov/Directory/Departments/SWMD/Brush-Bulky/Bulky-Drop-Off
 - name: Curbside Brush & Bulky Collection
   type: City pickup
@@ -74,7 +74,7 @@ Here's how to legally get rid of bulky junk in San Antonio, item by item. Every 
 ### Step by Step: Drop-Off
 
 1. Grab a recent CPS Energy bill showing the Environmental Fee, plus a photo ID.
-2. Go during open hours: **Tue-Fri 8-5, Sat 8-noon**.
+2. Go during open hours: **Tue-Fri 8-5, Sat 8-4**.
 3. Keep the load within limits (bulky items up to 4 cubic yards, not piled above the truck's wheel fender).
 
 ### Curbside Option
@@ -95,13 +95,15 @@ Call 3-1-1 or 210-207-6000.
 
 The four **Bulky Waste Collection Centers** accept **furniture** (not couch cushions soiled with blood or bed bugs). Bring the same CPS Energy bill and photo ID; bulky loads are limited to 4 cubic yards. The twice-yearly **curbside brush & bulky collection** is the other option. Check the City's accepted-materials list for curbside. ([Bulky Waste Collection Centers](https://www.sa.gov/Directory/Departments/SWMD/Brush-Bulky/Bulky-Drop-Off); [Brush & Bulky](https://www.sa.gov/Directory/Departments/SWMD/Brush-Bulky))
 
+For curbside set-out rules, center hours, limits and local haulers side by side, see [furniture disposal in San Antonio](/san-antonio-tx/furniture-disposal/).
+
 ### Outside City Limits?
 
 This guide covers **San Antonio city limits**, where the City's Solid Waste Management Department serves single-family homes (generally those on a public street). **Apartments and other multi-family properties** don't get City curbside service and use a **private hauler**, so ask your property manager about bulky items; private-street subdivisions and HOAs may also use a private hauler. ([San Antonio Information Bulletin 576: Solid Waste Collection Services (PDF)](https://docsonline.sanantonio.gov/FileUploads/DSD/IB576-SWMD.pdf)) **Unincorporated Bexar County** has no county-wide trash or bulky pickup. In five County program subdivisions (Candlewood, Camelot, Glen North, Glen South and Crownwood), the County's contract hauler offers bulk pickup up to **4 cubic yards once per quarter**; call Bexar County Solid Waste at **210-335-6644** with questions. Everywhere else in the unincorporated county, arrange bulky pickup with your own hauler. ([Bexar County: Solid Waste](https://www.bexar.org/3374/Solid-Waste)) Separate cities surrounded by San Antonio run their own service. For example, **Alamo Heights** doesn't pick up furniture, mattresses, refrigerators, AC units, stoves or water heaters ([City of Alamo Heights: Solid Waste](https://www.alamoheightstx.gov/departments/public-works/solid-waste/)). Check your own city's official page before you set anything out.
 
 ## Appliances (Fridges, Freezers, AC: Freon) {#appliances}
 
-The Bulky Waste Collection Centers list **large appliances** and **water heaters & AC units** among accepted materials (same ID/bill rules and hours: Tue–Fri 8–5, Sat 8–noon). Whether curbside bulky collection takes freon appliances: check the City's curbside accepted-materials list. ([Bulky Waste Collection Centers](https://www.sa.gov/Directory/Departments/SWMD/Brush-Bulky/Bulky-Drop-Off))
+The Bulky Waste Collection Centers list **large appliances** and **water heaters & AC units** among accepted materials (same ID/bill rules and hours: Tue–Fri 8–5, Sat 8–4). Whether curbside bulky collection takes freon appliances: check the City's curbside accepted-materials list. ([Bulky Waste Collection Centers](https://www.sa.gov/Directory/Departments/SWMD/Brush-Bulky/Bulky-Drop-Off))
 
 ## TVs, Computers and Electronics (E-Waste) {#electronics}
 
