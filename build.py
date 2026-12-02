@@ -84,6 +84,7 @@ CITY_COORDS = {
     "madison-wi": (43.0731, -89.4012),
     "boise-id": (43.6150, -116.2023),
     "richmond-va": (37.5407, -77.4360),
+    "baton-rouge-la": (30.4515, -91.1871),
     "washington-dc": (38.9072, -77.0369),
 }
 NEARBY_COUNT = 5

@@ -148,6 +148,8 @@ Prepare the tree by removing all ornaments, lights, tinsel and the stand. Wood a
 
 Apartment and commercial customers north of Ashlan Avenue should contact Allied Waste Services of Fresno, 559-275-1551. Customers south of Ashlan Avenue should contact Mid Valley Disposal, 559-237-9425. For more information, call the Recycling Hotline at 559-621-1111 or 311.
 
+For a side-by-side look at every option, including the Christmas week 2026 schedule, see [Christmas tree recycling in Fresno](/fresno-ca/christmas-tree-disposal/).
+
 If the tree will not fit in the cart, a junk removal company listed on this page may offer Christmas tree pickup. HowToDumpIt does not haul anything. See our [Christmas Tree Disposal](/christmas-tree-disposal/) guide for other cities.
 
 *Rules, fees and hours change. Confirm on the linked official page or with the City before you set anything out or drive anywhere.*
