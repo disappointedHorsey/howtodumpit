@@ -81,6 +81,8 @@ Here's how to legally get rid of bulky junk in San Antonio, item by item. Every 
 
 Curbside brush and bulky collection is provided twice per year. The City notes the curbside accepted-items list differs from the drop-off centers' list, so **check the curbside accepted-materials and collection-requirements pages** linked from the official Brush & Bulky page before setting a mattress out. Out-of-cycle pickup: call 3-1-1 to ask what's available.
 
+For curbside set-out rules, Free Landfill Day dates, the bed bug rule and local haulers side by side, see [mattress disposal in San Antonio](/san-antonio-tx/mattress-disposal/).
+
 ### What the Centers Won't Take
 
 Mattresses with blood stains or bed bugs, bagged garbage, bed linens, brush and yard waste, hazardous materials.
