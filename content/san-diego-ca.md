@@ -109,6 +109,8 @@ City residents can drop off HHW **free, by appointment only**, at the **HHW Tran
 
 Miramar Greenery at the Miramar Landfill, 5180 Convoy Street, accepts trees throughout the year, subject to disposal fees. City residents may load up to two cubic yards of compost and mulch for free at Miramar Greenery, according to the same page.
 
+For a side-by-side look at every option, including the Christmas week 2026 schedule, see [Christmas tree recycling in San Diego](/san-diego-ca/christmas-tree-disposal/).
+
 If the tree will not fit in the bin and drop-off is not practical, a junk removal company listed on this page may offer Christmas tree pickup. HowToDumpIt does not haul anything. See our [Christmas Tree Disposal](/christmas-tree-disposal/) guide for other cities.
 
 *Rules, hours and fees change. Confirm on the linked official page before you set anything out or drive anywhere.*

@@ -96,11 +96,13 @@ Seattle's two HHW facilities are **free for all King County residents, no appoin
 
 ## Christmas Trees {#christmas-trees}
 
-**Christmas tree short answer:** Seattle Public Utilities (SPU) offers free Christmas tree composting at the curb and at transfer stations during a posted January window. 2026-27 dates were not published as of November 10, 2026.
+**Christmas tree short answer:** Seattle Public Utilities (SPU) offers free Christmas tree composting at the curb and at transfer stations during a posted January window. 2026-27 dates were not published as of December 3, 2026.
 
 **Last season (2025-26):** An official SPU blog post dated December 15, 2025, said customers, including apartment and condo residents, could compost trees and other holiday greens for free through January 31. Starting February 1, extra yard-waste fees applied. Curbside: place up to 2 undecorated trees or bundled greens next to your food and yard waste cart on your regular collection day. Cut trees into 4-foot lengths or shorter. Remove all decorations, lights, tinsel, ornaments, metal clips, flocking and wiring. Bundle branches with sisal string or twine, not plastic. Trunk diameter may not exceed 4 inches. At apartment and condo buildings, two trees may be placed next to each food and yard waste cart at no extra charge each collection day; additional trees were picked up as extra yard waste with fees. ([SPU: Give Your Christmas Tree a Second Life](https://atyourservice.seattle.gov/2025/12/15/give-your-christmas-tree-a-second-life-compost-it-for-free-this-january/))
 
 **Transfer stations (last season):** Drop-off at Seattle's North or South Transfer Station was free through January 31, up to 3 trees per vehicle, each no more than 8 feet long and with trunks no more than 4 inches in diameter, with decorations, flocking and wiring removed.
+
+For a side-by-side look at every option, including the Christmas week 2026 schedule, see [Christmas tree recycling in Seattle](/seattle-wa/christmas-tree-disposal/).
 
 If you missed that window, a junk removal company listed on this page may offer Christmas tree pickup. HowToDumpIt does not haul anything. See our [Christmas Tree Disposal](/christmas-tree-disposal/) guide for other cities.
 
