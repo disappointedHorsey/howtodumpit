@@ -64,6 +64,8 @@ Here's how to legally get rid of bulky junk in Charlotte, North Carolina, item b
 
 <!--LISTINGS-->
 
+Full walkthrough, costs and FAQ: [mattress removal and disposal in Charlotte](/charlotte-nc/mattress-disposal/).
+
 ### Step by Step: City Bulky Item Collection
 
 1. Make sure you're eligible. You must **currently receive garbage collection from the City of Charlotte**. ([Collection Guidelines](https://www.charlottenc.gov/Services/Trash-and-Recycling/Collection-Guidelines))
