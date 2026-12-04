@@ -100,11 +100,13 @@ Paint and chemicals are not accepted curbside. Dallas residents get **free** dis
 
 ## Christmas Trees {#christmas-trees}
 
-**Christmas tree short answer:** The City of Dallas recycles live, natural Christmas trees at McCommas Bluff Landfill and its transfer stations during a posted holiday window. Trees do not go in the blue recycling cart. 2026-27 dates were not published as of November 10, 2026.
+**Christmas tree short answer:** The City of Dallas recycles live, natural Christmas trees at McCommas Bluff Landfill and its transfer stations during a posted holiday window. Trees do not go in the blue recycling cart. 2026-27 dates were not published as of December 4, 2026.
 
 **Last season (2025-26):** From December 26, 2025, through January 24, 2026, Dallas residents could drop off natural trees with all decorations removed at the transfer stations (one tree per household) or at the landfill (multiple trees per household). Do not bag or wrap the tree. Remove all decorations, tinsel and lights. Recycled trees were mulched for on-site road and drainage projects at McCommas Bluff. Trees could also be placed out during scheduled brush and bulky item collection, but the City said trees collected that way generally cannot be separated for recycling. Artificial trees are not recyclable and may go to a landfill or transfer station, or out with brush and bulky items. ([Dallas City News Hub: Christmas Tree Recycling](https://www.dallascitynews.net/christmas-tree-recycling); [City of Dallas Sanitation](https://www.dallas.gov/Sanitation))
 
 Last-season sites: Northwest Transfer Station, 9500 Harry Hines Boulevard; Northeast Transfer Station, 7677 Fair Oaks Avenue; Southwest Transfer Station, 4610 S. Westmoreland Road; and McCommas Bluff Landfill, 5100 Youngblood Road. Confirm hours and the new season's dates on the Sanitation pages before you drive.
+
+For a side-by-side look at every option, including the Christmas week 2026 schedule, see [Christmas tree recycling in Dallas](/dallas-tx/christmas-tree-disposal/).
 
 If you missed the drop-off window, a junk removal company listed on this page may offer Christmas tree pickup. HowToDumpIt does not haul anything. Other cities are in our [Christmas Tree Disposal](/christmas-tree-disposal/) guide.
 

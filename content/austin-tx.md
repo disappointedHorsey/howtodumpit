@@ -110,6 +110,8 @@ Austin Resource Recovery says to remove all ornaments, decorations (including ti
 
 **Other drop-off:** The City page lists free drop-off for individual trees at several sites, with a contamination fee if tags, decorations or plastic are left on. They include the Travis County West and East service centers, the Travis County Collection Center in Cedar Park, Del Valle Softball Complex, Northeast Metro Park in Pflugerville, and some private businesses (see Other options at the bottom of this page). As of December 1, 2026, the City page lists Hornsby Bend Biosolids Management, 2210 FM 973 (512-974-4343), under drop-off locations with varying fees, so call before you go. Call any site first if you have more than one tree.
 
+For a side-by-side look at every option, including the Christmas week 2026 schedule, see [Christmas tree recycling in Austin](/austin-tx/christmas-tree-disposal/).
+
 If you missed collection or cannot move the tree yourself, a junk removal company listed on this page may offer Christmas tree pickup. HowToDumpIt does not haul anything. Other cities are in our [Christmas Tree Disposal](/christmas-tree-disposal/) guide.
 
 *Rules, hours and fees change. Confirm on the linked official page before you set anything out or drive anywhere.*

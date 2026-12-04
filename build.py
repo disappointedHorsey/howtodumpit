@@ -86,6 +86,7 @@ CITY_COORDS = {
     "richmond-va": (37.5407, -77.4360),
     "baton-rouge-la": (30.4515, -91.1871),
     "salt-lake-city-ut": (40.7608, -111.8910),
+    "des-moines-ia": (41.5868, -93.6250),
     "washington-dc": (38.9072, -77.0369),
 }
 NEARBY_COUNT = 5
