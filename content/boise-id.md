@@ -58,7 +58,7 @@ Here's how to legally get rid of bulky junk in **Boise**, item by item. The City
 | Fridge / AC (freon) | Free City bulky item pickup (empty it first), or the landfill for $25.75 |
 | TV / computer | Free at the Ada County Landfill or a City HHW mobile site |
 | Paint / chemicals | Free at a City HHW mobile site or the landfill's HHW facility |
-| Christmas tree | Cut it to fit your compost cart, or take it to the Ada County Landfill |
+| Christmas tree | Cut it to fit your compost cart, or take it to the Ada County Landfill free December 26, 2026-January 9, 2027 |
 
 ## Mattresses and Box Springs {#mattresses}
 
@@ -111,7 +111,7 @@ Boise's Curb It program covers City of Boise customers. **Unincorporated Ada Cou
 
 **Christmas tree short answer:** If you have a City compost cart, remove all decorations and lights and **cut the live tree into pieces that fit inside the cart** with the lid closed; whole trees left beside the cart may not be collected. Flocked or artificial-snow trees and wreaths go in the trash. ([City of Boise: Christmas Trees](https://www.cityofboise.org/departments/public-works/curb-it/curb-it-sorting-guide/compost/christmas-trees/))
 
-**Landfill drop-off:** last season, Boise residents could take a whole tree to the **Ada County Landfill** for free from **December 26, 2025, to January 10, 2026**. Ada County says residential holiday trees are taken free each season in the wood waste area and that dates will be posted in December; the 2026-27 dates were **not posted** as of November 25, 2026. Remove lights, ornaments, tinsel and the stand. ([Ada County Landfill: Waste Diversion & Recycling](https://adacounty.id.gov/landfill/waste-types-solutions/waste-diversion-recycling/))
+**Landfill drop-off:** the City says the **Ada County Landfill** takes residential holiday trees **free from December 26, 2026, through January 9, 2027**, in the wood waste area at 10319 N. Seamans Gulch Rd., so you don't need a compost cart (checked December 8, 2026). ([City of Boise: Christmas Trees](https://www.cityofboise.org/departments/public-works/curb-it/curb-it-sorting-guide/compost/christmas-trees/)) Remove lights, ornaments, tinsel and the stand. Ada County's own page could not be loaded on December 8, 2026 (it returned an access error); last season's free window was December 26, 2025, to January 10, 2026. ([Ada County Landfill: Waste Diversion & Recycling](https://adacounty.id.gov/landfill/waste-types-solutions/waste-diversion-recycling/))
 
 **Holiday collection:** the City says trash collection is delayed by one day when Christmas or New Year's Day falls on a weekday. Both fall on a Friday this season (December 25, 2026, and January 1, 2027). ([City of Boise: Trash](https://www.cityofboise.org/departments/public-works/curb-it/trash/))
 

@@ -60,7 +60,7 @@ Here's how to legally get rid of bulky junk in Denver, item by item. Every optio
 | Fridge / AC (freon) | Separate free Appliance Collection by appointment (not Large Item Pickup) |
 | TV / computer | Banned from CO trash; Denver E-cycle Coupon at Blue Star Recyclers |
 | Paint / chemicals | PaintCare free drop-off for architectural paint; HHW At-Your-Door for other toxics |
-| Christmas tree | Last season: Treecycle drop-off through January 30, 2026; 2026-27 dates not yet published |
+| Christmas tree | Free Treecycle drop-off December 28-January 29 (weekdays) at 3 sites, plus Saturday sites January 9 and 16 |
 
 ## Mattresses and Box Springs {#mattresses}
 
@@ -125,11 +125,11 @@ Denver also mentions occasional special collection events and retailer/manufactu
 
 ## Christmas Trees {#christmas-trees}
 
-**Christmas tree short answer:** Denver's Treecycle program is drop-off at posted collection sites, with the trees turned into mulch for a spring giveaway. The official page currently thanks residents for a "great 2025-2026 Treecycle" and says "see you next year." 2026-27 dates were not published as of November 10, 2026.
+**Christmas tree short answer:** Denver's Treecycle program is drop-off at posted collection sites, with the trees turned into mulch for a spring giveaway. The City's Treecycle page now lists this season's dates (checked December 8, 2026): weekday drop-off **December 28 through January 29**, Monday to Friday, 8 a.m. to 2 p.m., at Cherry Creek Transfer Station, 7301 E. Jewell Avenue; the Denver Parks and Recreation lot, 3685 Havana Street; and Central Platte Campus, 1271 W. Bayaud Avenue. Nine more sites open on **Saturdays, January 9 and 16**, 8 a.m. to 2 p.m. The page doesn't print a year; those weekdays match 2026-27. Remove plastic wrap or ties, twine, decorations and stands. If you don't want to recycle the tree, Denver will collect it on your large item pickup day, but those trees are not turned into mulch. ([City and County of Denver: Treecycle](https://www.denvergov.org/My-Property/Recycle-Compost-Trash/Seasonal-Programs/Treecycle))
 
-**Last season (2025-26):** Weekday drop sites were open 8 a.m. to 2 p.m., December 29 through January 30, Monday through Friday, at Cherry Creek Transfer Station, 7301 E. Jewell Avenue (enter on E. Jewell Avenue); Havana Nursery, 3685 Havana Street; and Central Platte Campus, 1271 W. Bayaud Avenue (next to the Denver Animal Shelter). Those sites were closed January 1 and January 19. Additional Saturday sites ran January 3 (limited) and January 10 and 17 (full list), 8 a.m. to 2 p.m., including Sloan's Lake Park, Fred Thomas Park, Evie Dennis School Campus, John F. Kennedy High School and others named on the City page. Remove plastic wrap or ties, twine, decorations and stands. If you do not want to recycle the tree, Denver will collect it on your large item pickup day, but those trees are not turned into mulch. ([City and County of Denver: Treecycle](https://www.denvergov.org/My-Property/Recycle-Compost-Trash/Seasonal-Programs/Treecycle))
+For a side-by-side look at every site, including the Christmas week 2026 schedule, see [Christmas tree recycling in Denver](/denver-co/christmas-tree-disposal/).
 
-Confirm the new season on that page or with 311 (720-913-1311 outside Denver) before you drive.
+Confirm on that page or with 311 (720-913-1311 outside Denver) before you drive.
 
 If drop-off is not practical, a junk removal company listed on this page may offer Christmas tree pickup. HowToDumpIt does not haul anything. Other cities are in our [Christmas Tree Disposal](/christmas-tree-disposal/) guide.
 

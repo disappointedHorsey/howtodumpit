@@ -56,7 +56,7 @@ Here's how to legally get rid of bulky junk in Philadelphia, item by item. Every
 | Fridge / AC (freon) | Bulk Collection appointment or convenience center |
 | TV / computer | Sanitation convenience centers |
 | Paint / chemicals | Seasonal HHW collection events |
-| Christmas tree | Last season: recycle at City drop-off January 5-17, 2026; curbside trees were taken as trash |
+| Christmas tree | Recycle at a City drop-off January 4-16, 2027; curbside trees are taken as trash |
 
 ## Mattresses and Box Springs {#mattresses}
 
@@ -107,7 +107,7 @@ Oil, latex and water-based **paint**, solvents, pesticides, auto fluids and othe
 
 ## Christmas Trees {#christmas-trees}
 
-**Christmas tree short answer:** Philadelphia lets you put a live tree at the curb, but the City says trees placed curbside are taken as trash, not composted. To recycle a tree, use a City drop-off or a listed private pickup. 2026-27 City recycling dates were not published as of November 10, 2026.
+**Christmas tree short answer:** Philadelphia lets you put a live tree at the curb, but the City says trees placed curbside are taken as trash, not composted. To recycle a tree, use a City drop-off or a listed private pickup. The City's 2026-27 Christmas Tree Recycling Program runs **Monday, January 4, through Saturday, January 16, 2027**, at designated locations and sanitation convenience centers (checked December 8, 2026). ([City of Philadelphia: Dispose of Christmas Trees](https://www.phila.gov/services/trash-recycling-city-upkeep/dispose-of-christmas-trees/))
 
 **Last season (2025-26):** The Department of Sanitation Christmas Tree Recycling Program ran Monday, January 5, 2026, through Saturday, January 17, 2026, at designated locations and sanitation convenience centers. Trees had to be untied and free of decorations. Recycled trees were sent to a vendor and chipped as a bulking agent for composting. ([City of Philadelphia: Dispose of Christmas Trees](https://www.phila.gov/services/trash-recycling-city-upkeep/dispose-of-christmas-trees/))
 

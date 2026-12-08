@@ -148,6 +148,8 @@ Not sure where something goes? Call Recology customer service at (415) 330-1300,
 
 **2026-27 curbside (checked December 1, 2026):** Trees must be natural, undecorated and unflocked. Remove all tinsel, decorations, plastic bags, stands and lights. If the tree is more than 6 feet tall, cut it in half. Place it alongside your green composting bin on your regular composting collection day. A separate Recology truck picks up the trees. If your tree is not picked up by the end of your service day, or you miss your collection date, the page says to contact Recology at 415-330-1300. ([San Francisco Environment: How to Recycle Your Christmas Tree](https://www.sfenvironment.org/how-recycle-your-christmas-tree))
 
+For a side-by-side look at every option, including the Christmas week 2026 schedule, see [Christmas tree recycling in San Francisco](/san-francisco-ca/christmas-tree-disposal/).
+
 If you missed the collection dates, a junk removal company listed on this page may offer Christmas tree pickup. HowToDumpIt does not haul anything. Other cities are in our [Christmas Tree Disposal](/christmas-tree-disposal/) guide.
 
 *Rules, fees and schedules change. Confirm on the linked official page or with Recology at (415) 330-1300 before you set anything out or drive anywhere.*

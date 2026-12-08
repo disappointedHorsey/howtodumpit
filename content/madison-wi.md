@@ -58,7 +58,7 @@ Here's how to legally get rid of bulky junk in **Madison**, item by item. The Ci
 | Fridge / AC (freon) | City large item collection; $35 fee only if the City doesn't collect your recycling |
 | TV / computer | Free at a Streets drop-off site; never at the curb |
 | Paint / chemicals | Dane County Clean Sweep ($15 per trip for Dane County households) |
-| Christmas tree | City curbside tree collection in January, or a Streets drop-off site |
+| Christmas tree | City curbside rounds from January 4 and January 19, 2027, or a Streets drop-off site |
 
 ## Mattresses and Box Springs {#mattresses}
 
@@ -110,7 +110,9 @@ The Streets Division serves the City of Madison only, and its drop-off sites nee
 
 ## Christmas Trees {#christmas-trees}
 
-**Christmas tree short answer:** The Streets Division runs **two rounds of curbside Christmas tree collection** in January, and you can also bring a tree to a City drop-off site. Remove the stand and every decoration, don't bag the tree, and set it on the terrace by the street at least 4 feet from obstructions. Wreaths, garlands and boughs go in the trash. The 2026-27 dates were **not posted** as of November 25, 2026.
+**Christmas tree short answer:** The Streets Division runs **two rounds of curbside Christmas tree collection** in January, and you can also bring a tree to a City drop-off site. Remove the stand and every decoration, don't bag the tree, and set it on the terrace by the street at least 4 feet from obstructions. Wreaths, garlands and boughs go in the trash.
+
+**2027 collection (checked December 8, 2026):** the first round starts **Monday, January 4, 2027**; trees at the curb by January 4 will likely be collected by January 15, weather permitting. The second round starts **Tuesday, January 19, 2027**; trees out by January 19 will likely be collected by January 29. Trees put out after that may wait until spring brush collection. Crews won't dig out trees buried in snow or frozen to the curb, and snow and ice work comes first. ([City of Madison: Holiday Tree Collection](https://www.cityofmadison.com/live-work/winter/holiday-tree-collection))
 
 **Last season (2025-26):** trees set out by **6:30 a.m. on January 5, 2026**, were collected over roughly January 5-16, and trees set out by **6:30 a.m. on January 20, 2026**, over roughly January 20-30. Trees put out after the second round waited until spring brush collection. Snowstorms can pause tree collection, because the same crews drive the plows. ([City of Madison: How to Have Your Christmas Tree Collected](https://www.cityofmadison.com/news/2025-12-26/how-to-have-your-christmas-tree-collected))
 
