@@ -417,3 +417,12 @@ Drafts: /workspace/company/outreach/new-pitches-04-12-2026.md. Locked first-pitc
 04/12/2026 ~8:05 AM Sydney Pitch reply watch: Sadia Saeed (Dumpster Rental Appleton) reply 1a23b2bb25c67cd8 (03/12 8:10 PM Sydney) was NOT answered (no Sent reply found). Badge verified in her homepage source just below hero Call Now button, linked to howtodumpit.com. howtodumpit.com/appleton-wi/ is 404. Reply draft handed to Adam. Urban Junk Masters bounce already tracked.
 
 **04/12/2026 (Sydney) Sadia Saeed / Dumpster Rental Appleton - CLOSED:** Adam decided 04/12 8:39 AM: no Appleton page. Honest decline sent 04/12/2026 ~8:40 AM Sydney (msg 1a23dd9aa075f59c, thread 1a22954fdb2adfea, replying to her 03/12 msg 1a23b2bb25c67cd8) under the standing send permission. No listing, no nudges, no further contact unless she replies.
+
+## Nudge run 09/12/2026 5:14–5:21 AM Sydney (Daily nudges, 1 PM New York Tue 08/12)
+
+16 nudges SENT from adam@, threaded, 8pt opt-out HTML. Ledger: company/outreach/NUDGE-SEND-LEDGER-09-12-2026.md.
+- Catch-up rows 61-72, nudge #2: Smiley's (Austin), Austin Habitat ReStore, Dash Away, Junkernaut (Colorado Springs), Pikes Peak Habitat ReStore, Junk Ops, XB Junk Solutions (Dallas), Lolo Hauling, Dallas Area Habitat ReStore, HSDO (Miami), ECS, Nick's. Catch-up complete (0 PENDING).
+- Boise first nudge #1 x4: Top Shelf (1a256e2258f7bb7c), Haul-A-Way Boise (1a256e281f56f0e5), Full House (1a256e2df32f3ad9), Treasure Valley Haul Away (1a256e3418a0be58).
+No replies, bounces or opt-outs in Gmail since 04/12. None at the 3-nudge limit today. Next nudge for these 16 on or after 16/12/2026.
+
+Des Moines x4 and Little Rock x4 first pitches DRAFTED, NOT SENT 09/12/2026: company/outreach/new-pitches-09-12-2026.md; SEND-QUEUE rows 41-48 queued for the next 1 PM ET pitch-sender batch under standing send permission.
