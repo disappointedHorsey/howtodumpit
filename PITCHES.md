@@ -439,3 +439,11 @@ Drafts: /workspace/company/outreach/new-pitches-09-12-2026.md. Locked first-pitc
 | Big Rock Junk Removal | Little Rock, AR | – (team greeting) | bigrockjunk@gmail.com | Listing LIVE. Pitch SENT 10/12/2026 5:13:25 AM Sydney (msg 1a25c029dc4df230). First nudge due 17/12/2026. Do not resend. |
 | Junk Monkey | Little Rock, AR | – (team greeting) | contact@junkmonkey.pro | Listing LIVE. Pitch SENT 10/12/2026 5:13:52 AM Sydney (msg 1a25c0308a365f6f). First nudge due 17/12/2026. Do not resend. |
 
+## Nudge run 10/12/2026 5:08–5:21 AM Sydney (Daily nudges, 1 PM New York Wed 09/12)
+
+33 nudges SENT from adam@, threaded, 8pt opt-out HTML. Ledger: company/outreach/NUDGE-SEND-LEDGER-10-12-2026.md.
+- #1 x7: Baton Rouge (Junk Joe's, Pelican, 3 Rheams, Second Life Cleanouts), Richmond (Get My Junk, Salem, Elias).
+- #2 x16: 247 Junk Solutions (Houston), Vegas JunkMan, Easy Junk Removal (Seattle), Junk Guys DC, Oahu, Kana'i's, Elite, Pacific (Honolulu), Johnson, MGM, Junk 360, Wood's Waste (St. Paul), Hendo, Big Red, LincolnHaul, JD Junk Hauler (Lincoln).
+- #3 FINAL x10: Antonio's (Baltimore), Music City (Nashville), KO (Oklahoma City), Los Angeles Junk Removal & Hauling, Living Clean, Tom's Help MN, Arturo's, Junk N My Trunk, Viking (Minneapolis), Ascent (San Antonio). Now at the 3-nudge limit.
+Not nudged: Trash and Dash (Shawn, replied), Urban Junk Masters (bounce).
+Tallahassee x4 first pitches DRAFTED, NOT SENT 10/12/2026: company/outreach/new-pitches-10-12-2026.md; SEND-QUEUE rows 49-52.
