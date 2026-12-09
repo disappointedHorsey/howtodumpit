@@ -425,4 +425,17 @@ Drafts: /workspace/company/outreach/new-pitches-04-12-2026.md. Locked first-pitc
 - Boise first nudge #1 x4: Top Shelf (1a256e2258f7bb7c), Haul-A-Way Boise (1a256e281f56f0e5), Full House (1a256e2df32f3ad9), Treasure Valley Haul Away (1a256e3418a0be58).
 No replies, bounces or opt-outs in Gmail since 04/12. None at the 3-nudge limit today. Next nudge for these 16 on or after 16/12/2026.
 
-Des Moines x4 and Little Rock x4 first pitches DRAFTED, NOT SENT 09/12/2026: company/outreach/new-pitches-09-12-2026.md; SEND-QUEUE rows 41-48 queued for the next 1 PM ET pitch-sender batch under standing send permission.
+## First pitches SENT 10/12/2026 5:10–5:13 AM Sydney (Daily pitch sender): Des Moines, IA and Little Rock, AR
+Drafts: /workspace/company/outreach/new-pitches-09-12-2026.md. Locked first-pitch AIDA hook, no price. Queued 09/12/2026 under standing send permission Adam 03/12/2026 (t697u). Sent by the Daily pitch sender on 10/12/2026 5:10–5:13 AM Sydney (1 PM New York Wed 09/12/2026) from adam@howtodumpit.com, new threads, 8pt opt-out HTML. Pre-send Gmail (all mail incl. spam/trash) and SUPPRESSION-LIST.md: 0 prior messages, no replies, no opt-outs. First nudges due 17/12/2026. Do not resend.
+
+| Org | City | First name (source) | To | Status |
+|---|---|---|---|---|
+| Osprey Hauling & Junk Removal | Des Moines, IA | – (team greeting) | info@ospreyhauling515.com | Listing LIVE. Pitch SENT 10/12/2026 5:10:34 AM Sydney (msg 1a25c00026db9677). First nudge due 17/12/2026. Do not resend. |
+| AB Junk Removal | Des Moines, IA | – (team greeting) | info@abjremoval.com | Listing LIVE. Pitch SENT 10/12/2026 5:11:11 AM Sydney (msg 1a25c0092adf8000). First nudge due 17/12/2026. Do not resend. |
+| All Junk Solutions | Des Moines, IA | – (team greeting) | info@alljunksolutions.com | Listing LIVE. Pitch SENT 10/12/2026 5:11:35 AM Sydney (msg 1a25c00f1d1ab0bc). First nudge due 17/12/2026. Do not resend. |
+| JB Junk Removal | Des Moines, IA | – (team greeting) | jbjunkremoval515@gmail.com | Listing LIVE. Pitch SENT 10/12/2026 5:12:00 AM Sydney (msg 1a25c01548b20e79). First nudge due 17/12/2026. Do not resend. |
+| Rhino Junk Removers | Little Rock, AR | – (team greeting) | info@rhinojunkremovers.com | Listing LIVE. Pitch SENT 10/12/2026 5:12:29 AM Sydney (msg 1a25c01c550fee51). First nudge due 17/12/2026. Do not resend. |
+| The Junk Cowboys | Little Rock, AR | – (team greeting) | alex@junkcowboys.com | Listing LIVE. Pitch SENT 10/12/2026 5:12:58 AM Sydney (msg 1a25c02357f0afe2). First nudge due 17/12/2026. Do not resend. |
+| Big Rock Junk Removal | Little Rock, AR | – (team greeting) | bigrockjunk@gmail.com | Listing LIVE. Pitch SENT 10/12/2026 5:13:25 AM Sydney (msg 1a25c029dc4df230). First nudge due 17/12/2026. Do not resend. |
+| Junk Monkey | Little Rock, AR | – (team greeting) | contact@junkmonkey.pro | Listing LIVE. Pitch SENT 10/12/2026 5:13:52 AM Sydney (msg 1a25c0308a365f6f). First nudge due 17/12/2026. Do not resend. |
+
