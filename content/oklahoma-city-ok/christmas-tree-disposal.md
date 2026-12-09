@@ -22,7 +22,7 @@ exclude_partners: ["Central Oklahoma Habitat for Humanity ReStores"]
 
 ## Drop It Off Yourself: OKC Parks Tree Mulching {#mulch}
 
-**2026-27 dates: not published.** The latest City article we found, dated December 16, 2025, describes last season. ([City of OKC: Residents Can Mulch or Dispose of Live Christmas Trees](https://www.okc.gov/News-articles/OKC-residents-can-mulch-or-dispose-of-live-Christmas-trees))
+**2026-27 dates: not published** as of November 16, 2026. The latest City article we found, dated December 16, 2025, describes last season. The City's site could not be verified on December 9, 2026 (it returned errors to our checker), so check the link before you drive. ([City of OKC: Residents Can Mulch or Dispose of Live Christmas Trees](https://www.okc.gov/News-articles/OKC-residents-can-mulch-or-dispose-of-live-Christmas-trees))
 
 Last season, residents could drop off natural trees from December 26, 2025, through January 15, 2026, at two parks:
 

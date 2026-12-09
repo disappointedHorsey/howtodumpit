@@ -48,7 +48,7 @@ BANNED = [
 
 BANNED = [b for b in BANNED if b[1]]
 # Official program names that legitimately contain an otherwise-banned phrase.
-ALLOW_PHRASES = []
+ALLOW_PHRASES = ["We Haul LLC"]  # business name (Tallahassee listing, 12/09/2026), not a claim that HowToDumpIt hauls
 
 BRITISH = re.compile(r"(?i)\b(colour(s|ed|ful|ing)?|centres?|tyres?|specialis(e|ed|es|ing|t|ts)|analys(e|ed|ing)|favourites?|favourite|organis(e|ed|es|ing|ation|ations)|cancell(ed|ing)|labour|behaviour|licence|metres?|litres?|recognis(e|ed|es|ing)|apologis(e|ed|es|ing)|neighbour(s|hood|hoods)?|catalogue|travell(ed|ing)|modell(ed|ing)|fulfil(?!l))\b")
 

@@ -159,6 +159,8 @@ Metro's Christmas tree recycling page, checked December 1, 2026, says cut-up tre
 
 Fees and set-out rules can change, and they differ in nearby cities. Confirm the current charge with your hauler or Metro at 503-234-3000 before collection day. Metro also keeps a database of nonprofit pickup fundraisers when those are running.
 
+For a side-by-side look at every option, including the Christmas week 2026 schedule, see [Christmas tree recycling in Portland](/portland-or/christmas-tree-disposal/).
+
 If you cannot get the tree to the cart, a junk removal company listed on this page may offer Christmas tree pickup. HowToDumpIt does not haul anything. See our [Christmas Tree Disposal](/christmas-tree-disposal/) guide for other cities.
 
 *Rules, hours, fees and schedules change. Confirm on the linked official page, with Metro (503-234-3000) or by calling PDX 311 (311 or 503-823-4000) before you set anything out or drive anywhere.*

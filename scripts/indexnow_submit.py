@@ -50,8 +50,13 @@ def main(argv):
     base, key = cfg()
     dry = "--dry-run" in argv
     args = [a for a in argv if a != "--dry-run"]
-    if not args:
-        print(__doc__); return 2
+    if not args or args[0] in ("-h", "--help"):
+        print(__doc__); return 0 if args else 2
+    # Never submit a stray flag (e.g. "-h") as a URL path (fix 12/09/2026).
+    bad = [a for i, a in enumerate(args) if a.startswith("-")
+           and not (i == 0 and a in ("--all", "--since"))]
+    if bad:
+        print(f"indexnow: unknown option(s) {bad}; nothing submitted"); return 2
     if args[0] == "--all":
         sm = (ROOT / "public" / "sitemap.xml").read_text()
         urls = re.findall(r"<loc>([^<]+)</loc>", sm)
