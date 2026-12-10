@@ -458,3 +458,9 @@ Drafts: /workspace/company/outreach/new-pitches-10-12-2026.md. Locked first-pitc
 | Tally Titans Junk Removal | Tallahassee, FL | Jacob (owner Jacob Kever, own site) | tallytitansjunkremoval@gmail.com | Listing LIVE. Pitch SENT 11/12/2026 5:09:06 AM Sydney (msg 1a26125061243286). First nudge due 18/12/2026. Do not resend. |
 | Get It Done, LLC | Tallahassee, FL | – (team greeting) | getitdonetallahassee@gmail.com | Listing LIVE. Pitch SENT 11/12/2026 5:09:33 AM Sydney (msg 1a26125700a6d716). First nudge due 18/12/2026. Do not resend. Weakest fit: demolition/debris removal. |
 
+
+## Nudge run 11/12/2026 5:07–5:16 AM Sydney (Daily nudges, 1 PM New York Thu 10/12)
+
+21 nudges SENT from adam@, threaded, 8pt opt-out HTML, verified in Gmail Sent. Ledger: company/outreach/NUDGE-SEND-LEDGER-11-12-2026.md.
+- #3 FINAL x17 (now at the 3-nudge limit, never contact again): Higgins, Hatfield, Habitat MidOhio ReStore (Columbus); Epic, Duval (Jacksonville); Highwayman TLC, Call Bruno, EarthWise, Clear It (Long Beach); Haven Haulin' (Nashville); ClearOut, Reset Advantage, Diaz, DP'S (Oakland); Kiger, Hampton, Omaha Junk Squad (Omaha).
+- #2 x4: Forward Junk Removal, North Shore, Junkin Jack, Big Guys Hauling (Madison). #3 FINAL due on or after 18/12/2026.
