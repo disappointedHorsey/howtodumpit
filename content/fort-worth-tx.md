@@ -126,11 +126,9 @@ Not sure where something goes? Use the City's Waste Wizard or Garbage & Recyclin
 
 ## Christmas Trees {#christmas-trees}
 
-**Christmas tree short answer:** The latest official City of Fort Worth guidance we could verify is a December 28, 2022 news release. 2025-26 and 2026-27 Christmas tree dates were not found on fortworthtexas.gov during this November 10, 2026 check. Confirm with 311 (817-392-1234) before you set a tree out.
+**Christmas tree short answer:** The City of Fort Worth's December 8, 2026, holiday notice says live Christmas trees and wreaths can go curbside with your regular weekly yard waste collection. If a tree won't fit the green yard cart, cut it into pieces less than 8 feet long and set them in a yard pile. Remove all decorations, ornaments, lights and the stand first. Artificial trees go in the brown garbage cart. Live trees can also go to any of the City's four drop-off stations to be mulched. ([City of Fort Worth: Rethink Waste During the Holidays](https://www.fortworthtexas.gov/news/2026/12/Rethink-waste-during-the-holidays))
 
-That 2022 release said live Christmas trees can go out with normal weekly yard waste pickup after the holidays. Trees had to be less than 8 feet long (cut in two pieces if needed). Remove all decorations, lights and tree stands, and do not put the tree in a plastic bag. Flocked trees were accepted. Artificial trees were to go in the brown garbage cart. Residents could also take trees to any of the City's four drop-off stations: 2400 Brennan Avenue; 5150 Martin Luther King Freeway; 6260 Old Hemphill Road; and 301 Hillshire Drive. Trees with decorations left on were to be placed in the trash at the stations; otherwise they would be recycled. ([City of Fort Worth: Place Real Christmas Trees Curbside or Drop Them Off](https://www.fortworthtexas.gov/news/2022/12/xmas-trees))
-
-The City's current [Yard Trimmings](https://www.fortworthtexas.gov/departments/environmental-services/solidwaste/yardtrimmings) page still lists those four drop-off stations (Tuesday-Friday 8 a.m.-5 p.m., Saturday 8 a.m.-noon; closed Sunday and Monday) but does not mention Christmas trees by name.
+The City's [Drop-Off Stations](https://www.fortworthtexas.gov/departments/environmental-services/solidwaste/dropoff) page lists the four sites (2400 Brennan Avenue; 5150 Martin Luther King Freeway; 6260 Old Hemphill Road; 301 Hillshire Drive), open Tuesday-Friday 8 a.m.-5 p.m. and Saturday 8 a.m.-noon, closed Sunday, Monday, Christmas Day and New Year's Day.
 
 For a side-by-side look at every option, including the Christmas week 2026 schedule, see [Christmas tree pickup in Fort Worth](/fort-worth-tx/christmas-tree-disposal/).
 

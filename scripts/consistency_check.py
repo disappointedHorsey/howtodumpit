@@ -173,6 +173,7 @@ FRANCHISE_ALLOW = {
     "colorado-springs-co": {"Republic Services"},
     "albuquerque-nm": {"Waste Management"},
     "boise-id": {"Republic Services"},
+    "providence-ri": {"Waste Management"},
 }
 
 def norm(s):

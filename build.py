@@ -89,6 +89,7 @@ CITY_COORDS = {
     "des-moines-ia": (41.5868, -93.6250),
     "little-rock-ar": (34.7465, -92.2896),
     "tallahassee-fl": (30.4383, -84.2807),
+    "providence-ri": (41.8240, -71.4128),
     "washington-dc": (38.9072, -77.0369),
 }
 NEARBY_COUNT = 5

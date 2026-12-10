@@ -1,20 +1,20 @@
 ---
 title: "Christmas Tree Recycling in Detroit, MI"
 description: "Christmas tree disposal in Detroit: 2026-27 pickup dates not yet posted. Last season, DPW collected trees at the curb in the first two weeks of January."
-verified: 2026-11-25
+verified: 2026-12-10
 short: "Christmas Tree Disposal"
 parent_city: detroit-mi
 exclude_partners: ["Furniture Bank of Metro Detroit"]
 ---
 # Christmas Tree Recycling in Detroit, MI (2026-27)
 
-**Quick answer:** Last season, the City of Detroit Department of Public Works collected Christmas trees at the curb during the first two weeks of January. The 2026-27 pickup notice had not been posted when we checked on November 25, 2026, and regular yard-waste collection ends December 19, 2026. If you'd rather not wait or haul it yourself, call one of the local junk removal companies below.
+**Quick answer:** Last season, the City of Detroit Department of Public Works collected Christmas trees at the curb during the first two weeks of January. The 2026-27 pickup notice had not been posted when we checked on December 10, 2026, and regular yard-waste collection ends December 19, 2026. If you'd rather not wait or haul it yourself, call one of the local junk removal companies below.
 
-*Last verified November 25, 2026, against official City of Detroit Department of Public Works pages, linked in each section below.*
+*Last verified December 10, 2026, against official City of Detroit Department of Public Works pages, linked in each section below.*
 
 ## Free: DPW Christmas Tree Pickup {#tree-pickup}
 
-- **2026-27 dates: not published** (checked November 25, 2026). The latest City notice is last season's.
+- **2026-27 dates: not published** (checked December 10, 2026). The latest City notice is last season's.
 - **Last season (2025-26):** a City news post dated December 9, 2025, said "Christmas trees will be collected during the first two weeks of January." It did not list set-out rules or size limits. ([City of Detroit: Christmas Tree Pick-up Information](https://detroitmi.gov/news/christmas-tree-pick-information))
 - **Prep:** no official prep rules were posted; ask DPW at (313) 876-0004 how to set the tree out.
 - **The catch:** the pickup is a short window, and DPW's regular yard-waste season runs only **March 30 to December 19, 2026**. ([City of Detroit: 2026 Curbside Collection Guide (PDF)](https://detroitmi.gov/sites/detroitmi.localhost/files/2026-02/2026%20DPW_CurbsideColl_2026_021226.pdf))
@@ -49,7 +49,7 @@ Curbside bulk, mattresses and drop-off centers: see the [Detroit junk disposal g
 
 ### When does Detroit pick up Christmas trees?
 
-Last season, during the first two weeks of January. The 2026-27 dates hadn't been posted as of November 25, 2026.
+Last season, during the first two weeks of January. The 2026-27 dates hadn't been posted as of December 10, 2026.
 
 ### Can I put my Christmas tree out with yard waste in Detroit?
 

@@ -14,7 +14,7 @@ exclude_partners: ["Habitat for Humanity of Greater Los Angeles ReStore"]
 
 ## Free: LASAN Christmas Tree Recycling {#tree-collection}
 
-- **2026-27 dates: not published** (checked November 18, 2026). LASAN's tree page still shows last season's dates. ([LASAN: Christmas Tree Recycling](https://sanitation.lacity.gov/services/christmas-tree-recycling))
+- **2026-27 dates: not published** (checked November 18, 2026). LASAN's tree page still showed last season's dates. On December 10, 2026, the page could not be verified: it returned an error to our checker and timed out, so check it yourself before you go. ([LASAN: Christmas Tree Recycling](https://sanitation.lacity.gov/services/christmas-tree-recycling))
 - **Rules on that page:** remove all ornaments, tinsel, lights, decorations and tree stands; only bare, real trees are recycled. Flocked (fake-snow) and artificial trees can't be recycled: cut them up and put them in your black trash bin. ([LASAN: Christmas Tree Recycling](https://sanitation.lacity.gov/services/christmas-tree-recycling))
 - **Last season (2025-26) curbside:** trees were collected on your regular trash day until January 31. Cut the tree to fit inside your green bin with the lid closed, or set the whole bare tree at the curb next to the green bin. ([LASAN: Christmas Tree Recycling](https://sanitation.lacity.gov/services/christmas-tree-recycling))
 - **Big or late trees:** if the tree is taller than 6 feet, or you miss the January 31 deadline, schedule a bulky item pickup through the 24-hour Customer Care Center (1-800-773-2489) or the MyLA311 app. ([LASAN: Christmas Tree Recycling](https://sanitation.lacity.gov/services/christmas-tree-recycling))

@@ -128,11 +128,13 @@ Questions? Call **311** (**901-636-6500**). ([City of Memphis: Household Garbage
 
 ## Christmas Trees {#christmas-trees}
 
-**Christmas tree short answer:** A December 31, 2025 City of Memphis Storm Water news release said residents could recycle a tree or leave it out for curbside pickup. 2026-27 dates were not published as of November 10, 2026.
+**Christmas tree short answer:** A December 31, 2025 City of Memphis Storm Water news release said residents could recycle a tree or leave it out for curbside pickup. 2026-27 dates were not published as of December 10, 2026.
 
 **Last season (2025-26):** The Shelby County Division of Public Works accepted Christmas trees at 105 South Germantown Road from December 26, 2025, through January 16, 2026. All stands, lights and decorations had to be removed. Collected trees were recycled into mulch, to be made available to residents on Earth Day or at the America Recycles event in the fall. The City of Memphis Solid Waste Department also said it would provide curbside pickup of live trees along with trash collection on your scheduled trash day. The release pointed residents to the Memphis Curbside Collection app for service notifications. ([Memphis Storm Water: December 2025 Press Release](https://www.memphisstormwater.com/news/2025/12/31/december-press-release))
 
 Do not dump trees into storm drains or waterways. For questions, the Storm Water Department listed 901-636-4349 and memphisstormwater.com. Confirm this season with Solid Waste or 311 before you set a tree out.
+
+For a side-by-side look at every option, including last year's Christmas week schedule, see [Christmas tree pickup in Memphis](/memphis-tn/christmas-tree-disposal/).
 
 If you missed the window, a junk removal company listed on this page may offer Christmas tree pickup. HowToDumpIt does not haul anything. See our [Christmas Tree Disposal](/christmas-tree-disposal/) guide for other cities.
 

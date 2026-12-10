@@ -1,20 +1,20 @@
 ---
 title: "Christmas Tree Recycling in Houston, TX"
 description: "Christmas tree disposal in Houston: 2026-27 dates not yet posted. Last season's free drop-off ran December 26-January 23 at 20 sites. Holidays, local haulers."
-verified: 2026-11-25
+verified: 2026-12-10
 short: "Christmas Tree Disposal"
 parent_city: houston-tx
 exclude_partners: ["Houston Habitat for Humanity ReStore"]
 ---
 # Christmas Tree Recycling in Houston, TX (2026-27)
 
-**Quick answer:** The City of Houston recycles natural Christmas trees at drop-off sites after the holidays, but it had not posted 2026-27 dates or sites when we checked on November 25, 2026. Last season, bare trees were taken from December 26, 2025, through January 23, 2026, at 20 locations. If you'd rather not haul the tree yourself, call one of the local junk removal companies below.
+**Quick answer:** The City of Houston recycles natural Christmas trees at drop-off sites after the holidays, but it had not posted 2026-27 dates or sites when we checked on December 10, 2026. Last season, bare trees were taken from December 26, 2025, through January 23, 2026, at 20 locations. If you'd rather not haul the tree yourself, call one of the local junk removal companies below.
 
-*Last verified November 25, 2026, against official City of Houston Solid Waste Management pages, linked in each section below.*
+*Last verified December 10, 2026, against official City of Houston Solid Waste Management pages, linked in each section below.*
 
 ## Free: City of Houston Holiday Tree Recycling {#tree-recycling}
 
-- **2026-27 dates: not published** (checked November 25, 2026). The latest official notice is the December 22, 2025, release for last season. ([City of Houston: Tree Recycling Release, December 22, 2025](https://www.houstontx.gov/solidwaste/press-12222025.html))
+- **2026-27 dates: not published** (checked December 10, 2026). The latest official notice is the December 22, 2025, release for last season. ([City of Houston: Tree Recycling Release, December 22, 2025](https://www.houstontx.gov/solidwaste/press-12222025.html))
 - **Last season (2025-26):** drop-off ran from Friday, December 26, 2025, through Friday, January 23, 2026, at 20 recycling locations. Trees were turned into mulch and compost for parks, community gardens and other green spaces.
 - **Prep:** remove all lights, ornaments, tinsel, wire, nails and stands. Flocked, painted or artificial trees can't be recycled.
 - **The catch:** the release names drop-off sites only, with no curbside tree program, so you'll need to drive the tree to a site once the City posts this season's list.
@@ -39,7 +39,9 @@ The release also listed 11 yards run by a private mulch company across the Houst
 
 ## Christmas Week 2026 {#christmas-week}
 
-Christmas Eve (Thursday, December 24, 2026) and Christmas Day (Friday, December 25, 2026) are on the City's 2026 holiday schedule, and New Year's Day (Friday, January 1, 2027) is on the 2027 schedule. The City had not posted how routes shift that week when we checked; use the HTX Collects app or 311 for your address. Heavy trash (bulk and tree waste) is collected in December for eligible City curbside addresses, on your assigned week. ([City of Houston: Holiday Schedule](https://www.houstontx.gov/solidwaste/holiday))
+**Posted (checked December 10, 2026):** curbside collection runs as usual on Christmas Eve, Thursday, December 24, 2026. There's **no garbage, recycling, heavy trash or yard waste collection on Christmas Day, Friday, December 25**; Friday routes are collected **Saturday, December 26**. New Year's Day works the same way: no collection Friday, January 1, 2027, and Friday routes are collected **Saturday, January 2**. Residential drop-off centers and recycling centers are closed December 24, December 25 and January 1. ([City of Houston: Holiday Schedule](https://houstontx.gov/solidwaste/holiday.html))
+
+Heavy trash (bulk and tree waste) is collected in even-numbered months, including December, for eligible City curbside addresses. ([City of Houston: Heavy Trash Collection](https://houstontx.gov/solidwaste/heavytrash.html))
 
 ## Compare Your Options {#compare}
 
@@ -57,7 +59,7 @@ Heavy trash, mattresses and drop-off sites: see the [Houston junk disposal guide
 
 ### When does Houston Christmas tree recycling start?
 
-The City hadn't posted 2026-27 dates as of November 25, 2026. Last season, drop-off started Friday, December 26, 2025, and ran through Friday, January 23, 2026.
+The City hadn't posted 2026-27 dates as of December 10, 2026. Last season, drop-off started Friday, December 26, 2025, and ran through Friday, January 23, 2026.
 
 ### Where can I drop off my Christmas tree in Houston?
 
