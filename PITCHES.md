@@ -447,3 +447,14 @@ Drafts: /workspace/company/outreach/new-pitches-09-12-2026.md. Locked first-pitc
 - #3 FINAL x10: Antonio's (Baltimore), Music City (Nashville), KO (Oklahoma City), Los Angeles Junk Removal & Hauling, Living Clean, Tom's Help MN, Arturo's, Junk N My Trunk, Viking (Minneapolis), Ascent (San Antonio). Now at the 3-nudge limit.
 Not nudged: Trash and Dash (Shawn, replied), Urban Junk Masters (bounce).
 Tallahassee x4 first pitches DRAFTED, NOT SENT 10/12/2026: company/outreach/new-pitches-10-12-2026.md; SEND-QUEUE rows 49-52.
+
+## First pitches SENT 11/12/2026 5:08–5:09 AM Sydney (Daily pitch sender): Tallahassee, FL
+Drafts: /workspace/company/outreach/new-pitches-10-12-2026.md. Locked first-pitch AIDA hook, no price. Queued 10/12/2026 under standing send permission Adam 03/12/2026 (t697u). Sent by the Daily pitch sender on 11/12/2026 5:08–5:09 AM Sydney (1 PM New York Thu 10/12/2026) from adam@howtodumpit.com, new threads, 8pt opt-out HTML. Pre-send Gmail (all mail incl. spam/trash) and SUPPRESSION-LIST.md: 0 prior messages, no replies, no opt-outs. First nudges due 18/12/2026. Do not resend.
+
+| Org | City | First name (source) | To | Status |
+|---|---|---|---|---|
+| Countryside Hauling | Tallahassee, FL | – (team greeting) | info@countrysidehauling.com | Listing LIVE. Pitch SENT 11/12/2026 5:08:08 AM Sydney (msg 1a261242734e02cb). First nudge due 18/12/2026. Do not resend. |
+| We Haul LLC | Tallahassee, FL | – (team greeting) | wehaul850@gmail.com | Listing LIVE. Pitch SENT 11/12/2026 5:08:38 AM Sydney (msg 1a261249bb67165d). First nudge due 18/12/2026. Do not resend. |
+| Tally Titans Junk Removal | Tallahassee, FL | Jacob (owner Jacob Kever, own site) | tallytitansjunkremoval@gmail.com | Listing LIVE. Pitch SENT 11/12/2026 5:09:06 AM Sydney (msg 1a26125061243286). First nudge due 18/12/2026. Do not resend. |
+| Get It Done, LLC | Tallahassee, FL | – (team greeting) | getitdonetallahassee@gmail.com | Listing LIVE. Pitch SENT 11/12/2026 5:09:33 AM Sydney (msg 1a26125700a6d716). First nudge due 18/12/2026. Do not resend. Weakest fit: demolition/debris removal. |
+
