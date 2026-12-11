@@ -1,20 +1,20 @@
 ---
 title: "Christmas Tree Drop-Off in San Antonio, TX"
 description: "Christmas tree disposal in San Antonio: drop-off at four City centers in the first two weeks of January. 2026-27 status, holiday schedule, local haulers."
-verified: 2026-11-25
+verified: 2026-12-11
 short: "Christmas Tree Disposal"
 parent_city: san-antonio-tx
 exclude_partners: ["Habitat for Humanity of San Antonio Habitat Home Center"]
 ---
 # Christmas Tree Drop-Off in San Antonio, TX (2026-27)
 
-**Quick answer:** The City of San Antonio takes live Christmas trees at its drop-off centers during the first two weeks of January each year and turns them into mulch. The 2027 dates weren't posted when we checked on November 25, 2026; last season ran January 3-14, 2026, at four centers. If you'd rather not haul the tree yourself, call one of the local junk removal companies below.
+**Quick answer:** The City of San Antonio takes live Christmas trees at its drop-off centers during the first two weeks of January each year and turns them into mulch. The 2027 dates weren't posted when we checked on December 11, 2026; last season ran January 3-14, 2026, at four centers. If you'd rather not haul the tree yourself, call one of the local junk removal companies below.
 
-*Last verified November 25, 2026, against official City of San Antonio Solid Waste Management Department pages, linked in each section below.*
+*Last verified December 11, 2026, against official City of San Antonio Solid Waste Management Department pages, linked in each section below.*
 
 ## Free: City of San Antonio Christmas Tree Drop-Off {#tree-drop-off}
 
-- **2026-27 dates: not published** (checked November 25, 2026). The official page still shows the 2026 dates (January 3-14, 2026) and says drop-off is offered during the first two weeks of January each year. ([City of San Antonio: Christmas Tree Drop-Off](https://www.sa.gov/Directory/Departments/SWMD/Brush-Bulky/Christmas-Tree))
+- **2026-27 dates: not published** (checked December 11, 2026). The official page still shows the 2026 dates (January 3-14, 2026) and says drop-off is offered during the first two weeks of January each year. ([City of San Antonio: Christmas Tree Drop-Off](https://www.sa.gov/Directory/Departments/SWMD/Brush-Bulky/Christmas-Tree))
 - **Prep:** live trees only. If the tree is over 6 feet, cut it in half. Remove all lights, decorations and stands, even wooden ones, and don't bag the tree.
 - **Not accepted:** live wreaths, garlands and plants.
 - **Tarp law:** cover brush loads with a tarp or a $5 penalty may be assessed.
@@ -53,7 +53,7 @@ Brush and bulky collection, mattresses and drop-off centers: see the [San Antoni
 
 ### When is Christmas tree drop-off in San Antonio?
 
-During the first two weeks of January. The 2027 dates weren't posted as of November 25, 2026; last season ran January 3-14, 2026.
+During the first two weeks of January. The 2027 dates weren't posted as of December 11, 2026; last season ran January 3-14, 2026.
 
 ### Where can I drop off my Christmas tree in San Antonio?
 

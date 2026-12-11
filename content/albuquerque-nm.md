@@ -146,6 +146,8 @@ Drop-off sites: Eagle Rock Convenience Center, 6301 Eagle Rock NE, 505-768-3925;
 
 Questions: Solid Waste Management Department, 505-761-8100, or 311 (505-768-2000).
 
+For a side-by-side look at every option, including the Christmas week schedule, see [Christmas tree recycling in Albuquerque](/albuquerque-nm/christmas-tree-disposal/).
+
 If you cannot get to a drop-off site, a junk removal company listed on this page may offer Christmas tree pickup. HowToDumpIt does not haul anything. See our [Christmas Tree Disposal](/christmas-tree-disposal/) guide for other cities.
 
 *Rules, fees and hours change. Confirm on the linked official page or with the City before you set anything out or drive anywhere.*

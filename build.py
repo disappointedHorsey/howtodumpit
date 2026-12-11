@@ -90,6 +90,7 @@ CITY_COORDS = {
     "little-rock-ar": (34.7465, -92.2896),
     "tallahassee-fl": (30.4383, -84.2807),
     "providence-ri": (41.8240, -71.4128),
+    "montgomery-al": (32.3792, -86.3077),
     "washington-dc": (38.9072, -77.0369),
 }
 NEARBY_COUNT = 5

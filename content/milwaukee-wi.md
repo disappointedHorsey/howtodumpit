@@ -147,7 +147,9 @@ Questions? Call **414-286-CITY (2489)**. ([City of Milwaukee: Bulky Item Pickup]
 
 Residents must submit a request at Click-4-Action or call 414-286-CITY (2489). Trees can also be taken to Drop Off Centers for composting. Trees must be bare, with all decorations removed, before disposal. Wreaths can be collected for composting if you remove all decorations, wire and plastic, and submit the same kind of request. Artificial trees can be placed at the garbage collection point. The directory also points to seasonal updates on the City site. ([City of Milwaukee: Recycling Directory](https://city.milwaukee.gov/recycle/what/Recycling-Directory))
 
-That December 26-January 31 window is the current official instruction we read on November 10, 2026; it does not name a year. Confirm the seasonal update before you set a tree out.
+That December 26-January 31 window is the current official instruction we read on December 11, 2026; it does not name a year. Confirm the seasonal update before you set a tree out.
+
+For a side-by-side look at every option, including Drop Off Center hours and fees, see [Christmas tree pickup in Milwaukee](/milwaukee-wi/christmas-tree-disposal/).
 
 If you cannot get the tree to the collection point, a junk removal company listed on this page may offer Christmas tree pickup. HowToDumpIt does not haul anything. Other cities are in our [Christmas Tree Disposal](/christmas-tree-disposal/) guide.
 

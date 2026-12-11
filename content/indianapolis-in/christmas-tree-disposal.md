@@ -1,28 +1,27 @@
 ---
 title: "Christmas Tree Recycling in Indianapolis, IN"
-description: "Christmas tree disposal in Indianapolis: 2026-27 drop-off dates not yet posted. Last season's free park drop-off ran December 25-January 31 at seven parks."
-verified: 2026-11-25
+description: "Christmas tree disposal in Indianapolis: free drop-off at seven City parks, December 21-January 31, dawn to dusk, for Marion County residents. Local haulers."
+verified: 2026-12-11
 short: "Christmas Tree Disposal"
 parent_city: indianapolis-in
 exclude_partners: ["Greater Indy Habitat for Humanity ReStores"]
 ---
 # Christmas Tree Recycling in Indianapolis, IN (2026-27)
 
-**Quick answer:** Indianapolis asks Marion County residents to drop off bare, real Christmas trees at City park sites so they can be mulched, but it had not posted 2026-27 dates or sites when we checked on November 25, 2026. Last season, drop-off ran from December 25, 2025, through January 31, 2026, dawn to dusk, at seven parks. If you'd rather not haul the tree yourself, call one of the local junk removal companies below.
+**Quick answer:** Marion County residents can drop off bare, real Christmas trees free at seven City park sites from Monday, December 21, until Sunday, January 31, dawn to dusk, to be turned into mulch. The City's page still labels this the "2025-2026 season," but those weekdays match December 21, 2026, through January 31, 2027. If you'd rather not haul the tree yourself, call one of the local junk removal companies below.
 
-*Last verified November 25, 2026, against official Indy.gov Department of Public Works pages, linked in each section below.*
+*Last verified December 11, 2026, against official Indy.gov Department of Public Works pages, linked in each section below.*
 
 ## Free: Indianapolis Christmas Tree Drop-Off {#tree-drop-off}
 
-- **2026-27 dates: not published** (checked November 25, 2026). The City's page still shows the 2025-26 season. ([Indy.gov: Christmas Tree Disposal](https://www.indy.gov/activity/christmas-tree-disposal))
-- **Last season (2025-26):** Thursday, December 25, 2025, until Wednesday, January 31, 2026, from dawn until dusk. Collected trees were mulched into soil blends by GreenCycle.
-- **Prep:** remove the tree stand and all ornaments, tinsel, lights and decorations.
+- **Dates posted (checked December 11, 2026):** from **Monday, December 21, until Sunday, January 31, dawn to dusk**. The page calls it the "2025-2026 season," but December 21 falls on a Monday and January 31 on a Sunday only in 2026-27, so confirm with the Department of Public Works (317-327-4000) if the label matters to you. ([Indy.gov: Christmas Tree Disposal](https://www.indy.gov/activity/christmas-tree-disposal))
+- **Prep:** remove the tree stand and all ornaments, tinsel, lights and decorations. Collected trees are mulched into soil blends by GreenCycle.
 - **Who can use it:** Marion County residents only; not for commercial use.
 - **The catch:** you have to drive the tree to a listed park. Leaving a tree anywhere not on the list counts as illegal dumping, with fines of up to $3,000, and the City warns the parks can change from year to year.
 
-## Drop It Off Yourself: Last Season's Park Sites {#drop-off}
+## Drop It Off Yourself: Park Sites {#drop-off}
 
-These were the 2025-26 sites. Confirm the new list on the official page before you drive. ([Christmas Tree Disposal](https://www.indy.gov/activity/christmas-tree-disposal))
+These are the seven sites on the City's page as of December 11, 2026. ([Christmas Tree Disposal](https://www.indy.gov/activity/christmas-tree-disposal))
 
 | Park | Address | Where to Leave It |
 |---|---|---|
@@ -43,7 +42,7 @@ Christmas Day and New Year's Day are on the City's slide schedule: trash, heavy 
 | Option | Cost | When | Effort |
 |---|---|---|---|
 | Local junk removal company | Ask for a quote (we don't post prices) | When the company can book you | They carry it out for you |
-| City park drop-off | Free for Marion County residents, per the City | 2026-27 not published; last season December 25-January 31, dawn to dusk | Strip the tree and drive it to a listed park |
+| City park drop-off | Free for Marion County residents, per the City | December 21-January 31, dawn to dusk | Strip the tree and drive it to a listed park |
 
 ## More for Indianapolis {#more}
 
@@ -53,11 +52,11 @@ Heavy trash, mattresses and the transfer station: see the [Indianapolis junk dis
 
 ### Where can I drop off my Christmas tree in Indianapolis?
 
-Last season, at seven City parks: Ellenberger, Garfield, Northwestway, Perry, Riverside, Sahm and Riverwood. The 2026-27 list wasn't posted when we checked.
+At seven City parks: Ellenberger, Garfield, Northwestway, Perry, Riverside, Sahm and Riverwood. Only Marion County residents can use them.
 
 ### When does Indianapolis Christmas tree recycling start?
 
-Last season it started on Christmas Day, December 25, 2025, and ran through January 31, 2026. The 2026-27 dates hadn't been posted as of November 25, 2026.
+The City's page lists Monday, December 21, through Sunday, January 31, dawn to dusk.
 
 ### Can I leave my Christmas tree at any Indianapolis park?
 

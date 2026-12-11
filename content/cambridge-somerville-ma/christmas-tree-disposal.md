@@ -1,16 +1,16 @@
 ---
 title: "Christmas Tree Pickup: Cambridge & Somerville"
 description: "Christmas tree pickup in Cambridge and Somerville, MA: curbside on trash day in January, Cambridge Recycle Center drop-off, holiday delays and local haulers."
-verified: 2026-12-01
+verified: 2026-12-11
 short: "Christmas Tree Disposal"
 parent_city: cambridge-somerville-ma
 exclude_partners: ["Habitat for Humanity Greater Boston ReStore"]
 ---
 # Christmas Tree Pickup in Cambridge and Somerville, MA (2026-27)
 
-**Quick answer:** Somerville picks up bare, unbagged trees curbside on your regular trash day through January. Cambridge collects bare trees curbside on your regular collection day during the first two weeks of January, but had not posted exact 2026-27 dates or Recycle Center drop-off dates when we checked on December 1, 2026. For pickup on your schedule, call one of the local junk removal companies below.
+**Quick answer:** Somerville picks up bare, unbagged trees curbside on your regular trash day through January. Cambridge collects bare trees curbside on your regular collection day during the first two weeks of January, but had not posted exact 2026-27 dates or Recycle Center drop-off dates when we checked on December 11, 2026. For pickup on your schedule, call one of the local junk removal companies below.
 
-*Last verified December 1, 2026, against official City of Somerville and City of Cambridge pages, linked in each section below.*
+*Last verified December 11, 2026, against official City of Somerville and City of Cambridge pages, linked in each section below.*
 
 ## Free: Somerville Christmas Tree Curbside Pickup {#somerville}
 
@@ -22,7 +22,7 @@ exclude_partners: ["Habitat for Humanity Greater Boston ReStore"]
 ## Free: Cambridge DPW Christmas Tree Collection {#cambridge}
 
 - **Rule (standing):** Christmas trees are collected curbside on the same day as trash, recycling and compost collection during the first two weeks of January. Trees must be bare, with no decorations, and not bagged. ([City of Cambridge: Yard Waste Pick Up](https://www.cambridgema.gov/services/yardwastepickup))
-- **2026-27 dates: not published** (checked December 1, 2026).
+- **2026-27 dates: not published** (checked December 11, 2026).
 - **Last season (2025-26):** Cambridge DPW picked up natural trees with no decorations or bags on regular curbside collection days between January 2 and 14, 2026. ([City of Cambridge: Christmas Eve, Christmas Day and New Year's Day Holiday Closures and Service Information](https://www.cambridgema.gov/news/2025/12/christmasevechristmasdayandnewyearsdayholidayclosuresandserviceinfo))
 - **Questions:** Cambridge DPW, 617-349-4800. ([City of Cambridge: Curbside Collections](https://www.cambridgema.gov/services/curbsidecollections))
 - **The catch:** the curbside window was only two weeks last season.
@@ -31,7 +31,7 @@ exclude_partners: ["Habitat for Humanity Greater Boston ReStore"]
 
 - **Last season (2025-26):** after January 14, Cambridge residents could bring trees to the Recycle Center during open hours through January 31, 2026. ([City of Cambridge holiday service notice](https://www.cambridgema.gov/news/2025/12/christmasevechristmasdayandnewyearsdayholidayclosuresandserviceinfo))
 - **Where and when:** 147 Hampshire St., in the back right corner of the Public Works yard. Open Tuesdays and Thursdays 4-7:30 p.m. and Saturdays 9 a.m.-4 p.m. Open to all Cambridge residents. ([City of Cambridge: Recycling Center](https://www.cambridgema.gov/services/recyclingcenter))
-- **Somerville:** we found no Somerville tree drop-off site on official City pages as of December 1, 2026.
+- **Somerville:** we found no Somerville tree drop-off site on official City pages as of December 11, 2026.
 
 ## Christmas Week 2026 {#christmas-week}
 
@@ -59,7 +59,7 @@ On your regular trash day, through January. Remove all decorations and don't bag
 
 ### When does Cambridge pick up Christmas trees?
 
-The City's standing rule is the first two weeks of January, on your regular trash, recycling and compost day. Last season that was January 2 to 14, 2026. Cambridge had not posted exact 2026-27 dates as of December 1, 2026.
+The City's standing rule is the first two weeks of January, on your regular trash, recycling and compost day. Last season that was January 2 to 14, 2026. Cambridge had not posted exact 2026-27 dates as of December 11, 2026.
 
 ### Where can I drop off a Christmas tree in Cambridge?
 
