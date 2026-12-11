@@ -464,3 +464,13 @@ Drafts: /workspace/company/outreach/new-pitches-10-12-2026.md. Locked first-pitc
 21 nudges SENT from adam@, threaded, 8pt opt-out HTML, verified in Gmail Sent. Ledger: company/outreach/NUDGE-SEND-LEDGER-11-12-2026.md.
 - #3 FINAL x17 (now at the 3-nudge limit, never contact again): Higgins, Hatfield, Habitat MidOhio ReStore (Columbus); Epic, Duval (Jacksonville); Highwayman TLC, Call Bruno, EarthWise, Clear It (Long Beach); Haven Haulin' (Nashville); ClearOut, Reset Advantage, Diaz, DP'S (Oakland); Kiger, Hampton, Omaha Junk Squad (Omaha).
 - #2 x4: Forward Junk Removal, North Shore, Junkin Jack, Big Guys Hauling (Madison). #3 FINAL due on or after 18/12/2026.
+
+## First pitches SENT 12/12/2026 5:10–5:11 AM Sydney (Daily pitch sender): Providence, RI
+Drafts: /workspace/company/outreach/new-pitches-11-12-2026.md. Locked first-pitch AIDA hook, no price. Queued 11/12/2026 under standing send permission Adam 03/12/2026 (t697u). Sent by the Daily pitch sender on 12/12/2026 5:10–5:11 AM Sydney (1 PM New York Fri 11/12/2026) from adam@howtodumpit.com, new threads, 8pt opt-out HTML. Pre-send Gmail (all mail incl. spam/trash) and SUPPRESSION-LIST.md: 0 prior messages, no replies, no opt-outs. First nudges due 19/12/2026. Do not resend.
+
+| Org | City | First name (source) | To | Status |
+|---|---|---|---|---|
+| Anytime Junk Removal | Providence, RI | – (team greeting) | info@junkri.com | Listing LIVE. Pitch SENT 12/12/2026 5:10:08 AM Sydney (msg 1a2664c548f5f08c). First nudge due 19/12/2026. Do not resend. |
+| Powerhouse Junk Haulers | Providence, RI | – (team greeting) | service@powerhousejunkremovalri.com | Listing LIVE. Pitch SENT 12/12/2026 5:10:38 AM Sydney (msg 1a2664cc854f6b56). First nudge due 19/12/2026. Do not resend. |
+| Sivo & Sons | Providence, RI | – (team greeting) | sivoandsons@gmail.com | Listing LIVE. Pitch SENT 12/12/2026 5:11:01 AM Sydney (msg 1a2664d26b752095). First nudge due 19/12/2026. Do not resend. |
+| Unstoppable Junk Removal | Providence, RI | – (team greeting) | unstoppablejunkremoval@yahoo.com | Listing LIVE. Pitch SENT 12/12/2026 5:11:25 AM Sydney (msg 1a2664d85eb055d7). First nudge due 19/12/2026. Do not resend. |
