@@ -630,11 +630,77 @@ def structured_data_html(canonical, city_meta, body_html, titles=None):
             ],
         })
     blocks += local_business_ld(city_meta.get("partners"), city_name, state_abbr)
+    blocks.append(webpage_ld(canonical, city_meta))
     payload = {"@context": "https://schema.org", "@graph": blocks} if len(blocks) > 1 else {
         "@context": "https://schema.org", **crumbs
     }
     dumped = json.dumps(payload, ensure_ascii=True, separators=(",", ":"))
     return f'<script type="application/ld+json">{dumped}</script>\n'
+
+
+def _iso_date(v):
+    """ISO date from a front-matter `verified` value, or "" when it is not a date."""
+    try:
+        d = v if isinstance(v, datetime.date) else datetime.date.fromisoformat(str(v).strip())
+        return d.isoformat()
+    except (TypeError, ValueError):
+        return ""
+
+
+def webpage_ld(canonical, meta):
+    """WebPage JSON-LD with the page's own title, description and the date its
+    facts were last verified (dateModified). Nothing is stated that the page
+    does not show."""
+    base = CFG["base_url"].rstrip("/")
+    node = {"@type": "WebPage", "@id": canonical + "#webpage", "url": canonical,
+            "name": str(meta.get("title") or ""),
+            "isPartOf": {"@id": base + "/#website"},
+            "publisher": {"@id": base + "/#organization"},
+            "inLanguage": "en-US"}
+    if meta.get("description"):
+        node["description"] = str(meta["description"])
+    d = _iso_date(meta.get("verified"))
+    if d:
+        node["dateModified"] = d
+    return node
+
+
+def site_structured_data_html():
+    """Organization and WebSite JSON-LD for the home page. Name, URL and logo
+    only: the same facts the header and footer already show."""
+    base = CFG["base_url"].rstrip("/")
+    org = {"@type": "Organization", "@id": base + "/#organization", "name": CFG["site_name"],
+           "url": base + "/", "logo": base + "/static/brand/apple-touch-icon.png"}
+    site = {"@type": "WebSite", "@id": base + "/#website", "name": CFG["site_name"],
+            "url": base + "/", "publisher": {"@id": base + "/#organization"}, "inLanguage": "en-US"}
+    payload = {"@context": "https://schema.org", "@graph": [org, site]}
+    return f'<script type="application/ld+json">{json.dumps(payload, ensure_ascii=True, separators=(",", ":"))}</script>\n'
+
+
+def llms_txt(pages):
+    """Plain-text site summary at /llms.txt (llmstxt.org layout): one line per
+    live page with its own title and description. Redirect stubs are skipped."""
+    base = CFG["base_url"].rstrip("/")
+    def line(u, m):
+        d = str(m.get("description") or "").strip()
+        return f"- [{m['title']}]({base}{u})" + (f": {d}" if d else "")
+    live = [(u, m) for u, m, _, _ in pages if not m.get("redirect_to")]
+    groups = [
+        ("City Guides", sorted([x for x in live if x[1].get("city")], key=lambda x: str(x[1].get("city")))),
+        ("Christmas Tree Disposal", [x for x in live if "christmas-tree-disposal" in x[0]]),
+        ("Mattress, Furniture and Other Items", [x for x in live if x[1].get("parent_city") and "christmas-tree-disposal" not in x[0]]),
+        ("For Haulers", [x for x in live if x[0].startswith("/for-haulers/")]),
+    ]
+    used = {u for _, rows in groups for u, _ in rows}
+    groups.append(("About", [x for x in live if x[0] not in used]))
+    out = [f"# {CFG['site_name']}", "",
+           "> HowToDumpIt is an independent information guide to getting rid of bulky junk legally and cheaply in US cities. "
+           "It does not haul anything. Each city guide covers the city's own bulk pickup, drop-off sites, fees and rules, "
+           "with a link to the official source and the date each page was last verified.", ""]
+    for title, rows in groups:
+        if rows:
+            out += [f"## {title}", ""] + [line(u, m) for u, m in rows] + [""]
+    return "\n".join(out)
 
 
 def local_business_ld(partners, city_name="", state_abbr=""):
@@ -686,6 +752,7 @@ def item_structured_data_html(canonical, parent_url, parent_meta, meta, body_htm
             {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
             for q, a in pairs]})
     blocks += local_business_ld(partners, parent_meta.get("city", ""), str(parent_meta.get("state") or "").strip())
+    blocks.append(webpage_ld(canonical, meta))
     payload = {"@context": "https://schema.org", "@graph": blocks}
     return f'<script type="application/ld+json">{json.dumps(payload, ensure_ascii=True, separators=(",", ":"))}</script>\n'
 
@@ -804,7 +871,7 @@ def main():
         if u == "/":
             hero = ('<section class="hero"><div class="wrap"><h1>' + html.escape(meta.get("hero", meta["title"])) + '</h1><p>'
                     + html.escape(meta.get("description", "")) + '</p></div></section>')
-        json_ld = ""
+        json_ld = site_structured_data_html() if u == "/" else ""
         if meta.get("city"):
             json_ld = structured_data_html(
                 CFG["base_url"].rstrip("/") + u, meta, body_html, titles=titles)
@@ -840,6 +907,7 @@ def main():
     sm += [f"<url><loc>{CFG['base_url'].rstrip('/')}{u}</loc>{_lastmod(m)}</url>" for u, m, *_ in pages]
     (OUT/"sitemap.xml").write_text("\n".join(sm + ["</urlset>"]))
     (OUT/"robots.txt").write_text(robots_txt())
+    (OUT/"llms.txt").write_text(llms_txt(pages))
     if CFG.get("indexnow_key"):
         # IndexNow key file at the site root (indexnow.org); see scripts/indexnow_submit.py.
         (OUT/f"{CFG['indexnow_key']}.txt").write_text(str(CFG["indexnow_key"]))
