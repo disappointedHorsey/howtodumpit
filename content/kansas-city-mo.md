@@ -119,19 +119,21 @@ Here's how to legally get rid of bulky junk in Kansas City, Missouri, item by it
 
 **Curbside rounds:** Yard waste isn't taken in bulky pickup. The City collects leaves, sticks, branches and brush curbside in spring and fall. Fall 2026 Round 2 runs November 16 to 20 (North), November 30 to December 4 (South) and December 14 to 18 (Central). Use paper lawn sacks only (no plastic), up to 20 sacks and bundles per household, each under 40 pounds. Bundle branches no thicker than 3 inches into bundles no more than 2 feet across and 4 feet long, tied with twine. ([City of Kansas City: Leaf & Brush](https://www.kcmo.gov/city-hall/trash/leaf-brush))
 
-**Drop-off sites:** 11660 N. Main Street and 10301 Raytown Road (Monday to Friday, 8 a.m. to 5 p.m.), and 7700 E US-40 Highway (Saturdays only, 8 a.m. to 5 p.m.). Drop-off is **free for Kansas City, Missouri residents on Saturdays** with a valid KCMO ID (or another ID plus a utility bill or tax receipt with a KCMO address). Weekday drop-offs and non-residents pay a fee; the City's page refers to a price list we couldn't verify.
+**Drop-off sites:** 11660 N. Main Street and 10301 Raytown Road (Monday to Friday, 8 a.m. to 5 p.m.), and 1815 N. Chouteau Trafficway (Saturdays only, 8 a.m. to 5 p.m.). Drop-off is **free for Kansas City, Missouri residents on Saturdays** with a valid KCMO ID (or another ID plus a utility bill or tax receipt with a KCMO address). Weekday drop-offs and non-residents pay a fee; the City's page refers to a price list we couldn't verify.
 
 Questions? Call **311** at **816-513-1313**, bulky cancellations at **816-513-2855**, the KC Water HHW facility at **816-513-8400**, or Habitat KC ReStore at **(816) 231-6889**.
 
 ## Christmas Trees {#christmas-trees}
 
-**Christmas tree short answer:** The City of Kansas City, Missouri, Leaf & Brush page does not specifically mention Christmas trees. We are not going to assume a whole holiday tree is accepted. Call 311 (816-513-1313) or check with the drop-off site before you haul one.
+**Christmas tree short answer:** Last season, the City of Kansas City, Missouri, took real Christmas trees free at its three leaf and brush drop-off sites on Saturday, January 3, and Saturday, January 10, 2026, 8 a.m. to 5 p.m. The 2026-27 tree days were not published when we checked on December 13, 2026. Call 311 (816-513-1313) or check with the drop-off site before you haul one. ([City of Kansas City: Free Tree Disposal event](https://www.kcmo.gov/Home/Components/Calendar/Event/6137/))
 
-The City maintains three leaf and brush drop-off sites that accept leaves, yard waste, grass clippings, brush (including tree trimmings) and logs: 11660 N. Main Street and 10301 Raytown Road, Monday-Friday 8 a.m.-5 p.m., and 7700 E. US-40 Highway, Saturdays only, 8 a.m.-5 p.m. Drop-off is free for Kansas City, Missouri, residents on Saturdays with a valid local ID (or a matching utility bill or tax receipt). Weekday drop-off is not free; fees and a gas surcharge are described on the City page. ([City of Kansas City: Leaf & Brush](https://www.kcmo.gov/city-hall/trash/leaf-brush))
+The City maintains three leaf and brush drop-off sites that accept leaves, yard waste, grass clippings, brush (including tree trimmings) and logs: 11660 N. Main Street and 10301 Raytown Road, Monday-Friday 8 a.m.-5 p.m., and 1815 N. Chouteau Trafficway, Saturdays only, 8 a.m.-5 p.m. Drop-off is free for Kansas City, Missouri, residents on Saturdays with a valid local ID (or a matching utility bill or tax receipt). Weekday drop-off is not free; fees and a gas surcharge are described on the City page. ([City of Kansas City: Leaf & Brush](https://www.kcmo.gov/city-hall/trash/leaf-brush))
 
 RecycleSpot, the Mid-America Regional Council recycling directory, says natural holiday trees and greenery can be recycled at metro drop-off locations from December 26 through January every year, and year-round at yard-waste drop-off sites. That is regional guidance, not a City of Kansas City schedule. ([RecycleSpot: Holiday Trees](https://www.recyclespot.org/how-to-recycle/home-and-holiday-decor/holiday-trees))
 
 Curbside leaf and brush rounds are seasonal and use paper lawn sacks and bundled branches; the City's accepted list for those rounds is leaves, sticks, branches and brush, not a named Christmas tree program.
+
+For a side-by-side look at every option, including the Christmas week 2026 schedule, see [Christmas tree recycling in Kansas City](/kansas-city-mo/christmas-tree-disposal/).
 
 If you need a tree taken from the house, a junk removal company listed on this page may offer Christmas tree pickup. HowToDumpIt does not haul anything. Other cities are in our [Christmas Tree Disposal](/christmas-tree-disposal/) guide.
 

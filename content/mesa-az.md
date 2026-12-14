@@ -142,6 +142,8 @@ Drop-off locations: Dobson Ranch Library, 2363 S. Dobson Road; Fitch Park, 261 E
 
 Residents with a green yard-waste barrel may place a small tree inside the barrel. The tree must fit completely inside with the lid properly closed. Curbside bulk pickup of a Christmas tree is available for a fee; the City directs you to its Bulk Pick-up page or 480-644-6789 for details and scheduling (no amount is repeated here). Mesa also accepts donations of live potted Christmas trees, 5 feet or taller, for planting in Mesa parks, at Parks, Recreation and Community Facilities offices listed on the same page.
 
+For a side-by-side look at every option, including the five drop-off sites, see [Christmas tree recycling in Mesa](/mesa-az/christmas-tree-disposal/).
+
 If you cannot get to a site or fit the tree in the barrel, a junk removal company listed on this page may offer Christmas tree pickup. HowToDumpIt does not haul anything. See our [Christmas Tree Disposal](/christmas-tree-disposal/) guide for other cities.
 
 *Rules, fees and hours change. Confirm on the linked official page or with the City before you set anything out or drive anywhere.*

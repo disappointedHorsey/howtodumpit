@@ -146,6 +146,8 @@ Questions? Call **311** (916-264-5011), City Utility Billing at **916-808-5454**
 
 **Free drop-off (2026-27):** the same page lists SMUD Corporation Yard, 6100 Folsom Blvd. (Saturday, January 2, 8 a.m.-3:30 p.m.); Kiefer Landfill, 12701 Kiefer Blvd. (January 2-3, 8:30 a.m.-4:30 p.m.); North Area Recovery Station, 4450 Roseville Road (January 2, 8 a.m.-6 p.m., and January 3, 8 a.m.-5 p.m.); Elder Creek Recovery and Transfer, 8642 Elder Creek Road (January 2, 8 a.m.-3 p.m.); and Sacramento Recycling & Transfer Station, 8491 Fruitridge Road (Monday-Saturday, December 26-January 4, 8 a.m.-5 p.m.). Flocked trees aren't accepted for drop-off recycling. Apartment residents, businesses and homes on private streets or in gated communities should use a drop-off, not the street. Improper disposal of holiday trees on City streets is considered illegal dumping.
 
+For a side-by-side look at every option, including who gets street pickup, see [Christmas tree pickup in Sacramento](/sacramento-ca/christmas-tree-disposal/).
+
 If the tree will not fit in the cart and seasonal pickup has not started, a junk removal company listed on this page may offer Christmas tree pickup. HowToDumpIt does not haul anything. Other cities are in our [Christmas Tree Disposal](/christmas-tree-disposal/) guide.
 
 *Rules, fees and hours change. Confirm on the linked official page or with the City before you set anything out or drive anywhere.*
