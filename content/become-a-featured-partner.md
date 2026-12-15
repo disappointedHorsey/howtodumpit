@@ -34,7 +34,7 @@ People mostly call whoever is listed first, so the top spot is where most calls 
 
 - **New partners: your first 3 calls or emails are free.**
 - **No leads, no pay.** After your free 3, you pay only for each real customer who contacts you through us, and for website clicks from a paid listing.
-- **No upfront fee and no contract.**
+- **No upfront fee.**
 
 ## How Billing Works
 
@@ -56,4 +56,4 @@ The Recommended spot is the single exclusive top listing on a city's guide. It i
 
 ## Get in Touch
 
-Want a free Basic Listing, a Verified Partner listing or the Recommended spot in your city? Email Adam Wells, Founder, at [adam@howtodumpit.com](mailto:adam@howtodumpit.com). Tell us your business or organization name, phone, website, the city you serve, and what you haul or accept.
+Want a free Basic Listing, a Verified Partner listing or the Recommended spot in your city? Email us at [adam@howtodumpit.com](mailto:adam@howtodumpit.com). Tell us your business or organization name, phone, website, the city you serve, and what you haul or accept.

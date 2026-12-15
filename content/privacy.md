@@ -138,4 +138,4 @@ If we change how we handle information, for example by adding partner contact fo
 
 ## Contact Us
 
-Email Adam Wells, Founder, at [adam@howtodumpit.com](mailto:adam@howtodumpit.com).
+Email us at [adam@howtodumpit.com](mailto:adam@howtodumpit.com).
