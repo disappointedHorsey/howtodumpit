@@ -142,6 +142,8 @@ Questions? Call City Solid Waste Customer Support at **919-996-3245** (email **s
 
 Questions: Solid Waste Services at 919-996-3245 or sws@raleighnc.gov.
 
+For a side-by-side look at every option, including all nine County drop-off sites, see [Christmas tree pickup in Raleigh](/raleigh-nc/christmas-tree-disposal/).
+
 If you missed the window, a junk removal company listed on this page may offer Christmas tree pickup. HowToDumpIt does not haul anything. Other cities are in our [Christmas Tree Disposal](/christmas-tree-disposal/) guide.
 
 *Rules, fees and hours change. Confirm on the linked official page or with the City or County before you set anything out or drive anywhere.*

@@ -130,6 +130,8 @@ Questions? City of Omaha Environmental Services Solid Waste Helpline: **402-444-
 
 Last-season Omaha-area sites included a new location at Kelley Softball Complex, 12302 Fort Street (at the end of Dido Albert Federowich Memorial Drive); Omaha's Henry Doorly Zoo and Aquarium northwest parking lot near Bob Gibson Drive and South 13th Street; Orchard Park, 66th Street north of Hartman Avenue; F Street Football Field, F Street east of 156th Street; Ta Ha Zouka Park, 20801 Elkhorn Drive; Kelly West Park, 87th Street and Park View Boulevard; and Wehrspann Lake Wildlife Management Area south parking lot on Highway 370. Nearby towns also listed sites, including Bellevue Old Sarpy County Landfill, 8902 Cedar Island Road. Volunteer help at Kelley Softball Complex and F Street Football Field was limited to listed weekend hours.
 
+For a side-by-side look at every option, including the Christmas week 2026 schedule, see [Christmas tree disposal in Omaha](/omaha-ne/christmas-tree-disposal/).
+
 Do not deliver a tree to a closed site. Questions: Solid Waste Helpline, 402-444-5238. If you cannot cut the tree to fit the cart, a junk removal company listed on this page may offer Christmas tree pickup. HowToDumpIt does not haul anything. See our [Christmas Tree Disposal](/christmas-tree-disposal/) guide for other cities.
 
 *Rules, hours and fees change. Confirm on the linked official page or with the Solid Waste Helpline before you set anything out or drive anywhere.*
