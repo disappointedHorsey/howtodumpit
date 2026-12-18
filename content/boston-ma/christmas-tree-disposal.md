@@ -1,28 +1,28 @@
 ---
 title: "Christmas Tree Recycling in Boston, MA"
 description: "Christmas tree disposal in Boston: free curbside pickup on your trash day during the two weeks after Christmas. Remove lights and ornaments; no plastic bags."
-verified: 2026-12-01
+verified: 2026-12-17
 short: "Christmas Tree Disposal"
 parent_city: boston-ma
 exclude_partners: ["Habitat for Humanity Greater Boston ReStore"]
 ---
 # Christmas Tree Recycling in Boston, MA (2026-27)
 
-**Quick answer:** The City of Boston picks up Christmas trees at the curb on your trash day during the **two weeks after Christmas**. Take off all lights and ornaments and don't bag it. The City hadn't posted separate 2026-27 tree dates when we checked on December 1, 2026; your exact days are in the Trash Day app. If you'd rather not wait, call one of the local junk removal companies below.
+**Quick answer:** The City of Boston picks up Christmas trees at the curb on your trash day during the **two weeks after Christmas**. Take off all lights and ornaments and don't bag it. The City hadn't posted separate 2026-27 tree dates when we checked on December 17, 2026; your exact days are in the Trash Day app. If you'd rather not wait, call one of the local junk removal companies below.
 
-*Last verified December 1, 2026, against official City of Boston pages, linked in each section below.*
+*Last verified December 17, 2026, against official City of Boston pages, linked in each section below.*
 
 ## Free: City Christmas Tree Collection {#tree-pickup}
 
 - **When:** on your trash day during the two weeks after Christmas. If you have two trash days a week, trees go on your **first** trash day. ([City of Boston: Leaf and Yard Waste Schedule](https://www.boston.gov/departments/public-works/leaf-and-yard-waste-schedule))
-- **2026-27 dates: not published** as a separate calendar (checked December 1, 2026). The standing rule above applies; check the City's Trash Day app for your street.
+- **2026-27 dates: not published** as a separate calendar (checked December 17, 2026). The standing rule above applies; check the City's Trash Day app for your street.
 - **Prep:** put the tree at the curb by **6 a.m.** Remove all lights and ornaments, and don't put it in a plastic bag, or it won't be collected.
 - **No other yard waste** is picked up during those two weeks.
-- **The catch:** the City doesn't collect yard waste from buildings with **7 or more units**; ask your property manager. Questions: 311.
+- **The catch:** the City says it doesn't pick up yard waste from buildings with **7 or more units** and lists that yard waste as not collected: use a private hauler or landscaper. Questions: 311.
 
 ## Drop It Off Yourself {#drop-off}
 
-We didn't find an official City of Boston Christmas tree drop-off site on the pages we checked on December 1, 2026. Curbside collection is the City's route.
+We didn't find an official City of Boston Christmas tree drop-off site on the pages we checked on December 17, 2026. Curbside collection is the City's route.
 
 ## Christmas Week 2026 {#christmas-week}
 
@@ -51,7 +51,7 @@ No. Trees in plastic bags, or with lights or ornaments, won't be collected.
 
 ### Does Boston collect Christmas trees from big apartment buildings?
 
-No. Larger buildings (7 units or more) aren't on City yard-waste service; your property manager arranges it.
+The City's yard waste page says it doesn't pick up yard waste from buildings with 7 or more units and says to use a private hauler or landscaper. Call 311 to confirm for your building.
 
 ### Who can haul away my Christmas tree in Boston?
 

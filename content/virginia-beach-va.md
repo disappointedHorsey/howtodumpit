@@ -115,7 +115,7 @@ This guide covers the **City of Virginia Beach** only, and the City Landfill is 
 
 **Not curbside:** Computer towers are on the bulky pickup not-eligible list. Instead, Virginia Beach residents can recycle electronics for free at the **Resource Recovery Center** at the Landfill: televisions, computers, monitors, laptops, tablets, cell phones, DVD players, radios and more. **Tube (CRT) TVs and monitors are not accepted.** ([Resource Recovery Center](https://pw.virginiabeach.gov/trash-recycling/landfill-and-rrc/resource-recovery-center))
 
-Delete your personal data and remove batteries before you recycle; rechargeable and lithium batteries go to the Landfill's hazardous waste area, not the trash. The City also suggests manufacturer and retailer take-back programs. ([Alternative Disposal Options](https://pw.virginiabeach.gov/trash-recycling/alternative-disposal-options)) Last season the City promoted a free drive-through **E-Cycling event** at the Virginia Aquarium (January 10, 2026); 2027 details were not posted when we checked. ([City of Virginia Beach: Holiday Disposal Tips](https://virginiabeach.gov/connect/blog/how-to-properly-dispose-of-holiday-items))
+Delete your personal data and remove batteries before you recycle; rechargeable and lithium batteries go to the Landfill's hazardous waste area, not the trash. The City also suggests manufacturer and retailer take-back programs. ([Alternative Disposal Options](https://pw.virginiabeach.gov/trash-recycling/alternative-disposal-options)) Last season the City promoted a free drive-through **E-Cycling event** at the Virginia Aquarium (January 10, 2026). The Aquarium's E-Cycling page lists the next event on Saturday, January 9, 2027, 9 a.m. to noon, with free registration ([Virginia Aquarium: E-Cycling](https://virginiaaquarium.com/featured-events/e-cycling), checked December 17, 2026). ([City of Virginia Beach: Holiday Disposal Tips](https://virginiabeach.gov/connect/blog/how-to-properly-dispose-of-holiday-items))
 
 ## Paint and Household Hazardous Waste {#hazardous}
 
@@ -131,7 +131,9 @@ Questions about the Landfill or HHW? Call **757-385-1980**.
 
 **Christmas tree short answer:** The City says Christmas trees are collected as **regular yard waste on your normal collection day**. Set the tree at the curb free of its stand, tinsel, lights and ornaments. You can also take a bare tree to the **Landfill & Resource Recovery Center**, where trees are chipped into mulch for City landscape crews. ([City of Virginia Beach: Holiday Disposal Tips](https://virginiabeach.gov/connect/blog/how-to-properly-dispose-of-holiday-items))
 
-**Last season (2025-26):** The Virginia Aquarium also collected bare, live-cut trees on **January 10, 2026** only, in its East Parking Lot during the E-Cycling event, with free advance registration encouraged. The Landfill was closed on January 1. 2026-27 event dates were not posted when we checked.
+**Last season (2025-26):** The Virginia Aquarium also collected bare, live-cut trees on **January 10, 2026** only, in its East Parking Lot during the E-Cycling event, with free advance registration encouraged. The Landfill was closed on January 1. **This season (2026-27):** the Aquarium's E-Cycling page lists Saturday, January 9, 2027, 9 a.m. to noon, live trees only, free registration. ([Virginia Aquarium: E-Cycling](https://virginiaaquarium.com/featured-events/e-cycling), checked December 17, 2026)
+
+For a side-by-side look at every option, including the Christmas week 2026 schedule, see [Christmas tree pickup in Virginia Beach](/virginia-beach-va/christmas-tree-disposal/).
 
 If you can't get the tree to the curb, a junk removal company listed on this page may offer Christmas tree pickup. HowToDumpIt does not haul anything. See our [Christmas Tree Disposal](/christmas-tree-disposal/) guide for other cities.
 

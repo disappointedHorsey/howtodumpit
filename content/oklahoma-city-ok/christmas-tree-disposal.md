@@ -1,28 +1,28 @@
 ---
 title: "Christmas Tree Pickup in Oklahoma City, OK"
 description: "Christmas tree pickup in Oklahoma City: set it out with bulky waste on your monthly bulky day, or mulch it with OKC Parks. 2026-27 status and local haulers."
-verified: 2026-11-16
+verified: 2026-12-17
 short: "Christmas Tree Disposal"
 parent_city: oklahoma-city-ok
 exclude_partners: ["Central Oklahoma Habitat for Humanity ReStores"]
 ---
 # Christmas Tree Pickup and Drop-Off in Oklahoma City, OK (2026-27)
 
-**Quick answer:** If you have City of Oklahoma City trash service, set a natural or artificial tree at the curb with your bulky waste by 6 a.m. on your monthly bulky waste date. OKC Parks also mulches live trees for free, but its 2026-27 drop-off dates were not posted as of November 16, 2026. If your bulky day is weeks away, call one of the local junk removal companies below.
+**Quick answer:** If you have City of Oklahoma City trash service, set a natural or artificial tree at the curb with your bulky waste by 6 a.m. on your monthly bulky waste date. OKC Parks also mulches live trees for free, but its 2026-27 drop-off dates were not posted as of December 17, 2026. If your bulky day is weeks away, call one of the local junk removal companies below.
 
-*Last verified November 16, 2026, against official City of Oklahoma City pages, linked in each section below.*
+*Last verified December 17, 2026, against official City of Oklahoma City pages, linked in each section below.*
 
 ## Free: Bulky Waste Collection {#bulky-waste}
 
 - **Who:** residential Oklahoma City Solid Waste customers with curbside trash and bulky waste service. Natural and artificial trees both qualify. ([City of OKC: Residents Can Mulch or Dispose of Live Christmas Trees](https://www.okc.gov/News-articles/OKC-residents-can-mulch-or-dispose-of-live-Christmas-trees))
-- **When:** by 6 a.m. on your assigned monthly bulky waste date. Find it at okcutilities.com or on the City's map.
+- **When:** by 6 a.m. on your assigned monthly bulky waste date. The City says to check okcutilities.com or okc.gov/mytrashday for your next bulky waste date. ([City of OKC: Residents Can Mulch or Dispose of Live Christmas Trees](https://www.okc.gov/News-articles/OKC-residents-can-mulch-or-dispose-of-live-Christmas-trees))
 - **Placement:** keep the tree away from mailboxes, trees, shrubs and vehicles, and don't cover a water or natural gas meter. Bagged trash set beside bulky waste is not accepted.
-- **Holidays:** bulky waste pickup is not affected by the holiday schedule. Regular Friday trash and recycling for Christmas Day, Friday, December 25, 2026, moves to Saturday, December 26. ([City of OKC: My Trash Day](https://www.okc.gov/Services/Water-Trash-Recycling/Trash-Services/My-Trash-Day))
+- **Holidays:** bulky waste pickup is not affected by the holiday schedule. Regular Friday trash and recycling for Christmas Day, Friday, December 25, 2026, moves to Saturday, December 26, and New Year's Day, Friday, January 1, 2027, moves to Saturday, January 2. ([City of OKC: My Trash Day](https://www.okc.gov/Services/Water-Trash-Recycling/Trash-Services/My-Trash-Day))
 - **The catch:** bulky pickup comes once a month, so the tree may sit in your house or yard until your date.
 
 ## Drop It Off Yourself: OKC Parks Tree Mulching {#mulch}
 
-**2026-27 dates: not published** as of November 16, 2026. The latest City article we found, dated December 16, 2025, describes last season. The City's site could not be verified on December 9, 2026 (it returned errors to our checker), so check the link before you drive. ([City of OKC: Residents Can Mulch or Dispose of Live Christmas Trees](https://www.okc.gov/News-articles/OKC-residents-can-mulch-or-dispose-of-live-Christmas-trees))
+**2026-27 dates: not published** as of December 17, 2026. The latest City article we found, dated December 16, 2025, describes last season. ([City of OKC: Residents Can Mulch or Dispose of Live Christmas Trees](https://www.okc.gov/News-articles/OKC-residents-can-mulch-or-dispose-of-live-Christmas-trees))
 
 Last season, residents could drop off natural trees from December 26, 2025, through January 15, 2026, at two parks:
 
@@ -57,7 +57,7 @@ Yes. The City says natural and artificial trees can both go out with bulky waste
 
 ### Where can I mulch my Christmas tree in OKC this year?
 
-OKC Parks had not posted 2026-27 sites or dates when we checked on November 16, 2026. Last season used Will Rogers Park and Wheeler Park.
+OKC Parks had not posted 2026-27 sites or dates when we checked on December 17, 2026. Last season used Will Rogers Park and Wheeler Park.
 
 ### Does OKC Parks take flocked trees?
 

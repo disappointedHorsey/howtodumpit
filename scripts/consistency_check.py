@@ -380,11 +380,12 @@ def check_page(path, root, pages_ids):
         if partner_at >= 0 and main_at >= 0:
             if 'class="hauler-pointer"' not in raw and "local junk removal companies listed above" not in raw:
                 add("city-seo", "mattress section must point haul-away to the local junk removal companies listed above")
-        # Adam 11/11/2026: every live city page must have at least 4 listings
+        # Adam 11/11/2026: every live city page must have at least 4 listings.
+        # Adam 15/12/2026: a city with 3 haulers may go live; Adam 18/12/2026: check set to 3.
         # (compact free "Not verified" rows plus paid cards).
         n_listings = len(re.findall(r'<li class="[^"]*\bpartner\b', raw))
-        if n_listings < 4:
-            add("partners", f"city page has {n_listings} listing(s) (need at least 4)")
+        if n_listings < 3:
+            add("partners", f"city page has {n_listings} listing(s) (need at least 3)")
         # HARD RULE (Adam, 13/11/2026): our haulers are always featured and
         # must look fantastic; generic/national/big commercial businesses only
         # in ONE small-print "Other options" block at the very bottom; free

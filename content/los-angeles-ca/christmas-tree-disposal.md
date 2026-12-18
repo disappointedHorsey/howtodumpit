@@ -1,20 +1,20 @@
 ---
 title: "Christmas Tree Pickup in Los Angeles, CA"
 description: "Christmas tree recycling in Los Angeles: LASAN curbside pickup on trash day, park and fire station drop-off, bulky pickup for big trees. 2026-27 status."
-verified: 2026-11-18
+verified: 2026-12-17
 short: "Christmas Tree Disposal"
 parent_city: los-angeles-ca
 exclude_partners: ["Habitat for Humanity of Greater Los Angeles ReStore"]
 ---
 # Christmas Tree Pickup in Los Angeles, CA (2026-27)
 
-**Quick answer:** If LA Sanitation and Environment (LASAN) collects your trash, a bare real tree goes in or next to your green bin on your regular trash day; last season that ran until January 31, 2026, and trees over 6 feet needed a bulky item pickup. LASAN had not posted 2026-27 dates when we checked on November 18, 2026. If you want the tree gone sooner, call one of the local junk removal companies below.
+**Quick answer:** If LA Sanitation and Environment (LASAN) collects your trash, a bare real tree goes in or next to your green bin on your regular trash day; last season that ran until January 31, 2026, and trees over 6 feet needed a bulky item pickup. LASAN had not posted 2026-27 dates when we checked on December 17, 2026. If you want the tree gone sooner, call one of the local junk removal companies below.
 
-*Last verified November 18, 2026, against official LA Sanitation and Environment (LASAN) and City of Los Angeles pages, linked in each section below.*
+*Last verified December 17, 2026, against official LA Sanitation and Environment (LASAN) and City of Los Angeles pages, linked in each section below.*
 
 ## Free: LASAN Christmas Tree Recycling {#tree-collection}
 
-- **2026-27 dates: not published** (checked November 18, 2026). LASAN's tree page still showed last season's dates. On December 10, 2026, the page could not be verified: it returned an error to our checker and timed out, so check it yourself before you go. ([LASAN: Christmas Tree Recycling](https://sanitation.lacity.gov/services/christmas-tree-recycling))
+- **2026-27 dates: not published** (checked December 17, 2026). LASAN's tree page still showed last season's dates. ([LASAN: Christmas Tree Recycling](https://sanitation.lacity.gov/services/christmas-tree-recycling))
 - **Rules on that page:** remove all ornaments, tinsel, lights, decorations and tree stands; only bare, real trees are recycled. Flocked (fake-snow) and artificial trees can't be recycled: cut them up and put them in your black trash bin. ([LASAN: Christmas Tree Recycling](https://sanitation.lacity.gov/services/christmas-tree-recycling))
 - **Last season (2025-26) curbside:** trees were collected on your regular trash day until January 31. Cut the tree to fit inside your green bin with the lid closed, or set the whole bare tree at the curb next to the green bin. ([LASAN: Christmas Tree Recycling](https://sanitation.lacity.gov/services/christmas-tree-recycling))
 - **Big or late trees:** if the tree is taller than 6 feet, or you miss the January 31 deadline, schedule a bulky item pickup through the 24-hour Customer Care Center (1-800-773-2489) or the MyLA311 app. ([LASAN: Christmas Tree Recycling](https://sanitation.lacity.gov/services/christmas-tree-recycling))
@@ -29,7 +29,7 @@ exclude_partners: ["Habitat for Humanity of Greater Los Angeles ReStore"]
 
 ## Christmas Week 2026 {#christmas-week}
 
-Christmas Day, Friday, December 25, 2026, is one of LASAN's four 2026 holiday delays: Monday to Thursday pickups stay the same, and Friday's bins are picked up on Saturday, December 26. LASAN had not listed its 2027 delay holidays as of November 18, 2026. ([LASAN: Holiday Collection Delays](https://sanitation.lacity.gov/services/lasan-holiday-collection-delays))
+Christmas Day, Friday, December 25, 2026, is one of LASAN's four 2026 holiday delays. LASAN says that when a major holiday falls on a weekday, service is bumped one day later for the rest of that week, but its examples don't cover a Friday holiday, so check your pickup day with LASAN's Customer Care Center (1-800-773-2489). LASAN had not listed its 2027 delay holidays as of December 17, 2026. ([LASAN: Holiday Collection Delays](https://sanitation.lacity.gov/services/lasan-holiday-collection-delays))
 
 ## Compare Your Options {#compare}
 
@@ -48,7 +48,7 @@ Bulky item pickup, mattresses and drop-off events: see the [Los Angeles junk dis
 
 ### When does LA pick up Christmas trees?
 
-On your regular trash day after the holidays, if LASAN collects your trash. Last season that ran until January 31, 2026. LASAN had not posted 2026-27 dates as of November 18, 2026.
+On your regular trash day after the holidays, if LASAN collects your trash. Last season that ran until January 31, 2026. LASAN had not posted 2026-27 dates as of December 17, 2026.
 
 ### Can I put my Christmas tree in the green bin in Los Angeles?
 

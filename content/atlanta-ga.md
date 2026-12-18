@@ -131,6 +131,8 @@ Place yard trimmings in paper bags manufactured for yard-trimmings disposal or i
 
 The SWS page does not give a separate 2026-27 Christmas tree start or end date. Keep Georgia Beautiful's Bring One for the Chipper program also lists CHaRM as a drop-off partner; last season CHaRM accepted live trees from December 27 through January 24 (posted December 19, 2025) at CHaRM Atlanta, 1110 Hill Street SE, and CHaRM DeKalb, 1225 Columbia Drive, Decatur, by appointment. That is a nonprofit site, not the City collection rule, and 2026-27 CHaRM dates were not posted as of this check. ([CHaRM: Christmas Trees and Holiday Materials](https://livethrive.org/christmas-trees-and-holiday-materials-at-charm/))
 
+For a side-by-side look at every option, including the Christmas week 2026 schedule, see [Christmas tree disposal in Atlanta](/atlanta-ga/christmas-tree-disposal/).
+
 If you cannot get the tree to the curb, a junk removal company listed on this page may offer Christmas tree pickup. HowToDumpIt does not haul anything. See our [Christmas Tree Disposal](/christmas-tree-disposal/) guide for other cities.
 
 *Rules, fees and hours change. Confirm on the linked official page or with the City before you set anything out or drive anywhere.*

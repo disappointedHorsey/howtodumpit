@@ -1,27 +1,27 @@
 ---
 title: "Christmas Tree Recycling in El Paso, TX"
 description: "Christmas tree disposal in El Paso: free live-tree recycling at five Citizen Collection Stations after Christmas. 2026-27 status, holiday hours, local haulers."
-verified: 2026-12-02
+verified: 2026-12-17
 short: "Christmas Tree Disposal"
 parent_city: el-paso-tx
 exclude_partners: ["Habitat for Humanity El Paso ReStore"]
 ---
 # Christmas Tree Recycling in El Paso, TX (2026-27)
 
-**Quick answer:** The City of El Paso recycles live Christmas trees for free at its five Citizen Collection Stations after Christmas; the City didn't announce curbside tree pickup last season. The 2026-27 start date wasn't posted when we checked on December 2, 2026; last season it began December 27, 2025. If you'd rather not haul the tree yourself, call one of the local junk removal companies below.
+**Quick answer:** The City of El Paso recycles live Christmas trees for free at its five Citizen Collection Stations after Christmas; the City didn't announce curbside tree pickup last season. The 2026-27 start date wasn't posted when we checked on December 17, 2026; last season it began December 27, 2025. If you'd rather not haul the tree yourself, call one of the local junk removal companies below.
 
-*Last verified December 2, 2026, against official City of El Paso Environmental Services pages, linked in each section below.*
+*Last verified December 17, 2026, against official City of El Paso Environmental Services pages, linked in each section below.*
 
 ## Free: City Live Holiday Tree Recycling {#tree-recycling}
 
-- **2026-27 dates: not published** (checked December 2, 2026). Last season, the City's December 16, 2025, news release said live holiday trees could be recycled for free **starting December 27** at any Citizen Collection Station. ([City of El Paso: Holiday Schedule News Release, December 16, 2025 (PDF)](https://www.elpasotexas.gov/assets/Press-Releases/2025.12.16-NEWS-RELEASE_Holiday-Schedules-Tips-for-Trash-Recycling-Disposal-Services.pdf))
+- **2026-27 dates: not published** (checked December 17, 2026). Last season, the City's December 16, 2025, news release said live holiday trees could be recycled for free **starting December 27** at any Citizen Collection Station. ([City of El Paso: Holiday Schedule News Release, December 16, 2025 (PDF)](https://www.elpasotexas.gov/assets/Press-Releases/2025.12.16-NEWS-RELEASE_Holiday-Schedules-Tips-for-Trash-Recycling-Disposal-Services.pdf))
 - **Prep:** remove all ornaments and decorations, including string lights, frost and glitter.
 - **No water bill needed for trees:** last season's release said a water bill wasn't required to drop off a live tree or recyclables.
 - **The catch:** you have to drive the tree to a station yourself, and stations are for El Paso residents only (no businesses or contractors).
 
 ## Drop It Off Yourself: Citizen Collection Stations {#drop-off}
 
-Stations are open **Tuesday to Saturday, 8 a.m. to 4 p.m.**, and may close or change hours in wind, rain or snow; call (915) 212-6000 to check. For regular (non-tree) drop-offs, the City says you need a pass, a current water bill and a matching ID. ([City of El Paso: Collection Stations](https://www.elpasotexas.gov/environmental-services/collection-stations))
+Stations are open **Tuesday to Saturday, 8 a.m. to 4 p.m.**, and may close or change hours in wind, rain or snow; call (915) 212-6000 to check. The City's Collection Stations page says you need to request a pass, and that visitors must show a current water bill and a valid ID with a matching address. Last season's tree release said a water bill wasn't needed for live trees, so check this season's rules before you go. ([City of El Paso: Collection Stations](https://www.elpasotexas.gov/environmental-services/collection-stations))
 
 | Station | Address |
 |---|---|
@@ -33,7 +33,7 @@ Stations are open **Tuesday to Saturday, 8 a.m. to 4 p.m.**, and may close or ch
 
 ## Christmas Week 2026 {#christmas-week}
 
-The City's 2026 holiday collection notice **wasn't posted** when we checked on December 2, 2026. The Collection Stations page lists the stations as closed on Christmas Day, New Year's Eve and New Year's Day. Last season, gray and blue bins weren't collected on Thursday and Friday of Christmas and New Year's weeks, with a gray-bin-only make-up day on the following Saturday. ([Holiday Schedule News Release, December 16, 2025 (PDF)](https://www.elpasotexas.gov/assets/Press-Releases/2025.12.16-NEWS-RELEASE_Holiday-Schedules-Tips-for-Trash-Recycling-Disposal-Services.pdf)) Check ElPasoTexas.gov/ESD or call 311 before you set bins out.
+The City's 2026 holiday collection notice **wasn't posted** when we checked on December 17, 2026. The Collection Stations page lists the stations as closed on Christmas Day, New Year's Eve and New Year's Day. Last season, gray and blue bins weren't collected on Thursday and Friday of Christmas and New Year's weeks, with a gray-bin-only make-up day on the following Saturday. ([Holiday Schedule News Release, December 16, 2025 (PDF)](https://www.elpasotexas.gov/assets/Press-Releases/2025.12.16-NEWS-RELEASE_Holiday-Schedules-Tips-for-Trash-Recycling-Disposal-Services.pdf)) Check ElPasoTexas.gov/ESD or call 311 before you set bins out.
 
 ## Compare Your Options {#compare}
 

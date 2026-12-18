@@ -1,7 +1,7 @@
 ---
 title: "Junk Disposal in New York City, NY"
 description: "Junk disposal in New York City, NY: city pickup, drop-off sites and rules for mattresses, couches, appliances, TVs and paint, with links to official sources."
-verified: '2026-10-12'
+verified: '2026-12-17'
 city: New York City
 state: NY
 short: New York City, NY
@@ -74,7 +74,7 @@ Here's how to legally get rid of bulky junk in New York City, item by item. Ever
 ### Step by Step: Free DSNY Curbside Pickup
 
 1. Buy a mattress bag. The City doesn't provide them. NYC311 says they're sold at department stores, home improvement stores, and moving supply centers.
-2. Seal the mattress or box spring **completely** in the plastic bag. NYC311 says any color except red or orange is fine.
+2. Seal the mattress or box spring **completely** in the plastic bag. DSNY's collection laws page says the bag must be clear; NYC311 says any color except red or orange. A clear bag meets both.
 3. Check your **trash-only** day (not your recycling day).
 4. Set it at the curb between **6 PM and midnight the evening before** collection. Keep it out of the street and clear of pedestrian traffic and your neighbors' frontage.
 5. Max **6 bulk items** per collection day.
@@ -85,7 +85,7 @@ NYC311 treats bed frames as bulk items. If the frame is in pieces, tie the piece
 
 ### What Not to Do
 
-- **Don't** set out an unbagged mattress: it may be left behind and you can be fined.
+- **Don't** set out an unbagged mattress: it may be left behind and you can be fined. DSNY's collection laws page lists $50 for a first offense, $100 for a second and $200 for a third or later; its furniture page says up to $300.
 - **Don't** put it out on your recycling day.
 - **Don't** expect DSNY to schedule a pickup. Appointments are no longer offered for regular large items.
 
@@ -93,7 +93,7 @@ NYC311 treats bed frames as bulk items. If the frame is in pieces, tie the piece
 
 DSNY only collects from the curb. If you need someone to carry it out of an apartment, use one of the local junk removal companies listed above.
 
-*Sources: [DSNY Large Items](https://nyc.gov/site/dsny/collection/get-rid-of/large-items.page); [DSNY Furniture, Mattresses & Rugs](https://nyc.gov/site/dsny/collection/get-rid-of/furniture-mattresses.page); [DSNY Collection Laws for Residents](https://www.nyc.gov/site/dsny/collection/residents/collection-laws-residents.page); [NYC311 Mattress or Box Spring Disposal](https://portal.311.nyc.gov/article/?kanumber=KA-02378). Checked October 12, 2026. Rules change, so confirm with 311 before you set anything out.*
+*Sources: [DSNY Large Items](https://nyc.gov/site/dsny/collection/get-rid-of/large-items.page); [DSNY Furniture, Mattresses & Rugs](https://nyc.gov/site/dsny/collection/get-rid-of/furniture-mattresses.page); [DSNY Collection Laws for Residents](https://www.nyc.gov/site/dsny/collection/residents/collection-laws-residents.page); [NYC311 Mattress or Box Spring Disposal](https://portal.311.nyc.gov/article/?kanumber=KA-02378). Checked December 17, 2026. Rules change, so confirm with 311 before you set anything out.*
 
 ## Couches and Furniture {#furniture}
 
@@ -103,19 +103,19 @@ For step-by-step set-out rules, donation options and local haulers, see [furnitu
 
 ### Outside City Limits?
 
-This guide covers the five boroughs (the Bronx, Brooklyn, Manhattan, Queens and Staten Island), where DSNY's residential rules apply citywide. The main borough difference is your Special Waste Drop-Off site: there's one in each borough (see the hazardous waste section below). **Businesses** inside the city, including stores and offices, must hire a private carter or register as a self-hauler with the Business Integrity Commission, so DSNY's free bulk pickup is for residents. ([NYC311: Waste Disposal for Businesses](https://portal.311.nyc.gov/article/?kanumber=KA-01787)) If you live **outside the five boroughs**, DSNY doesn't serve you. In Nassau County, your town or village runs collection: for example, the Town of Hempstead offers special pickups of furniture, appliances and mattresses (mattresses must be sealed in a bedbug-proof bag); call 516-378-8484. ([Town of Hempstead: Special Pickup Items](https://www.hempsteadny.gov/233/Special-Pickup-Items)) In Westchester County (including Yonkers and Mount Vernon), check your city or town, and use the County's Household Material Recovery Facility in Valhalla for hazardous waste and e-waste, by appointment for County residents. ([Westchester County: Household Material Recovery Facility](https://environment.westchestercountyny.gov/facilities/h-mrf)) In New Jersey, check your own municipality. If your building has a super or property manager, ask how they want large items set out.
+This guide covers the five boroughs (the Bronx, Brooklyn, Manhattan, Queens and Staten Island), where DSNY's residential rules apply citywide. The main borough difference is your Special Waste Drop-Off site: there's one in each borough (see the hazardous waste section below). **Businesses** inside the city, including stores and offices, must hire a private carter or register as a self-hauler with the Business Integrity Commission, so DSNY's free bulk pickup is for residents. ([NYC311: Waste Disposal for Businesses](https://portal.311.nyc.gov/article/?kanumber=KA-01787)) If you live **outside the five boroughs**, DSNY doesn't serve you. In Nassau County, your town or village runs collection: for example, the Town of Hempstead offers special pickups of furniture, appliances and mattresses (mattresses must be sealed in a bedbug-proof bag); call 516-378-8484. ([Town of Hempstead: Special Pickup Items](https://www.hempsteadny.gov/233/Special-Pickup-Items)) In Westchester County (including Yonkers and Mount Vernon), check your city or town, and use the County's Household Material Recovery Facility, 15 Woods Road, Valhalla, for hazardous waste and e-waste, by appointment only for County residents (Tuesday to Saturday, 10 a.m. to 3 p.m.). ([Westchester County: Household Material Recovery Facility](https://environment.westchestercountyny.gov/facilities/h-mrf)) In New Jersey, check your own municipality. If your building has a super or property manager, ask how they want large items set out.
 
 ## Appliances (Fridges, Freezers, AC: Freon) {#appliances}
 
-Refrigerators, freezers, air conditioners, dehumidifiers and water/wine coolers need a **CFC (Freon) removal appointment**, which is **free** for residents. Book through 311 or DSNY's online form (no same-day appointments; up to 10 appliances). Remove hinges and locks from fridges/freezers and set the appliance at the curb, **back facing the street, after 6 PM the night before**. DSNY tags it and collects tagged items on your next recycling day. DSNY **cannot** collect newer appliances with **R600a or R32** refrigerant (yellow flame warning sticker). For those, contact the manufacturer or a private carter. ([DSNY CFC Removal](https://nyc.gov/site/dsny/collection/get-rid-of/cfc-removal.page))
+Refrigerators, freezers, air conditioners, water coolers and other appliances with CFC (Freon) gas need a **CFC removal appointment**, which is **free** for residents. Book through 311 or DSNY's online service request form (up to 10 appliances per appointment; appointments can't be made anonymously). Remove hinges and locks from fridges and freezers and set the appliance at the curb, **back facing the street, after 6 PM the night before**. DSNY removes the CFC, tags the appliance and collects tagged items on your next recycling day. DSNY **cannot** collect newer appliances with **R600a or R32** refrigerant (yellow triangle with black flames); if set out, they get a red sticker and stay behind. For those, contact the manufacturer or a private carter. ([DSNY CFC Removal](https://nyc.gov/site/dsny/collection/get-rid-of/cfc-removal.page))
 
 ## TVs, Computers and Electronics (E-Waste) {#electronics}
 
-It's **illegal** to put certain electronics (TVs, computers and other covered e-waste) in the trash or recycling. Options: retail/nonprofit drop-offs, Community E-Waste Events, a **Special Waste Drop-Off site** (one per borough, **Tue–Sat 9 a.m.–3 p.m.**), a SAFE Disposal event, manufacturer take-back, or ecycleNYC if your building has 10+ units. ([DSNY Electronics & E-Waste](https://www.nyc.gov/site/dsny/collection/get-rid-of/electronics.page); [Special Waste Drop-Off](https://www.nyc.gov/site/dsny/what-we-do/programs/special-waste-drop-off.page))
+It's **illegal** to put certain electronics (TVs, computers and other covered e-waste) in the trash or recycling. Options: retail/nonprofit drop-offs, Community E-Waste Events, a **Special Waste Drop-Off site** (one per borough, **Tuesday to Saturday, 9 a.m. to 3 p.m.**), a SAFE Disposal event, manufacturer take-back, or ecycleNYC if your building has 10+ units. ([DSNY Electronics & E-Waste](https://www.nyc.gov/site/dsny/collection/get-rid-of/electronics.page); [Special Waste Drop-Off](https://www.nyc.gov/site/dsny/what-we-do/programs/special-waste-drop-off.page))
 
 ## Paint and Household Hazardous Waste {#hazardous}
 
-**Special Waste Drop-Off sites** (Bronx/Hunts Point, Brooklyn/Greenpoint, Manhattan/Pike Slip, Queens/College Point, Staten Island/Fresh Kills; **Tue–Sat 9–3**) take **paint (up to 5 gallons per visit)**, aerosols, batteries, motor oil, fluorescent bulbs and more. You may be asked for proof of NYC residency. For small amounts of paint, DSNY says to let it dry (or absorb it) and put it in the trash; empty dry cans go with recycling. Household chemicals can go to a **SAFE Disposal event**; see DSNY's page for the rules for "DANGER – Corrosive/Flammable" products. ([Special Waste Drop-Off](https://www.nyc.gov/site/dsny/what-we-do/programs/special-waste-drop-off.page); [Harmful Household Products](https://www.nyc.gov/site/dsny/collection/get-rid-of/harmful-household-products.page))
+**Special Waste Drop-Off sites** (Bronx/Hunts Point, Brooklyn/Greenpoint, Manhattan/Pike Slip, Queens/College Point, Staten Island/Fresh Kills; **Tuesday to Saturday, 9 a.m. to 3 p.m.**, closed on holidays and during snow events) take **paint (up to 5 gallons per visit)**, aerosols, batteries, e-waste, motor oil, fluorescent bulbs and more, for NYC residents only. Staff may ask for proof of residency, such as a NYS driver license or utility bill. For small amounts of paint, DSNY says to let it dry (or absorb it) and put it in the trash; empty dry cans go with recycling. Leftover paint can also go to a PaintCare drop-off site (most take up to 5 gallons per visit). Household chemicals can go to a **SAFE Disposal event**; see DSNY's page for the rules for "DANGER: Corrosive" or "DANGER: Flammable" products. ([Special Waste Drop-Off](https://www.nyc.gov/site/dsny/what-we-do/programs/special-waste-drop-off.page); [Harmful Household Products](https://www.nyc.gov/site/dsny/collection/get-rid-of/harmful-household-products.page))
 
 ## Christmas Trees {#christmas-trees}
 
@@ -125,10 +125,36 @@ A December 24, 2025 DSNY notice says citywide Curbside Composting replaced the o
 
 **Artificial trees:** Separate the metal base and trunk and put those parts out with metal, glass, plastic and carton recycling. The rest goes out as trash on a regular collection day.
 
-**Mulchfest:** NYC Parks' 2026-27 Mulchfest runs from December 26, 2026, through January 10, 2027. Drop a bare tree at any Mulchfest location during park hours, or bring it to a chipping site on Chipping Weekend, Saturday, January 9, and Sunday, January 10, from 10 a.m. to 2 p.m. Remove all lights, ornaments and netting first. ([NYC Parks: Mulchfest](https://www.nyc.gov/mulchfest), checked December 1, 2026)
+**Mulchfest:** NYC Parks' Mulchfest page did not load when we rechecked on December 17, 2026, so these dates are from our December 1 check. NYC Parks' 2026-27 Mulchfest runs from December 26, 2026, through January 10, 2027. Drop a bare tree at any Mulchfest location during park hours, or bring it to a chipping site on Chipping Weekend, Saturday, January 9, and Sunday, January 10, from 10 a.m. to 2 p.m. Remove all lights, ornaments and netting first. ([NYC Parks: Mulchfest](https://www.nyc.gov/mulchfest), checked December 1, 2026)
 
 For a side-by-side look at every option, see [Christmas tree pickup and drop-off in New York City](/new-york-ny/christmas-tree-disposal/).
 
 If you cannot get the tree to the curb, a junk removal company listed on this page may offer Christmas tree pickup. HowToDumpIt does not haul anything. General prep rules and other cities are in our [Christmas Tree Disposal](/christmas-tree-disposal/) guide.
+
+## Frequently Asked Questions {#faq}
+
+### Does NYC pick up furniture for free?
+
+Yes. Curbside removal of large items is free for NYC residents, up to 6 items per collection day. DSNY no longer offers pickup appointments, so set items out on the right collection day. ([DSNY Large Items](https://nyc.gov/site/dsny/collection/get-rid-of/large-items.page))
+
+### How do I throw out a mattress in NYC?
+
+Seal it completely in a plastic bag and set it out between 6 PM and midnight the evening before your trash collection day. An unbagged mattress can bring a $50 fine for a first offense. ([NYC311: Mattress or Box Spring Disposal](https://portal.311.nyc.gov/article/?kanumber=KA-02378))
+
+### How do I get rid of a refrigerator or air conditioner in NYC?
+
+Make a free CFC removal appointment through 311 or DSNY's online form. Remove fridge hinges and locks, and set the appliance out after 6 PM the night before, back facing the street. ([DSNY CFC Removal](https://nyc.gov/site/dsny/collection/get-rid-of/cfc-removal.page))
+
+### Can I put an old TV in the trash in NYC?
+
+No. It's illegal to put certain electronics in the trash or recycling. Use a Special Waste Drop-Off site, a SAFE Disposal event, a community e-waste event or a take-back program. ([DSNY Electronics and E-Waste](https://www.nyc.gov/site/dsny/collection/get-rid-of/electronics.page))
+
+### Where do I take old paint in NYC?
+
+To a Special Waste Drop-Off site, up to 5 gallons per visit, Tuesday to Saturday, 9 a.m. to 3 p.m. Small amounts can be dried out and put in the trash. ([DSNY Special Waste Drop-Off](https://www.nyc.gov/site/dsny/what-we-do/programs/special-waste-drop-off.page))
+
+### When does NYC collect Christmas trees?
+
+Every week on your recycling and compost day. Remove the stand, lights and ornaments, and don't bag the tree. ([DSNY: Special Christmas Tree Collection Is No Longer Special](https://www.nyc.gov/site/dsny/news/25-045/special-christmas-tree-collection-is-no-longer-special))
 
 *Rules, hours and fees change. Confirm on the linked official page before you set anything out or drive anywhere.*
