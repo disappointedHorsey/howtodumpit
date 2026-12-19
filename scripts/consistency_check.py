@@ -35,7 +35,8 @@ BANNED = [
     (r"(?i)\bjunk-removal\b", 'write "junk removal" (no hyphen)'),
     (r"(?i)\bmattress disposal by city\b", 'the hub is "Junk Removal" (it covers every item, not just mattresses)'),
     (r"(?i)\bjunk pickup\b(?!.{0,40}san jos)", None),  # placeholder, filtered below
-    (r"(?i)\b(we|our crews?|our trucks?) (will )?(haul|pick up|remove)s?\b(?! anything)", 'we are info-only: we never haul, pick up or remove anything'),
+    # Adam 20/12/2026: the ban on the words "we haul" is deleted (a hauler is named "You Call We Haul").
+    (r"(?i)\b(our crews?|our trucks?) (will )?(haul|pick up|remove)s?\b(?! anything)", 'we are info-only: we never haul, pick up or remove anything'),
     (r"(?i)\bguarantee[ds]?\b", "never overpromise: no guarantees"),
     (r"(?i)\bper lead\b", 'pricing is "per call or email" (a tracked call of 30 seconds or more, or an email)'),
     (r"(?i)\bpremium (partner|listing)\b", 'partner tiers are "Basic Listing", "Verified Partner", "Recommended Partner"'),
