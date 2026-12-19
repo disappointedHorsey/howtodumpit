@@ -1,20 +1,20 @@
 ---
 title: "Christmas Tree Recycling in Nashville, TN"
 description: "Christmas tree recycling in Nashville: NDOT drop-off sites last season, 2026-27 brush pickup dates by area, Christmas week trash changes and local haulers."
-verified: 2026-12-09
+verified: 2026-12-18
 short: "Christmas Tree Disposal"
 parent_city: nashville-tn
 exclude_partners: ["Habitat for Humanity of Greater Nashville ReStore"]
 ---
 # Christmas Tree Recycling and Pickup in Nashville, TN (2026-27)
 
-**Quick answer:** Last season, NDOT and Metro Parks ran free Christmas tree drop-off at 14 sites from December 26, 2025, through February 13, 2026, and NDOT's brush crew also took trees on its regular brush schedule, with no special tree pickups. NDOT had not posted 2026-27 drop-off sites or dates when we checked on December 9, 2026. If your brush date is weeks away, call one of the local junk removal companies below.
+**Quick answer:** Last season, NDOT and Metro Parks ran free Christmas tree drop-off at 14 sites from December 26, 2025, through February 13, 2026, and NDOT's brush crew also took trees on its regular brush schedule, with no special tree pickups. NDOT had not posted 2026-27 drop-off sites or dates when we checked on December 18, 2026. If your brush date is weeks away, call one of the local junk removal companies below.
 
-*Last verified December 9, 2026, against official Metro Nashville (NDOT and Waste Services) pages, linked in each section below.*
+*Last verified December 18, 2026, against official Metro Nashville (NDOT and Waste Services) pages, linked in each section below.*
 
 ## Free: NDOT Christmas Tree Recycling Program {#tree-recycling}
 
-- **2026-27 dates: not published** (checked December 9, 2026, on the [NDOT newsroom](https://www.nashville.gov/departments/transportation/news/ndot-announces-christmas-tree-recycling-program-0) and [Brush and Leaf Collection page](https://www.nashville.gov/departments/transportation/right-way-maintenance/brush-and-yard-waste-collection)).
+- **2026-27 dates: not published** (checked December 18, 2026, on the [NDOT newsroom](https://www.nashville.gov/departments/transportation/news/ndot-announces-christmas-tree-recycling-program-0) and [Brush and Leaf Collection page](https://www.nashville.gov/departments/transportation/right-way-maintenance/brush-and-yard-waste-collection)).
 - **Last season (2025-26):** NDOT, with Metro Parks, opened 14 drop-off sites from December 26, 2025, through February 13, 2026: Cane Ridge Park, Una Recreation Center, Whitfield Park, Cedar Hill Park, Two Rivers Park, Joelton Community Center, Sevier Park, Richland Park, Elmington Park, Edwin Warner Park, Lakewood City Hall, Frederick Douglass Park, and both Living Earth locations (1511 Elm Hill Pike and 6401 Centennial Blvd.). ([NDOT: Christmas Tree Recycling Program, December 17, 2025](https://www.nashville.gov/departments/transportation/news/ndot-announces-christmas-tree-recycling-program-0))
 - **Prep (last season):** remove wooden stands, watering bowls, ornaments, lights, wire, string and other decorations. No artificial trees, and nothing else may be dumped at the sites. ([NDOT release](https://www.nashville.gov/departments/transportation/news/ndot-announces-christmas-tree-recycling-program-0))
 - **The catch:** this season's sites and dates aren't posted yet, the program is drop-off only, and you need a vehicle that fits the tree.
@@ -22,7 +22,7 @@ exclude_partners: ["Habitat for Humanity of Greater Nashville ReStore"]
 ## Free: NDOT Brush Collection {#brush-collection}
 
 - **How it works:** NDOT said its brush collection crew can pick up Christmas trees as part of its regular schedule, and there are no special pickups for trees. ([NDOT release](https://www.nashville.gov/departments/transportation/news/ndot-announces-christmas-tree-recycling-program-0))
-- **Who gets it:** single-family homes in Metro's Urban and General Services Districts, four times a year along 12 routes. Not on private streets or in satellite cities such as Forest Hills, Berry Hill and Belle Meade. Set brush out before your area's start date where your garbage is collected; a route normally takes one to three weeks. ([NDOT: Brush and Leaf Collection](https://www.nashville.gov/departments/transportation/right-way-maintenance/brush-and-yard-waste-collection))
+- **Who gets it:** single-family homes in Metro's Urban and General Services Districts, four times a year along 12 routes. Not on private streets or in satellite cities such as Forest Hills, Berry Hill and Belle Meade. Your area's calendar date is the route's start date, and a route normally takes one to three weeks. Metro's page doesn't give set-out instructions; check the Nashville Waste Wizard. ([NDOT: Brush and Leaf Collection](https://www.nashville.gov/departments/transportation/right-way-maintenance/brush-and-yard-waste-collection))
 - **No trash cart:** Metro says all yard waste is banned from trash collection and can't go in your trash cart or dumpster. ([Brush and Leaf Collection](https://www.nashville.gov/departments/transportation/right-way-maintenance/brush-and-yard-waste-collection))
 - **2026-27 brush start dates after Christmas** (published): Area 6, December 29, 2026; Area 7, January 5, 2027; Area 8, January 8; Area 9, January 13; Area 10, January 25; Area 11, January 28; Area 12, February 2; Area 1, February 8; Area 2, February 12, 2027. Areas 3, 4 and 5 start December 7, 11 and 18, 2026, and their next dates are February 25, March 2 and March 10, 2027. Find your area in the Nashville Waste Wizard. ([NDOT: 2026-2027 Brush Collection Schedule (PDF)](https://www.nashville.gov/sites/default/files/2026-05/2026-2027_BrushFlyer.pdf))
 - **The catch:** depending on your area, the next brush pass after Christmas may be late February or March.
@@ -54,7 +54,7 @@ Convenience centers, mattresses and bulk removal: see the [Nashville junk dispos
 
 ### Where can I recycle my Christmas tree in Nashville?
 
-Last season, NDOT and Metro Parks ran 14 free drop-off sites from December 26, 2025, through February 13, 2026. The 2026-27 sites and dates were not posted as of December 9, 2026.
+Last season, NDOT and Metro Parks ran 14 free drop-off sites from December 26, 2025, through February 13, 2026. The 2026-27 sites and dates were not posted as of December 18, 2026.
 
 ### Does Nashville pick up Christmas trees at the curb?
 

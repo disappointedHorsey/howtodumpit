@@ -120,4 +120,9 @@ This guide covers the **City of Oakland** only, and the bulky drop-off requires 
 
 **Used motor oil:** California Waste Solutions picks up used oil and filters at the curb in its approved jug and bag; call (510) 625-5263 if you need them. ([Oakland Recycles: Hazardous Waste](https://www.oaklandrecycles.com/what-goes-where/hazardous-waste/))
 
+## Christmas Trees {#christmas-trees}
+
+For curbside rules, apartment options and last season's dates, see [Christmas tree pickup in Oakland](/oakland-ca/christmas-tree-disposal/).
+
+
 *Rules, hours and fees change. Confirm on the linked official page or with WM at 1-888-962-8559 before you set anything out or drive anywhere.*

@@ -117,6 +117,8 @@ This guide covers the **City of Saint Paul** only. Neighboring cities run their 
 
 **Holiday collection:** garbage and recycling run one day late in any week with a holiday on or before your collection day. Christmas Day is Friday, December 25, 2026, so Friday collection moves to Saturday, December 26; New Year's Day is Friday, January 1, 2027, so Friday collection moves to Saturday, January 2. ([2026 Collection Calendar (PDF)](https://www.stpaul.gov/sites/default/files/public-works/2026-collection-calendar.pdf); [2027 Collection Calendar (PDF)](https://www.stpaul.gov/sites/default/files/public-works/2027-collection-calendar.pdf))
 
+For a side-by-side look at every option, including the Christmas week 2026 schedule, see [Christmas tree disposal in St. Paul](/st-paul-mn/christmas-tree-disposal/).
+
 If you can't get the tree to the curb or a site, a junk removal company listed on this page may offer Christmas tree pickup. HowToDumpIt does not haul anything. See our [Christmas Tree Disposal](/christmas-tree-disposal/) guide for other cities.
 
 ## Frequently Asked Questions {#faq}

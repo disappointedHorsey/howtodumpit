@@ -118,4 +118,9 @@ This guide covers the **City of Long Beach** only, and the 24/7 Mattress Drop-Of
 
 **Leftover house paint:** PaintCare drop-off sites take house paint, primers, stains, sealers and clear coatings for free (a recovery fee is already built into the purchase price). They don't take aerosol spray cans, solvents or industrial paint; take those to a hazardous waste site above. ([City of Long Beach: Paint](https://www.longbeach.gov/lbrecycles/hazardous-waste-101/paint-use-recycling/))
 
+## Christmas Trees {#christmas-trees}
+
+For dates, all 13 treecycling drop-off sites and the January 9 curbside pickup, see [Christmas tree pickup in Long Beach](/long-beach-ca/christmas-tree-disposal/).
+
+
 *Rules, hours and fees change. Confirm on the linked official page or with the Call Center at (562) 570-2876 before you set anything out or drive anywhere.*

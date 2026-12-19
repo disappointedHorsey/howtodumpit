@@ -1,7 +1,7 @@
 ---
 title: "Junk Disposal in Nashville, TN"
 description: "Junk disposal in Nashville, TN: Convenience Center fees and limits, free e-waste and HHW drop-off, Sheriff's Office bulk removal, and latex paint rules."
-verified: '2026-10-16'
+verified: '2026-12-18'
 city: Nashville
 state: TN
 short: Nashville, TN
@@ -56,7 +56,7 @@ Here's how to legally get rid of bulky junk in Nashville and Davidson County, it
 | Fridge / AC (freon) | Refrigerators are on the free scrap-metal list at Convenience Centers; for window or wall AC units, call Metro first to confirm where to take them |
 | TV / computer | Free e-waste drop-off at East, Ezell Pike or Omohundro (up to 100 pounds per day, 1 TV up to 80 inches); e-waste is banned from the trash |
 | Paint / chemicals | Oil-based paint and household chemicals free at East or Ezell Pike (up to 15 gallons or 100 pounds); latex paint is not accepted, so dry it out and trash it |
-| Christmas tree | Last season: drop-off December 26, 2025-February 13, 2026, at 14 sites; 2026-27 dates not yet published |
+| Christmas tree | Last season: drop-off December 26, 2025, to February 13, 2026, at 14 sites; 2026-27 dates not found as of December 18, 2026 |
 
 ## Mattresses and Box Springs {#mattresses}
 
@@ -84,7 +84,7 @@ Here's how to legally get rid of bulky junk in Nashville and Davidson County, it
 - **Don't** put a mattress in your curbside cart or leave it by the cart. Metro says items too bulky for a cart go to a Convenience Center.
 - **Don't** haul it in a commercial vehicle or one with business advertising; Convenience Centers turn those away.
 
-*Sources: [Metro Convenience Centers: fees and guidelines](https://www.nashville.gov/departments/waste-services/convenience-centers), [Bulky Item Collection](https://www.nashville.gov/departments/waste-services/convenience-centers/bulky-item-collection) and [Sheriff's Office Bulk Item Removal](https://sheriff.nashville.gov/bulk-item-removal/). Checked 10/16/2026. Rules change, so confirm on the official page before you go.*
+*Sources: [Metro Convenience Centers: fees and guidelines](https://www.nashville.gov/departments/waste-services/convenience-centers), [Bulky Item Collection](https://www.nashville.gov/departments/waste-services/convenience-centers/bulky-item-collection) and [Sheriff's Office Bulk Item Removal](https://sheriff.nashville.gov/bulk-item-removal/). Checked December 18, 2026. Rules change, so confirm on the official page before you go.*
 
 ## Couches and Furniture {#furniture}
 
@@ -94,11 +94,15 @@ The **Sheriff's Office Bulk Item Removal** program also takes old furniture, sof
 
 Small amounts of do-it-yourself construction and demolition material go to **Omohundro only** for $20. The fee table says up to 2 cubic yards, while the Bulky Item Collection page says residents are limited to 1 cubic yard, so confirm before you load up. Convenience Centers don't take brick, concrete, dirt, rock, roofing shingles, siding, pallets, asbestos or several other materials listed on the city page. For larger loads, Metro lists private sites (American Farms, Triune Residuals Management and Middle Tennessee Environmental Center); contact each one for fees.
 
+### Outside City Limits?
+
+Metro curbside trash and recycling only covers single-family homes (including duplexes, triplexes and quadplexes) in the **Urban Services District**. In the **General Services District**, Metro says to contact your property manager or a private hauler for trash and recycling. Metro dumpster service for apartment complexes is limited to the Urban Services District. Other multi-family complexes, and apartments, condos and HOAs that use a private hauler, should ask the property manager how bulky items are handled. ([Nashville Trash and Recycling Services](https://www.nashville.gov/departments/waste-services/trash-and-recycling-services)) Metro's waste policies also say buildings on private roads or driveways without an active HOA must contract privately for collection ([Metro Solid Waste Policies (PDF)](https://www.nashville.gov/sites/default/files/2025-10/Solid_Waste_Policies.pdf)). The Convenience Centers ask for a Tennessee driver's license showing a Davidson County address, and the Metro page doesn't limit them to one district ([Metro Convenience Centers](https://www.nashville.gov/departments/waste-services/convenience-centers)). If you live in a separate city in Davidson County or in a neighboring county, check that city's or county's own trash page, since its rules may differ.
+
 ## Appliances (Fridges, Freezers, AC: Freon) {#appliances}
 
 Metro's [Bulky Item Collection page](https://www.nashville.gov/departments/waste-services/convenience-centers/bulky-item-collection) lists **refrigerators**, dishwashers, ovens and ranges, washers and dryers, and other large household appliances as scrap metal. Residents can drop off **one bulk scrap metal item** (or up to three trash bags of scrap metal) **at no charge** at a Convenience Center.
 
-**AC units:** Metro's [Waste Management Policies document](https://www.nashville.gov/sites/default/files/2025-10/Solid_Waste_Policies.pdf) says A/C units must be taken to the **East Center** for the Freon to be removed, with a limit of **1 A/C unit per month**. That document doesn't match the current web pages on every limit, so call Metro Waste Services at 615-862-5000 (or 311) to confirm before you bring an AC unit or any appliance with Freon.
+**AC units:** Metro's [Solid Waste Policies document](https://www.nashville.gov/sites/default/files/2025-10/Solid_Waste_Policies.pdf) says A/C units must be taken to the **East Center** for the Freon to be removed, with a limit of **1 A/C unit per month**. That document doesn't match the current web pages on every limit, so call Metro Waste Services at 615-862-5000 (or 311) to confirm before you bring an AC unit or any appliance with Freon.
 
 The Sheriff's Office Bulk Item Removal program also lists refrigerators, freezers, air conditioners, water heaters, ranges, washers and dryers, and microwaves among the items it removes from the curb. ([Sheriff's Office](https://sheriff.nashville.gov/bulk-item-removal/))
 
@@ -122,7 +126,7 @@ Not sure where something goes? Metro's Waste Wizard in [Nashville's Waste and Re
 
 ## Christmas Trees {#christmas-trees}
 
-**Christmas tree short answer:** The Nashville Department of Transportation and Multimodal Infrastructure (NDOT), with Metro Parks, runs a Christmas tree recycling drop-off program. NDOT's brush collection crew can also pick up trees as part of its regular schedule; there are no special tree pickups. 2026-27 drop-off dates were not published as of November 10, 2026.
+**Christmas tree short answer:** The Nashville Department of Transportation and Multimodal Infrastructure (NDOT), with Metro Parks, runs a Christmas tree recycling drop-off program. NDOT's brush collection crew can also pick up trees as part of its regular schedule; there are no special tree pickups. We did not find 2026-27 drop-off dates on nashville.gov when we checked on December 18, 2026.
 
 **Last season (2025-26):** A December 17, 2025 NDOT release said 14 drop-off locations would be open from December 26, 2025, through February 13, 2026: Cane Ridge Park, Una Recreation Center, Whitfield Park, Cedar Hill Park, Two Rivers Park, Joelton Community Center, Sevier Park, Richland Park, Elmington Park, Edwin Warner Park, Lakewood City Hall, Frederick Douglass Park, and both Living Earth locations at 1511 Elm Hill Pike and 6401 Centennial Boulevard. Trees had to be cleaned of wooden stands, watering bowls, ornaments, lights, wire, string and other decorations. No artificial trees; those can go to any of Metro Nashville's four convenience centers. Do not dump other items at the tree sites. ([NDOT: Christmas Tree Recycling Program](https://www.nashville.gov/departments/transportation/news/ndot-announces-christmas-tree-recycling-program-0))
 
@@ -131,5 +135,31 @@ Confirm the new season's sites and dates on nashville.gov before you drive. Non-
 For a side-by-side look at every option, including 2026-27 brush dates and the Christmas week 2026 schedule, see [Christmas tree recycling in Nashville](/nashville-tn/christmas-tree-disposal/).
 
 If you cannot get to a drop-off site, a junk removal company listed on this page may offer Christmas tree pickup. HowToDumpIt does not haul anything. Other cities are in our [Christmas Tree Disposal](/christmas-tree-disposal/) guide.
+
+## Frequently Asked Questions {#faq}
+
+### Does Nashville pick up bulk items at the curb?
+
+Not in your Metro cart. Items too big for the cart go to a Convenience Center, and Metro points residents to the Davidson County Sheriff's Office for curbside bulky pickup ([Bulky Item Collection](https://www.nashville.gov/departments/waste-services/convenience-centers/bulky-item-collection)). The Sheriff's Office removes items such as furniture, mattresses and appliances from the front curb; set them out by 6:30 a.m., and allow up to seven business days for removal ([Sheriff's Office Bulk Item Removal](https://sheriff.nashville.gov/bulk-item-removal/)).
+
+### How much does it cost to get rid of a mattress in Nashville?
+
+At the East, Ezell Pike and Omohundro Convenience Centers, it's $12 per mattress or box spring, with a limit of 4 per month. Mattresses don't count as your free daily bulk item. ([Metro Convenience Centers](https://www.nashville.gov/departments/waste-services/convenience-centers))
+
+### What can I drop off for free at a Nashville Convenience Center?
+
+Once a day, residents can bring up to 3 trash bags of 30 gallons or less plus 1 bulk item, such as a couch. Mattresses, tires with rims and construction debris are not part of the free allowance. Bring a Tennessee driver's license showing a Davidson County address. ([Metro Convenience Centers](https://www.nashville.gov/departments/waste-services/convenience-centers))
+
+### Where can I recycle an old TV or computer in Nashville?
+
+Take it to the East, Ezell Pike or Omohundro Convenience Center for free. Residents can bring up to 100 pounds of e-waste a day, including 1 TV no wider than 80 inches. Electronics are banned from Metro trash containers. ([Electronic Waste Recycling](https://www.nashville.gov/departments/waste-services/convenience-centers/electronic-waste-recycling))
+
+### How do I get rid of old paint in Nashville?
+
+Oil-based paint goes free to the East or Ezell Pike Convenience Center, up to 15 gallons or 100 pounds per household per month ([Household Hazardous Waste Collection](https://www.nashville.gov/departments/waste-services/convenience-centers/household-hazardous-waste)). Metro doesn't take latex paint there. Let it dry out, then put the can in a trash bag in your regular trash ([Metro latex paint disposal guide (PDF)](https://www.nashville.gov/sites/default/files/2025-06/Latex-Paint-Disposal-Policy.pdf)).
+
+### Does Metro collect trash outside the Urban Services District?
+
+No. Metro curbside trash and recycling is for single-family homes in the Urban Services District. In the General Services District, contact your property manager or a private hauler. ([Nashville Trash and Recycling Services](https://www.nashville.gov/departments/waste-services/trash-and-recycling-services))
 
 *Rules, hours, fees and schedules change. Confirm on the linked official page, through hubNashville or by calling 311 (615-862-5000) before you set anything out or drive anywhere.*

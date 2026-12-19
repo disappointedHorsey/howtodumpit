@@ -1,20 +1,20 @@
 ---
 title: "Christmas Tree Recycling in Dallas, TX"
 description: "Christmas tree disposal in Dallas: 2026-27 dates not posted yet. Last season, free drop-off at the landfill and 3 transfer stations through January 24."
-verified: 2026-12-04
+verified: 2026-12-19
 short: "Christmas Tree Disposal"
 parent_city: dallas-tx
 exclude_partners: ["Dallas Area Habitat for Humanity ReStore"]
 ---
 # Christmas Tree Recycling in Dallas, TX (2026-27)
 
-**Quick answer:** The City of Dallas recycles natural Christmas trees at McCommas Bluff Landfill and its three transfer stations after the holidays, but it hadn't posted 2026-27 dates when we checked on December 4, 2026. Last season, drop-off ran December 26, 2025, through January 24, 2026. If you'd rather not haul the tree yourself, call one of the local junk removal companies below.
+**Quick answer:** The City of Dallas recycles natural Christmas trees at McCommas Bluff Landfill and its three transfer stations after the holidays, but it hadn't posted 2026-27 dates when we checked on December 19, 2026. Last season, drop-off ran December 26, 2025, through January 24, 2026. If you'd rather not haul the tree yourself, call one of the local junk removal companies below.
 
-*Last verified December 4, 2026, against official City of Dallas Sanitation Services pages, linked in each section below.*
+*Last verified December 19, 2026, against official City of Dallas Sanitation Services pages, linked in each section below.*
 
 ## Free: City of Dallas Christmas Tree Recycling {#tree-recycling}
 
-- **2026-27 dates: not published** (checked December 4, 2026). The City's latest tree notice is last season's January 6, 2026, post, shown below and labeled. ([Dallas City News: Christmas Tree Recycling](https://www.dallascitynews.net/christmas-tree-recycling))
+- **2026-27 dates: not published** (checked December 19, 2026). The City's latest tree notice is last season's January 6, 2026, post, shown below and labeled. The Sanitation tree page still shows its 2024 information. ([Dallas City News: Christmas Tree Recycling](https://www.dallascitynews.net/christmas-tree-recycling))
 - **Last season (2025-26):** Dallas residents could drop off natural trees from **December 26, 2025, through January 24, 2026**. Trees were mulched and reused at McCommas Bluff for road and drainage projects.
 - **Prep:** trees must be real and undecorated: remove all lights, tinsel and ornaments, and don't bag or wrap the tree. **Flocked or frosted trees aren't accepted** for recycling; trees that don't meet the rules are thrown away as general waste. ([Dallas Sanitation: Christmas Tree Recycling](https://dallascityhall.com/departments/sanitation/Pages/Christmas-Tree-Recycling.aspx))
 - **The catch:** there's no curbside tree recycling. You can set a tree out with your monthly brush and bulky collection, but the City says trees collected that way won't be recycled.
@@ -53,7 +53,7 @@ Mattresses, bulky pickup and drop-offs: see the [Dallas junk disposal guide](/da
 
 ### When does Dallas Christmas tree recycling start?
 
-The City hadn't posted 2026-27 dates by December 4, 2026. Last season's window opened the day after Christmas and closed January 24.
+The City hadn't posted 2026-27 dates by December 19, 2026. Last season's window opened the day after Christmas and closed January 24.
 
 ### Does Dallas pick up Christmas trees at the curb?
 

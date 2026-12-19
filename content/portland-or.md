@@ -1,7 +1,7 @@
 ---
 title: "Junk Disposal in Portland, OR"
 description: "Junk disposal in Portland, OR: curbside bulky waste rates, free mattress drop-off at Metro Central, free Oregon E-Cycles, and free HHW drop-off at Metro."
-verified: '2026-10-17'
+verified: '2026-12-19'
 city: Portland
 state: OR
 short: Portland, OR
@@ -15,7 +15,7 @@ listings:
 - name: Curbside Bulky Waste Pickup (Your Garbage Company)
   type: Curbside pickup
   cost: '$18 pickup fee per trip, plus $14 (twin/single or box spring only), $21 (queen/full) or $29 (king) per mattress; box spring included with a mattress'
-  details: 'For houses, duplexes, triplexes and fourplexes in Portland. Rates are set by the City; your garbage company decides each item''s category. Contact your garbage company for a quote and date; it must pick up within seven days of your request. Set items out by 6:00 a.m. on pickup day and not more than 24 hours early. Renters ask their landlord; apartment residents ask their property manager.'
+  details: 'For houses, duplexes, triplexes and fourplexes in Portland. Rates are on the City''s bulky waste price sheet; your garbage company decides each item''s category. Contact your garbage company for a quote and date; it must pick up within seven days of your request. Set items out by 6:00 a.m. on pickup day and not more than 24 hours early. Renters ask their landlord; apartment residents ask their property manager.'
   source: https://www.portland.gov/bps/garbage-recycling/bulky-waste
 partners:
 - tier: basic
@@ -49,7 +49,7 @@ other_options:
 ---
 # Junk Disposal in Portland, OR: Mattresses, Couches, Furniture, Appliances, TVs & Electronics, Paint & Hazardous Waste
 
-Here's how to legally get rid of bulky junk in Portland, Oregon, item by item. In Portland, each home is assigned a **garbage company** ([look yours up](https://www.portland.gov/bps/garbage-recycling/home-recycling/find-my-hauler)), and that company picks up oversized items from the curb at **rates set by the City**. For drop-off, the regional government **Metro** runs the **Metro Central** transfer station in Northwest Portland (and Metro South in Oregon City), including free household hazardous waste drop-off. Every option links to the official page we checked. Where we couldn't verify something, we say so. Check the linked page, ask Metro's recycling experts (503-234-3000), or call PDX 311 (311 or 503-823-4000) before you load up the car.
+Here's how to legally get rid of bulky junk in Portland, Oregon, item by item. In Portland, each home is assigned a **garbage company** ([look yours up](https://www.portland.gov/bps/garbage-recycling/home-recycling/find-my-hauler)), and that company picks up oversized items from the curb at the rates on the **City's bulky waste price sheet**. For drop-off, the regional government **Metro** runs the **Metro Central** transfer station in Northwest Portland (and Metro South in Oregon City), including free household hazardous waste drop-off. Every option links to the official page we checked. Where we couldn't verify something, we say so. Check the linked page, ask Metro's recycling experts (503-234-3000), or call PDX 311 (311 or 503-823-4000) before you load up the car.
 
 ## Quick Answer by Item
 
@@ -80,8 +80,8 @@ Metro's [Metro South page](https://www.oregonmetro.gov/tools-living/garbage-and-
 ### Step by Step: Curbside Pickup Through Your Garbage Company
 
 1. [Find your garbage company](https://www.portland.gov/bps/garbage-recycling/home-recycling/find-my-hauler). Renters need their landlord to request the pickup, because the landlord holds the garbage account. Apartment residents should ask the property manager.
-2. Get a quote and a pickup date. The cost is an **$18 pickup fee per trip** plus a per-item charge: **$29** for a king mattress, **$21** for a queen or full, and **$14** for a twin or single (each including the box spring), or **$14** for a box spring on its own. The garbage company decides which category an item falls into, and may charge more if the pickup needs extra time or staff. Sending photos helps get an accurate quote. You can also use the City's [bulky waste cost calculator](https://www.portlandmaps.com/bps/swr-calculators/#/bulky-waste/).
-3. Call **at least a week ahead**. Under City rules, your garbage company must pick up **within seven days** of your request, and the pickup day may differ from your regular collection day.
+2. Get a quote and a pickup date. The cost is an **$18 pickup fee per trip** plus a per-item charge: **$29** for a king mattress, **$21** for a queen or full, and **$14** for a twin or single (each including the box spring), or **$14** for a box spring on its own. The garbage company decides which category an item falls into, and may charge more if the pickup needs extra time or staff. Sending photos helps get an accurate quote. The City's page also offers a [bulky waste cost calculator](https://www.portlandmaps.com/bps/swr-calculators/#/bulky-waste/) (it did not load when we checked on December 19, 2026).
+3. Call **at least a week ahead** ([Large household waste disposal options](https://www.portland.gov/bps/garbage-recycling/home-recycling/bulky-waste-disposal)). Under City rules, your garbage company must pick up **within seven days** of your request, and the pickup day may differ from your regular collection day.
 4. Set it out **by 6:00 a.m.** on the scheduled day, but **not more than 24 hours early**. If it isn't out in time, you'll pay the pickup fee plus another fee for a second trip.
 
 ### What Not to Do
@@ -89,7 +89,7 @@ Metro's [Metro South page](https://www.oregonmetro.gov/tools-living/garbage-and-
 - **Don't** set a mattress on the curb before your scheduled pickup day. The City warns early set-outs soak up rain, get too heavy to lift and attract illegal dumping and pests.
 - **Don't** start a "free pile" on the sidewalk. The City asks residents to use donation and reuse resources instead.
 
-*Sources: [Bulky waste collection rates](https://www.portland.gov/bps/garbage-recycling/bulky-waste), [Large household waste disposal options](https://www.portland.gov/bps/garbage-recycling/home-recycling/bulky-waste-disposal) and [Metro Central transfer station](https://www.oregonmetro.gov/tools-living/garbage-and-recycling/garbage-recycling-hazardous-waste-disposal-portland). Checked 10/17/2026. Rules change, so confirm on the official page before you go.*
+*Sources: [Bulky waste collection rates](https://www.portland.gov/bps/garbage-recycling/bulky-waste), [Large household waste disposal options](https://www.portland.gov/bps/garbage-recycling/home-recycling/bulky-waste-disposal) and [Metro Central transfer station](https://www.oregonmetro.gov/tools-living/garbage-and-recycling/garbage-recycling-hazardous-waste-disposal-portland). Checked December 19, 2026. Rules change, so confirm on the official page before you go.*
 
 ## Couches and Furniture {#furniture}
 
@@ -104,16 +104,20 @@ These rates apply to houses, duplexes, triplexes and fourplexes. Follow the same
 
 **Self-haul:** Metro transfer stations take **broken furniture** as garbage: **$51 minimum** for loads up to 240 pounds, then **$176.70 per ton**, plus a **$30 per-load staffed-scale transaction fee** for public customers on loads over 240 pounds. Uncovered loads cost an extra **$25 per ton** ($3 extra on minimum loads), and Metro adds a **2% fee** on credit card payments. Sort out your recyclables for a $3 to $6 rebate. Fees are adjusted every year. ([Metro Central](https://www.oregonmetro.gov/tools-living/garbage-and-recycling/garbage-recycling-hazardous-waste-disposal-portland), [Metro South](https://www.oregonmetro.gov/tools-living/garbage-and-recycling/garbage-recycling-hazardous-waste-disposal-oregon-city))
 
-**Donate or give away:** For furniture in good shape, the City points to the [Resourceful PDX map](https://www.resourcefulpdx.com/map) of reuse and repair groups, Metro's [Find a Recycler](https://www.oregonmetro.gov/findarecycler) tool, and online give-away sites (see Other options at the bottom of this page). ([Large household waste disposal options](https://www.portland.gov/bps/garbage-recycling/home-recycling/bulky-waste-disposal))
+**Donate or give away:** For furniture in good shape, the City points to [Resourceful PDX](https://www.portland.gov/bps/sustainability/resourcefulpdx), its map of community-based and nonprofit groups for reuse, swapping, repair and sharing, Metro's [Find a Recycler](https://www.oregonmetro.gov/findarecycler) tool, and online give-away sites (see Other options at the bottom of this page). ([Large household waste disposal options](https://www.portland.gov/bps/garbage-recycling/home-recycling/bulky-waste-disposal))
 
 **Donate to a Habitat for Humanity ReStore (nonprofit):** Habitat for Humanity Portland Region runs four ReStores that resell donated furniture, appliances and building materials, and the proceeds help fund local Habitat homebuilding and home repair. Drop off at **Portland** (10445 SE Cherry Blossom Dr.), **Beaverton** (13475 SW Millikan Way), **Gresham** (610 NE 181st Ave.) or **Tigard** (16160 SW Upper Boones Ferry Road, Building C; the donation center is at the back of the building). No appointment is needed: donations are accepted until 2:00 p.m. on Tuesdays and until 5:30 p.m. Wednesday through Monday. Bring help to unload. Items must be new or gently used, clean, stain-free, ready to sell as-is and complete with all pieces, and staff decide what they can take.
 
 - **Accepted furniture** includes solid wood and metal furniture, dining sets with matching chairs, patio furniture, futons with toppers and modern TV stands and media consoles. Ask for pre-approval for large furniture and office furniture.
-- **Not accepted:** damaged furniture (rips, stains, smells, pet hair, scratches, heavy fading or sagging), particleboard, pressboard or plywood furniture, single chairs or tables, floral sofas or loveseats, mattresses and box springs, bed frames, hide-a-beds and sleeper sofas, entertainment centers, waterbeds, pianos and organs, and baby furniture.
+- **Not accepted:** damaged furniture (rips, stains, smells, pet hair, scratches, heavy fading or sagging), particleboard, pressboard or plywood furniture, single chairs or tables, floral sofas or loveseats, mattresses and box springs, bed frames, hide-a-beds and sleeper sofas, entertainment centers, hutches, china cabinets and buffets over 6 feet tall, waterbeds, pianos and organs, and baby furniture.
 - **Building materials:** the ReStores also take complete, like-new cabinets, residential interior and exterior doors, residential windows, lumber 5 feet or longer with no nails, screws or staples, new unopened flooring and tile (minimum quantities apply), light fixtures, plumbing and bathroom fixtures, and hand and power tools. They don't take anything containing asbestos, mercury or other toxins, used insulation, previously installed tile, or damaged, water-damaged or particleboard cabinets.
 - **Pickup:** for items too big for your car, the ReStores partner with **ReSupply** for a residential donation pickup service, which charges a fee ([schedule a residential pickup](https://resupply.app.link/e/habitatportland)). Business donation pickups are free.
 
-Check before you go: call the donation team at 971-229-8888 or email pickups@habitatportlandregion.org. ([ReStore donations](https://pdxrestore.org/donate/), [store locations](https://pdxrestore.org/store-locations/), [donation guidelines](https://pdxrestore.org/donate/guidelines/), [donation FAQ](https://pdxrestore.org/donate/faq-donations-pickups/). Checked 10/21/2026.)
+Check before you go: call the donation team at 971-229-8888 or email pickups@habitatportlandregion.org. ([ReStore donations](https://pdxrestore.org/donate/), [store locations](https://pdxrestore.org/store-locations/), [donation guidelines](https://pdxrestore.org/donate/guidelines/), [donation FAQ](https://pdxrestore.org/donate/faq-donations-pickups/). Checked December 19, 2026.)
+
+### Outside City Limits?
+
+This guide covers the City of Portland. Since 1992, Portland has used a residential franchise system that assigns private garbage and recycling companies to specific areas of the city to serve single-family and small multifamily homes. ([City of Portland: History of the garbage and recycling system](https://www.portland.gov/bps/garbage-recycling/about-garbage-and-recycling/history-portlands-garbage-and-recycling-system)) Look up your assigned company with the City's [find my garbage company tool](https://www.portland.gov/bps/garbage-recycling/home-recycling/find-my-hauler). Apartment buildings and businesses can choose any permitted garbage company, so apartment residents should ask the property manager. In **unincorporated Multnomah County**, the County does not set up collection service: you contact a licensed garbage hauler directly, and the County lists haulers by area. ([Multnomah County: Find a hauler](https://multco.us/info/find-hauler)) In **unincorporated Clackamas County** (and the cities of Happy Valley and Barlow), the County sets fees and service standards for franchised garbage and recycling companies, and you arrange bulky waste pickup of furniture and appliances, and its fee, with your garbage company. Questions: 503-557-6363. ([Clackamas County: Services, fees and policies](https://www.clackamas.us/recycling/garbage/services)) In **Washington County**, your garbage and recycling company offers bulky pickup for a flat pickup fee plus a per-item fee. The County sets rates only in unincorporated areas; cities set their own rates and rules. Unincorporated residents can call 503-846-3605. ([Washington County: Bulky waste](https://washingtoncountyor.gov/swr/bulky)) Never assume a neighboring city's rules match Portland's: check your own city's page. If you live in an HOA or apartment complex, check with your HOA or property manager first.
 
 ## Appliances (Fridges, Freezers, AC: Freon) {#appliances}
 
@@ -155,12 +159,38 @@ Not sure where something goes? Use Metro's [Find a Recycler](https://www.oregonm
 
 **Christmas tree short answer:** In the City of Portland, cut-up trees may go in the green curbside compost roll cart, or a whole tree may be placed next to the cart on your regular collection day for a charge published by Metro.
 
-Metro's Christmas tree recycling page, checked December 1, 2026, says cut-up trees may be placed in the green cart. Do not overfill or pack down the material. The lid must be closed, and debris must fall freely from the cart. Whole trees can be placed next to the composting cart and collected on your regularly scheduled day. Metro lists a $5.60 per tree charge for the City of Portland. Artificial trees and flocked (fake-snow) trees go out as garbage; to set out a whole artificial or flocked tree, call your garbage company for a cost estimate. Remove all lights, wire, tinsel, ornaments, nails, stands and other materials that are not part of the original tree. ([Oregon Metro: Christmas Tree Recycling](https://www.oregonmetro.gov/waste-disposal-and-prevention/need-get-rid-something/home-collection/christmas-tree-recycling))
+Metro's Christmas tree recycling page, checked December 19, 2026, says cut-up trees may be placed in the green cart. Do not overfill or pack down the material. The lid must be closed, and debris must fall freely from the cart. Whole trees can be placed next to the composting cart and collected on your regularly scheduled day. Metro lists a $5.60 per tree charge for the City of Portland. Artificial trees and flocked (fake-snow) trees go out as garbage; to set out a whole artificial or flocked tree, call your garbage company for a cost estimate. Remove all lights, wire, tinsel, ornaments, nails, stands and other materials that are not part of the original tree. ([Oregon Metro: Christmas Tree Recycling](https://www.oregonmetro.gov/waste-disposal-and-prevention/need-get-rid-something/home-collection/christmas-tree-recycling))
 
 Fees and set-out rules can change, and they differ in nearby cities. Confirm the current charge with your hauler or Metro at 503-234-3000 before collection day. Metro also keeps a database of nonprofit pickup fundraisers when those are running.
 
 For a side-by-side look at every option, including the Christmas week 2026 schedule, see [Christmas tree recycling in Portland](/portland-or/christmas-tree-disposal/).
 
 If you cannot get the tree to the cart, a junk removal company listed on this page may offer Christmas tree pickup. HowToDumpIt does not haul anything. See our [Christmas Tree Disposal](/christmas-tree-disposal/) guide for other cities.
+
+## Frequently Asked Questions {#faq}
+
+### How much does bulky waste pickup cost in Portland?
+
+For houses, duplexes, triplexes and fourplexes, your garbage company charges an $18 pickup fee per trip plus a per-item charge from the City's price sheet: $10 to $29 for furniture and mattresses by size, $6 for appliances such as washers and for TVs and computers, and $51 for a refrigerator, freezer or portable air conditioner. Your garbage company decides each item's category. ([City of Portland: Bulky waste collection rates](https://www.portland.gov/bps/garbage-recycling/bulky-waste))
+
+### Can I drop off a mattress for free in Portland?
+
+Yes. Metro Central, 6161 NW 61st Ave., takes up to four mattresses or box springs per customer per day for free. Car beds, foldout sofa beds, futons, crib mattresses, waterbeds and air mattresses are charged as garbage. ([Metro Central](https://www.oregonmetro.gov/tools-living/garbage-and-recycling/garbage-recycling-hazardous-waste-disposal-portland))
+
+### How do I find my garbage company in Portland?
+
+Enter your Portland street address in the City's lookup tool to see your assigned garbage company and pickup days. Renters need their landlord to request a bulky pickup, because the landlord holds the garbage account. ([City of Portland: Find my garbage company](https://www.portland.gov/bps/garbage-recycling/home-recycling/find-my-hauler)) ([City of Portland: Bulky waste collection rates](https://www.portland.gov/bps/garbage-recycling/bulky-waste))
+
+### What does Metro charge to take a refrigerator or air conditioner?
+
+Metro Central and Metro South charge $30 per coolant appliance (air conditioners, freezers, refrigerators and dehumidifiers), with a limit of five per person per day. Metal washers, dryers, stoves, ovens, water heaters, microwaves and dishwashers are free from residential customers. ([Metro Central](https://www.oregonmetro.gov/tools-living/garbage-and-recycling/garbage-recycling-hazardous-waste-disposal-portland))
+
+### How do I recycle an old TV or computer in Portland?
+
+Oregon has banned disposal of computers, monitors and TVs since January 1, 2010. Oregon E-Cycles is free for up to seven computers, monitors, TVs and printers at a time, and Metro Central and Metro South are E-Cycles locations. ([Oregon DEQ: Oregon E-Cycles](https://www.oregon.gov/deq/ecycles/pages/default.aspx)) ([Metro Central](https://www.oregonmetro.gov/tools-living/garbage-and-recycling/garbage-recycling-hazardous-waste-disposal-portland))
+
+### Where can I take old paint and household chemicals?
+
+To Metro's household hazardous waste facilities at Metro Central or Metro South, free for households up to 35 gallons per day. MetroPaint has closed permanently, and paint recycling continues through PaintCare sites. ([Metro: Household hazardous waste](https://www.oregonmetro.gov/waste-disposal-and-prevention/household-hazardous-waste-disposal)) ([Metro: MetroPaint has closed](https://www.oregonmetro.gov/metropaint))
 
 *Rules, hours, fees and schedules change. Confirm on the linked official page, with Metro (503-234-3000) or by calling PDX 311 (311 or 503-823-4000) before you set anything out or drive anywhere.*

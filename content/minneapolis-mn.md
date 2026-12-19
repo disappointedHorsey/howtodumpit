@@ -140,4 +140,6 @@ This guide covers the **City of Minneapolis** only, and the South Transfer Stati
 - **Not accepted:** furniture, carpet, construction or remodeling materials, medicines, ammunition, asbestos and business hazardous waste.
 - **Questions:** call 612-348-3777 or check the Green Disposal Guide.
 
+**Christmas trees:** with City garbage service, strip a real tree and set it next to your garbage cart on garbage day (cut it in half if it's 6 feet or taller). For artificial trees, the Christmas week 2026 schedule and other options, see [Christmas tree disposal in Minneapolis](/minneapolis-mn/christmas-tree-disposal/).
+
 *Rules, hours and fees change. Confirm on the linked official page or with Solid Waste & Recycling at 612-673-2917 before you set anything out or drive anywhere.*

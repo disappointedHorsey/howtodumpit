@@ -1,28 +1,30 @@
 ---
 title: "Christmas Tree Pickup in Washington, DC"
-description: "Christmas tree pickup in DC: 2026-27 DPW dates not posted yet. Last season, curbside January 2-February 28 plus 3 weekday drop-off sites. Local haulers."
-verified: 2026-12-09
+description: "Christmas tree pickup in DC: DPW collects trees and greenery January 2 to March 6, 2027, at the curb, plus 3 weekday drop-off sites. Local haulers."
+verified: 2026-12-19
 short: "Christmas Tree Disposal"
 parent_city: washington-dc
 exclude_partners: ["Habitat for Humanity of Washington, D.C. and Northern Virginia ReStores"]
 ---
 # Christmas Tree Pickup in Washington, DC (2026-27)
 
-**Quick answer:** DC's Department of Public Works (DPW) picks up holiday trees and greenery at the curb from DPW-serviced homes, but it hadn't posted 2026-27 dates when we checked on December 9, 2026. Last season, curbside collection and three weekday drop-off sites ran January 2 through February 28, 2026. If you'd rather not deal with it, call one of the local junk removal companies below.
+**Quick answer:** DC's Department of Public Works (DPW) will collect holiday trees and greenery at the curb from DPW-serviced homes from **January 2 through March 6, 2027**, and any resident can drop a tree at one of three weekday sites in the same window. If you can't wait or set it out yourself, call one of the local junk removal companies below.
 
-*Last verified December 9, 2026, against official DC Department of Public Works pages, linked in each section below.*
+*Last verified December 19, 2026, against official DC Department of Public Works pages, linked in each section below.*
 
 ## Free: DPW Holiday Trees and Greenery Collection {#tree-recycling}
 
-- **2026-27 dates: not published** (checked December 9, 2026). DPW's page lists "January 2 through February 28" without a year, and its FAQ still names February 28, 2026, so we show it as last season. ([DC DPW: Holiday Trees and Greenery Collection](https://dpw.dc.gov/page/holiday-trees-greenery-collection))
-- **Last season (2025-26):** DPW collected trees and greenery **January 2 through February 28, 2026**, from the curb or tree-box area in front of the home, on a schedule that mirrored leaf collection: Monday Section A, Tuesday Section B, Wednesday Section C and Thursday Section D in Wards 1-8, with Friday for service requests and missed collections. Trees were turned into mulch.
-- **Prep:** remove all ornaments and lights, and don't bag the tree or greenery. Never put trees in DC's food waste drop-off bins.
-- **Missed?** Last season, if a tree sat out 7 days, residents could call 311 or use 311.dc.gov (from January 9) for a "Christmas Tree Removal - Seasonal" request. After February 28, trees go to your normal trash and recycling spot and are collected as space permits.
+- **2026-27 dates: published.** DPW will collect holiday trees and greenery **January 2 through March 6, 2027**, from the curb in front of the home. Trees are used to make mulch. ([DC DPW: Holiday Trees and Greenery Collection](https://dpw.dc.gov/page/holiday-trees-greenery-collection))
+- **Schedule:** DPW says collection mirrors the leaf collection schedule: Monday Section A, Tuesday Section B, Wednesday Section C and Thursday Section D in Wards 1-8, with Friday for service requests and missed collections. Bad weather may delay collection.
+- **Prep:** remove all ornaments and lights, and don't bag the tree or greenery. Never put trees or greenery in DC's food waste drop-off bins.
+- **Missed?** If a tree hasn't been picked up 7 days after you set it out, call 311 or use 311.dc.gov for a "Christmas Tree Removal - Seasonal" request. DPW's FAQ says these requests can start January 9.
+- **After the season:** after March 6, 2027, set trees and greenery at your normal trash and recycling spot; DPW collects them as space permits in the truck.
+- **Note:** the same DPW page's FAQ still says to set trees in the tree box area or at the curb "through February 28," which doesn't match the March 6, 2027, date elsewhere on the page. Call 311 if you're unsure.
 - **The catch:** curbside pickup is only for DPW-serviced homes: single-family homes and buildings with **three or fewer units**. In larger apartment buildings, ask the landlord or property owner.
 
 ## Drop It Off Yourself: DPW Sites {#drop-off}
 
-These are last season's sites, open to all residents Monday through Friday, January 2 through February 28, 2026. They may change for 2026-27. ([DC DPW: Holiday Trees and Greenery Collection](https://dpw.dc.gov/page/holiday-trees-greenery-collection))
+All residents can drop off holiday trees and greenery Monday through Friday, **January 2 through March 6, 2027**, at these three sites. ([DC DPW: Holiday Trees and Greenery Collection](https://dpw.dc.gov/page/holiday-trees-greenery-collection))
 
 | Site | Address | Hours |
 |---|---|---|
@@ -34,16 +36,16 @@ These are last season's sites, open to all residents Monday through Friday, Janu
 
 ## Christmas Week 2026 {#christmas-week}
 
-DPW's 2026 holiday slide guide moves **Friday collection for Christmas Day to Saturday, December 26**. DPW hadn't posted a 2027 guide covering New Year's Day when we checked. ([DC DPW: Holiday Trash, Recycling and Food Waste Collections Schedule](https://dpw.dc.gov/service/holiday-trash-recycling-and-food-waste-collections-schedule))
+DPW's 2026 slide guide moves **Friday collection for Christmas Day to Saturday, December 26**. DPW hadn't posted a 2027 guide covering New Year's Day when we checked on December 19, 2026. ([DC DPW: Holiday Trash, Recycling and Food Waste Collections Schedule](https://dpw.dc.gov/service/holiday-trash-recycling-and-food-waste-collections-schedule))
 
 ## Compare Your Options {#compare}
 
 | Option | Cost | When | Effort |
 |---|---|---|---|
 | Local junk removal company | Ask for a quote (we don't post prices) | When the company can book you | They carry it out for you |
-| DPW curbside collection | Free (DPW-serviced homes) | Last season January 2-February 28; 2026-27 dates not posted | Strip it and set it at the curb or tree box |
-| DPW drop-off site | Free | Last season weekdays, January 2-February 28; 2026-27 dates not posted | Drive it to one of 3 sites |
-| After the season | Part of DPW service | After February 28 (last season) | Set it at your trash spot; collected as space permits |
+| DPW curbside collection | Free (DPW-serviced homes) | January 2 to March 6, 2027 | Strip it and set it at the curb |
+| DPW drop-off site | Free | Weekdays, January 2 to March 6, 2027 | Drive it to one of 3 sites |
+| After the season | Part of DPW service | After March 6, 2027 | Set it at your trash spot; collected as space permits |
 
 ## More for Washington {#more}
 
@@ -53,7 +55,7 @@ Bulk trash appointments and Fort Totten drop-off: see the [Washington, DC junk d
 
 ### When does DC Christmas tree pickup start?
 
-DPW hadn't posted 2026-27 dates by December 9, 2026. Last season, curbside pickup ran January 2 through February 28.
+DPW will collect holiday trees and greenery from January 2 through March 6, 2027.
 
 ### Does DC pick up Christmas trees from apartments?
 
@@ -61,11 +63,11 @@ Only buildings with three or fewer units get DPW pickup. In bigger buildings, as
 
 ### Where can I drop off a Christmas tree in DC?
 
-Last season, at Bryant Street Sweep Shop, Guy Mason Recreation Center or the DPW Salt Storage Facility, Monday through Friday.
+At Bryant Street Sweep Shop, Guy Mason Recreation Center or the DPW Salt Storage Facility, Monday through Friday, January 2 through March 6, 2027.
 
 ### What if DPW didn't pick up my Christmas tree?
 
-Last season, residents could call 311 or use 311.dc.gov for a "Christmas Tree Removal - Seasonal" request if a tree sat out 7 days.
+If a tree sits out 7 days without pickup, call 311 or use 311.dc.gov for a "Christmas Tree Removal - Seasonal" request.
 
 ### Who can haul away my Christmas tree in DC?
 
