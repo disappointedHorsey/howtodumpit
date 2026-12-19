@@ -34,7 +34,7 @@ The City's guide says to donate an artificial tree if it's usable. If not, it's 
 
 - **Christmas Eve, Thursday, December 24, 2026:** collection isn't affected; the South Transfer Station closes early at 4:30 p.m.
 - **Christmas Day, Friday, December 25, 2026:** collection is **delayed one day**, and the South Transfer Station is closed.
-- **New Year's Eve, Thursday, December 31, 2026:** collection isn't affected; the South Transfer Station closes early at 4:30 p.m.
+- **New Year's Eve, Thursday, December 31, 2026:** no change to garbage pickup, and the transfer station also shuts at 4:30 p.m.
 - **New Year's Day, Friday, January 1, 2027:** not published as of December 19, 2026. The City's page only lists New Year's Day 2026 (collection delayed one day).
 
 ([City of Minneapolis: Holiday Garbage and Recycling Collection](https://www.minneapolismn.gov/resident-services/garbage-recycling-cleanup/holiday-garbage-recycling/))
@@ -56,7 +56,7 @@ Large item pickup, South Transfer Station vouchers and Hennepin County hazardous
 
 ### Does Minneapolis pick up Christmas trees?
 
-Yes, for homes with City garbage service. Remove all lights and decorations and put the tree next to your garbage cart on your garbage day.
+Yes, for homes with City garbage service. Set the bare tree beside your garbage cart on your collection day.
 
 ### Do I have to cut my Christmas tree in Minneapolis?
 

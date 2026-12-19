@@ -17,7 +17,7 @@ exclude_partners: ["Habitat for Humanity of Greater Memphis ReStore"]
 - **2026-27 dates: not published** (checked December 19, 2026). The City's news page had no 2026-27 tree notice; its December 10, 2026, holiday trash notice doesn't mention trees. ([City of Memphis: News](https://memphistn.gov/news/))
 - **Last season (2025-26):** the City of Memphis Solid Waste Department said it would pick up **live trees at the curb along with trash collection on your scheduled trash day**. The Memphis Curbside Collection app sends service notifications. ([Memphis Storm Water: December 2025 Press Release](https://www.memphisstormwater.com/news/2025/12/31/december-press-release))
 - **Prep:** last season's release gave no prep rules for curbside pickup; its stand, lights and decorations rule was for the Shelby County drop-off below.
-- **The catch:** pickup rides with your trash day, and the City hasn't confirmed it for 2026-27. Excess trash and yard waste collection is limited during the holiday weeks. ([City of Memphis: Holiday Trash Schedule, December 10, 2026](https://memphistn.gov/changes-to-trash-collection-schedule-during-holiday-season/))
+- **The catch:** pickup rides with your trash day, and the City hasn't confirmed it for 2026-27. The City also limits pickup of extra trash and yard waste over the holiday weeks. ([City of Memphis: Holiday Trash Schedule, December 10, 2026](https://memphistn.gov/changes-to-trash-collection-schedule-during-holiday-season/))
 
 ## Drop It Off Yourself: Shelby County Tree Recycling {#drop-off}
 

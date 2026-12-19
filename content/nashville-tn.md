@@ -148,7 +148,7 @@ At the East, Ezell Pike and Omohundro Convenience Centers, it's $12 per mattress
 
 ### What can I drop off for free at a Nashville Convenience Center?
 
-Once a day, residents can bring up to 3 trash bags of 30 gallons or less plus 1 bulk item, such as a couch. Mattresses, tires with rims and construction debris are not part of the free allowance. Bring a Tennessee driver's license showing a Davidson County address. ([Metro Convenience Centers](https://www.nashville.gov/departments/waste-services/convenience-centers))
+Once a day, residents can bring up to 3 trash bags of 30 gallons or less plus 1 bulk item, such as a couch. Mattresses, tires with rims and construction debris are not part of the free allowance. You'll need a Tennessee driver's license with a Davidson County address. ([Metro Convenience Centers](https://www.nashville.gov/departments/waste-services/convenience-centers))
 
 ### Where can I recycle an old TV or computer in Nashville?
 

@@ -69,11 +69,11 @@ From December 26, 2026, to January 8, 2027, at 13 City sites: 9 a.m. to 5 p.m. o
 
 ### Does Long Beach pick up Christmas trees at the curb?
 
-Yes, once. Homes with City refuse, recycling and organics service can set a live tree at their regular collection spot by 6 a.m. on Saturday, January 9, 2027. After that, book a special collection.
+Yes, once. Homes with City refuse, recycling and organics service can set a live tree at their regular collection spot by 6 a.m. on Saturday, January 9, 2027. After January 9, book a special collection instead.
 
 ### Can I put my Christmas tree in my green organics cart in Long Beach?
 
-No. The City says trees are too heavy and bulky for organics carts. Natural wreaths without nonorganic decorations can go in the green cart.
+No. The City says trees are too heavy and bulky for organics carts. A natural wreath can go in the green cart if it has no nonorganic decorations.
 
 ### Does Long Beach take flocked or artificial Christmas trees?
 

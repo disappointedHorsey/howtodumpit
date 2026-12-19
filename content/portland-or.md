@@ -179,7 +179,7 @@ Yes. Metro Central, 6161 NW 61st Ave., takes up to four mattresses or box spring
 
 ### How do I find my garbage company in Portland?
 
-Enter your Portland street address in the City's lookup tool to see your assigned garbage company and pickup days. Renters need their landlord to request a bulky pickup, because the landlord holds the garbage account. ([City of Portland: Find my garbage company](https://www.portland.gov/bps/garbage-recycling/home-recycling/find-my-hauler)) ([City of Portland: Bulky waste collection rates](https://www.portland.gov/bps/garbage-recycling/bulky-waste))
+Enter your Portland street address in the City's lookup tool to see your assigned garbage company and pickup days. If you rent, your landlord holds the garbage account and has to request a bulky pickup. ([City of Portland: Find my garbage company](https://www.portland.gov/bps/garbage-recycling/home-recycling/find-my-hauler)) ([City of Portland: Bulky waste collection rates](https://www.portland.gov/bps/garbage-recycling/bulky-waste))
 
 ### What does Metro charge to take a refrigerator or air conditioner?
 

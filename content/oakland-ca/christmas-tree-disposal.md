@@ -49,7 +49,7 @@ Bulky pickup, the Davis Street drop-off, e-waste and household hazardous waste: 
 
 ### When does Oakland pick up Christmas trees?
 
-On your regular compost day, from the first workday after December 25 through the end of the second work week in January. The 2026-27 dates weren't posted when we checked on December 18, 2026; last season ran December 26, 2025, to January 16, 2026.
+Curbside, on your compost day, starting the first workday after December 25 and running to the end of January's second work week. The 2026-27 dates weren't posted when we checked on December 18, 2026; last season ran December 26, 2025, to January 16, 2026.
 
 ### How should I prepare my Christmas tree for pickup in Oakland?
 
@@ -57,7 +57,7 @@ Remove the stand, ornaments, tinsel and any flocking, and cut the tree down to 4
 
 ### Does Oakland take flocked or artificial Christmas trees?
 
-Flocked trees can't be composted and go in the trash. The City pages we checked don't give a curbside rule for artificial trees.
+Flocked trees go in the trash because they can't be composted. The City pages we checked don't give a curbside rule for artificial trees.
 
 ### What if I miss the Oakland tree pickup window?
 
