@@ -1,7 +1,7 @@
 ---
 title: "Junk Disposal in Indianapolis, IN"
 description: "Junk disposal in Indianapolis, IN: monthly heavy trash pickup, Mayor's Action Center freon-appliance pickup, the Citizens' Transfer Station, and ToxDrop days."
-verified: '2026-10-21'
+verified: '2026-12-20'
 city: Indianapolis
 state: IN
 short: Indianapolis, IN
@@ -62,7 +62,7 @@ Here's how to legally get rid of bulky junk in Indianapolis and Marion County, I
 | Fridge / AC (freon) | Contact the Mayor's Action Center (317-327-4622 or RequestIndy) to arrange a freon pickup; allow 10 business days |
 | TV / computer | Not allowed in the trash or heavy trash (Indiana law). ToxDrop takes TVs 27 inches or less and up to five computer systems per visit; RecycleForce also takes electronics |
 | Paint / chemicals | ToxDrop on the first, second and fourth Saturdays, 9 a.m. to 2 p.m. (Marion County residents only; 20 gallons liquid or 75 pounds solid per visit) |
-| Christmas tree | Last season: drop-off December 25, 2025-January 31, 2026, at seven parks; 2026-27 dates not yet published |
+| Christmas tree | Drop off at one of seven City park sites; the City's page lists Monday, December 21, to Sunday, January 31, dawn to dusk (Marion County residents only) |
 
 ## Mattresses and Box Springs {#mattresses}
 
@@ -76,7 +76,7 @@ Here's how to legally get rid of bulky junk in Indianapolis and Marion County, I
 2. Count your items. You can put out **up to two** heavy/bulky items, and you're **limited to two per month**. ([Trash 101](https://www.indy.gov/activity/trash-101))
 3. Place **box springs and mattresses flat on the ground**, not leaning on other objects, at the curb **next to your trash cart**. ([Trash 101](https://www.indy.gov/activity/trash-101))
 4. If your item isn't acceptable, your service provider will leave a **tag** explaining how to meet the pickup requirements. ([Find Your Trash Pickup Day](https://www.indy.gov/activity/trash-pickup))
-5. On observed holidays, trash, heavy trash and recycling pickup **slide one day later**. Holidays that fall on a weekend aren't observed. ([Find Your Trash Pickup Day](https://www.indy.gov/activity/trash-pickup))
+5. On observed holidays, trash, heavy trash and recycling pickup **slide one day later**. Holidays that fall on a weekend aren't observed. Observed holidays include Thanksgiving Day and Christmas Day. ([Find Your Trash Pickup Day](https://www.indy.gov/activity/trash-pickup))
 6. Missed heavy trash pickup? Report it through the [Mayor's Action Center](https://www.indy.gov/activity/report-a-trash-pickup-issue), but not until the **next business day**. Crews have until 6 p.m. to collect. Allow three business days for a missed pickup to be serviced.
 
 **More than two items?** Haul the extra to the **Marion County Citizens' Transfer Station**, 2324 S. Belmont Ave., open **Saturdays 8 a.m. to 4 p.m.** The fee is **$2 per carload or $5 per SUV or pickup truckload, cash only**, with up to two trips per day. Trailers, moving trucks and loads over 3/4 ton aren't allowed. **South Side Landfill**, 2561 Kentucky Ave., is another option (Monday to Friday 5 a.m. to 7 p.m., Saturday 5 a.m. to 3 p.m.). The City says landfill pricing is based on volume; we couldn't verify the current rates, so check with the landfill before you go. ([Trash 101](https://www.indy.gov/activity/trash-101))
@@ -88,7 +88,7 @@ Here's how to legally get rid of bulky junk in Indianapolis and Marion County, I
 
 We couldn't find an official City rule for mattresses with bed bugs. Ask the Mayor's Action Center before you set one out.
 
-*Sources: [Trash 101](https://www.indy.gov/activity/trash-101), [Find Your Trash Pickup Day](https://www.indy.gov/activity/trash-pickup) and [Report a Trash Pickup Issue](https://www.indy.gov/activity/report-a-trash-pickup-issue) on indy.gov. Checked 10/21/2026. Rules change, so confirm on the official page before you go.*
+*Sources: [Trash 101](https://www.indy.gov/activity/trash-101), [Find Your Trash Pickup Day](https://www.indy.gov/activity/trash-pickup) and [Report a Trash Pickup Issue](https://www.indy.gov/activity/report-a-trash-pickup-issue) on indy.gov. Checked 12/20/2026. Rules change, so confirm on the official page before you go.*
 
 ## Couches and Furniture {#furniture}
 
@@ -104,6 +104,10 @@ Other items the City lists as heavy trash:
 **Construction debris is not accepted** as heavy trash. ([Trash 101](https://www.indy.gov/activity/trash-101))
 
 **Drop-off:** Extra household trash and heavy trash can go to the **Citizens' Transfer Station** (2324 S. Belmont Ave., Saturdays 8 a.m. to 4 p.m., $2 car / $5 SUV or pickup, cash only) or **South Side Landfill** (2561 Kentucky Ave.). See the details in the mattress section above. ([Trash 101](https://www.indy.gov/activity/trash-101))
+
+### Outside City Limits?
+
+This guide covers City of Indianapolis and Marion County services listed on indy.gov. Inside Marion County, trash service is split into solid waste districts: the City lists Lakeshore Recycling Systems (317-245-4444) as the provider for districts 1, 2, 3, 4, 6, 9 and 10, and the Department of Public Works (317-327-4000) for districts 5, 7, 8 and 11. Use the City's lookup to find your provider. ([Solid Waste Districts](https://www.indy.gov/activity/solid-waste-districts)) **Beech Grove** runs its own trash pickup through its Department of Public Works, four days a week (Tuesdays through Fridays), so check the City of Beech Grove's page for its rules. ([City of Beech Grove: Department of Public Works](https://www.beechgrove.com/department-of-public-works)) **Outside Marion County**, each Indiana county has a solid waste management district or is part of a multi-county one; the district is the county's authority for recycling, yard waste and household hazardous waste information, and Marion County has no district of its own. ([IDEM: Solid Waste Management Districts](https://www.in.gov/idem/recycle/solid-waste-management-districts)) ToxDrop is only for Marion County residents. Never assume a neighboring city's or county's rules match Indianapolis's: check your own city or county's page. If you live in an HOA or apartment complex, check with your HOA or property manager first.
 
 ## Appliances (Fridges, Freezers, AC: Freon) {#appliances}
 
@@ -135,7 +139,7 @@ Household hazardous waste (HHW) **can't go in your trash cart**. Take it to a Ci
 
 - **First Saturday of each month, 9 a.m. to 2 p.m.:** Traders Point Collection Facility, 7550 N. Lafayette Rd.
 - **Second and fourth Saturday of each month, 9 a.m. to 2 p.m.:** Perry Township Government Center, 4925 S. Shelby St.
-- **Closed:** third and fifth Saturdays and all major holidays. The City notes the **Perry Township site is closed Saturday, October 24, 2026** for early voting.
+- **Closed:** third and fifth Saturdays and all major holidays. The City notes the **Perry Township site will be closed Saturday, December 26, 2026**.
 - **Never leave waste at a closed site.** The City treats it as illegal dumping, punishable by fines up to $2,500.
 - **Limits:** **20 gallons of liquid waste or 75 pounds of solid waste per visit.** Bring it in plastic crates, cardboard boxes, storage bins or other containers that are easy to see into. Waste brought in trash bags may not be accepted.
 - **Accepted:** paint, paint stripper and paint thinner, wood stains and varnishes, adhesives and glue, aerosol cans, cleaners (bathroom, oven, carpet), bleach and ammonia, gasoline, lighter fluid, brake fluid, used motor oil, used cooking oil, pesticides, herbicides, insecticides and fertilizer, pool chemicals, propane tanks under 20 pounds, fire extinguishers, AA and AAA batteries, lead acid batteries, fluorescent tubes, CFL and LED bulbs, thermostats, thermometers and elemental mercury, among others.
@@ -149,12 +153,34 @@ Not sure where something goes? Check the City's [Trash 101](https://www.indy.gov
 
 ## Christmas Trees {#christmas-trees}
 
-**Christmas tree short answer:** Indianapolis encourages Marion County residents to drop off real Christmas trees at posted park sites so they can be mulched. When we checked on December 11, 2026, the City's page listed drop-off from **Monday, December 21, until Sunday, January 31, dawn to dusk**; it still calls this the "2025-2026 season," but those weekdays match 2026-27. Tree stands and all ornaments, tinsel, lights and decorations must be removed. Collected trees are mulched by GreenCycle. The service is for Marion County residents only, not for commercial use. Dropping trees at sites not on the list is considered illegal dumping, with fines of up to $3,000, and the City warns that included parks can change from year to year. ([Indy.gov: Christmas Tree Disposal](https://www.indy.gov/activity/christmas-tree-disposal))
+**Christmas tree short answer:** Indianapolis encourages Marion County residents to drop off real Christmas trees at posted park sites so they can be mulched. When we checked on December 20, 2026, the City's page listed drop-off from **Monday, December 21, until Sunday, January 31, dawn to dusk**; it still calls this the "2025-2026 season," but those weekdays match 2026-27. Tree stands and all ornaments, tinsel, lights and decorations must be removed. Collected trees are mulched by GreenCycle. The service is for Marion County residents only, not for commercial use. Dropping trees at sites not on the list is considered illegal dumping, with fines of up to $3,000, and the City warns that included parks can change from year to year. ([Indy.gov: Christmas Tree Disposal](https://www.indy.gov/activity/christmas-tree-disposal))
 
 Sites: Ellenberger Park, 5301 E. St. Clair Street (northeast corner by the pool); Garfield Park, 2432 Conservatory Drive (in front of the MacAllister Amphitheater); Northwestway Park, 5253 W. 62nd Street (to the left of the entrance); Perry Park, 451 E. Stop 11 Road (to the left of the Stop 11 main entrance); Riverside Park, 2420 East Riverside Drive (by the basketball court); Sahm Park, 6801 E. 91st Street (near the recycling bins); and Riverwood Park, 7201 Crittenden Avenue. Questions: Department of Public Works, 317-327-4000.
 
 For a side-by-side look at every option, including the Christmas week 2026 schedule, see [Christmas tree recycling in Indianapolis](/indianapolis-in/christmas-tree-disposal/).
 
 If a drop-off site is not practical, a junk removal company listed on this page may offer Christmas tree pickup. HowToDumpIt does not haul anything. See our [Christmas Tree Disposal](/christmas-tree-disposal/) guide for other cities.
+
+## Frequently Asked Questions {#faq}
+
+### How often is heavy trash pickup in Indianapolis?
+
+Once a month. On your heavy trash day you can put up to two heavy or bulky items at the curb next to your trash cart, and you're limited to two per month. The day varies by address, so look it up with the City's tool. ([Find Your Trash Pickup Day](https://www.indy.gov/activity/trash-pickup))
+
+### Will Indianapolis pick up a mattress?
+
+Yes. Box springs and mattresses go out as heavy trash next to your trash cart. Lay them flat on the ground, not leaning on other objects. Each one counts toward your two-item monthly limit. ([Trash 101](https://www.indy.gov/activity/trash-101))
+
+### How do I get rid of a refrigerator in Indianapolis?
+
+Appliances with freon can't go in your trash cart. Schedule a refrigerator, freezer or AC unit pickup through the Mayor's Action Center (317-327-4622) or online, and allow ten business days for collection. ([Report a Trash Pickup Issue](https://www.indy.gov/activity/report-a-trash-pickup-issue))
+
+### Can I throw away a TV or old paint in Indianapolis?
+
+Not with your trash. Indiana law bans electronics from the trash, and household hazardous waste such as paint can't go in your trash cart. Marion County residents can take TVs 27 inches or less, other electronics and household hazardous waste such as paint to a Saturday ToxDrop site: Traders Point (7550 N. Lafayette Rd.) on the first Saturday, or Perry Township Government Center (4925 S. Shelby St.) on the second and fourth Saturdays, 9 a.m. to 2 p.m. ([ToxDrop Drop-off Sites](https://www.indy.gov/activity/hazardous-waste-dropoff-sites))
+
+### Where do I drop off a Christmas tree in Indianapolis?
+
+At one of seven City park drop-off sites, from Monday, December 21, until Sunday, January 31, dawn to dusk. Remove the stand and all decorations first. The service is for Marion County residents only. ([Indy.gov: Christmas Tree Disposal](https://www.indy.gov/activity/christmas-tree-disposal))
 
 *Rules, hours, fees and schedules change. Confirm on the linked official page or with the Mayor's Action Center before you set anything out or drive anywhere.*

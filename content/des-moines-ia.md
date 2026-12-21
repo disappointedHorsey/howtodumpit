@@ -114,6 +114,8 @@ The City sends **big-screen TVs** to Metro Park East Landfill. ([City of Des Moi
 
 **Christmas tree short answer:** Des Moines collects real holiday trees at the curb on your **regular garbage collection day, any time of year**. Remove all ornaments, tinsel and lights, don't bag the tree, and attach one **green $1.25 Compost It! sticker**. Fake trees need a **pink $5 Large Item sticker** and a scheduled pickup at (515) 283-4950. This is a standing City rule, so there are no seasonal dates to wait for (checked December 4, 2026). ([City of Des Moines: Yard Waste](https://www.dsm.city/departments/public_works/garbage_recycling/yard_waste.php))
 
+For artificial trees, the Christmas week 2026 schedule and where to buy stickers, see [Christmas tree disposal in Des Moines](/des-moines-ia/christmas-tree-disposal/).
+
 **Holiday collection:** there's no collection on **Friday, December 25, 2026**, or **Friday, January 1, 2027**. Friday customers are collected on Saturday both weeks. ([City of Des Moines: Holiday Pickup Schedule](https://www.dsm.city/departments/public_works/garbage_recycling/holiday_pickup_schedule.php))
 
 If you can't get the tree to the curb, a junk removal company listed on this page may offer Christmas tree pickup. HowToDumpIt does not haul anything. See our [Christmas Tree Disposal](/christmas-tree-disposal/) guide for other cities.
