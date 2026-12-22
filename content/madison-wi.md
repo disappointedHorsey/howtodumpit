@@ -118,6 +118,8 @@ The Streets Division serves the City of Madison only, and its drop-off sites nee
 
 **Holiday collection:** the City is closed on Christmas Eve, Christmas Day, New Year's Eve and New Year's Day, and drop-off sites are closed those days. For these double holidays, the City says a pickup that falls on the first holiday moves one day earlier and a pickup that falls on the second holiday moves to the next work day after the break; your own collection calendar shows the exact day. ([City of Madison: Holiday Schedules](https://www.cityofmadison.com/streets/trash-recycling/guidelines/holiday-schedules))
 
+For drop-off site hours, wreath rules and the Christmas week 2026 schedule, see [Christmas tree disposal in Madison](/madison-wi/christmas-tree-disposal/).
+
 If you can't wait for the City rounds, a junk removal company listed on this page may offer Christmas tree pickup. HowToDumpIt does not haul anything. See our [Christmas Tree Disposal](/christmas-tree-disposal/) guide for other cities.
 
 ## Frequently Asked Questions {#faq}

@@ -53,7 +53,7 @@ Here's how to legally get rid of bulky junk in **Lincoln**, item by item. The Ci
 | Fridge / AC (freon) | North 48th Street Transfer Station, $8.25 per appliance plus the vehicle fee |
 | TV / computer | A recycler, nonprofit or retailer (most charge a fee); not HazToGo |
 | Paint / chemicals | Dry out latex paint for the trash; oil-based paint and chemicals to HazToGo (no cost) |
-| Christmas tree | City drop-off sites from Christmas Day to mid-January |
+| Christmas tree | City drop-off at six parks, December 25, 2026, to January 18, 2027 |
 
 ## Mattresses and Box Springs {#mattresses}
 
@@ -107,7 +107,7 @@ Outside Lincoln but inside **Lancaster County**, you can still use the North 48t
 
 **Christmas tree short answer:** The City of Lincoln sets up **Christmas tree drop-off sites from Christmas Day through mid-January** each year. Take off all decorations, tinsel, lights, skirts, bags and stands. You can also ask your trash hauler about tree pickup. ([City of Lincoln: Solid Waste FAQ](https://www.lincoln.ne.gov/City/Departments/LTU/Utilities/Solid-Waste-Management/FAQ))
 
-**Last season (2025-26):** drop-off ran **December 25, 2025, through January 19, 2026**, at six parks: Ballard Park (3901 North 66th Street), Oak Lake Park (North First Street, three blocks south of Cornhusker), Seng Park at University Place (North 50th and Garland streets), Holmes Lake Park (South 70th and Normal streets), Tierra Park (South 29th Street and Tierra Drive) and Woods Park (South 31st and "J" streets). Boy Scout Troop 8 also offered free curbside tree pickup on set days (donations appreciated). The 2026-27 sites and dates were **not posted** as of November 25, 2026. ([City of Lincoln: Christmas Tree Recycling](https://www.lincoln.ne.gov/City/Departments/LTU/Utilities/Solid-Waste-Management/Events/Tree-Recycling))
+**2026-27 (checked December 21, 2026):** drop-off runs **Friday, December 25, 2026, through January 18, 2027**, at six parks: Ballard, Oak Lake and Seng Park at University Place on the north side, and Holmes Lake, Tierra and Woods parks on the south side. For locations, Boy Scout Troop 8 pickup dates and the holiday lights drive, see [Christmas tree disposal in Lincoln](/lincoln-ne/christmas-tree-disposal/). ([City of Lincoln: Christmas Tree Recycling](https://www.lincoln.ne.gov/City/Departments/LTU/Utilities/Solid-Waste-Management/Events/Tree-Recycling))
 
 **Holiday collection:** Lincoln's trash is collected by private haulers, so Christmas and New Year's schedules vary; check with your own hauler. The North 48th Street Waste Transfer Station is closed Christmas Day and New Year's Day.
 
