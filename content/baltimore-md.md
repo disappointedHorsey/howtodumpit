@@ -56,7 +56,7 @@ Here's how to legally get rid of bulky junk in Baltimore, Maryland, item by item
 | Fridge / AC (freon) | Book bulk trash collection through 311 or drop it at a Residential Drop-Off Center; the City's pages don't cover refrigerant removal, so ask 311 first |
 | TV / computer | Take it to a free Residential Drop-Off Center for eCycling, or use a free manufacturer program listed by the state |
 | Paint / chemicals | Take oil paint and chemicals to Sisson Street on a household hazardous waste day (November 6 and 7 or December 4 and 5, 2026); never put them out with bulk trash |
-| Christmas tree | Last season: mulch drop-off or weekly trash through February 7, 2026; 2026-27 dates not yet published |
+| Christmas tree | Free mulching at Sisson Street December 26, 2026, to February 5, 2027; curbside pickup only with a 311 ticket |
 
 ## Mattresses and Box Springs {#mattresses}
 
@@ -132,11 +132,11 @@ Questions? Call **311** (from outside the city, **(443) 263-2220**) or use [311 
 
 ## Christmas Trees {#christmas-trees}
 
-**Christmas tree short answer:** Baltimore City Department of Public Works has offered free Christmas tree mulching at the Sisson Street Residential Recycling Center, plus weekly trash collection of trees, through a posted winter end date. 2026-27 dates were not published as of November 10, 2026.
+**Christmas tree short answer:** Baltimore City Department of Public Works mulches Christmas trees free at the Sisson Street Residential Recycling Center from Saturday, December 26, 2026, through Friday, February 5, 2027. Trees are no longer collected with the trash; DPW picks one up at the curb only if there is a 311 ticket (checked December 22, 2026). ([Baltimore City DPW: Offices and Sanitation Yards Closed for Christmas Day](https://www.baltimorecity.gov/publicworks/news/dpw-offices-and-sanitation-yards-closed-for-christmas-day))
 
-**Last season:** A DPW holiday-closure notice for Martin Luther King Jr. Day (Monday, January 19, 2026) said free Christmas tree mulching was available to Baltimore City residents through Saturday, February 7. Residents had to bring trees to the Sisson Street Residential Recycling Center, 2840 Sisson Street, 9 a.m. to 5 p.m., Monday through Saturday. Remove ornaments, tinsel and other decorations, and bring bags or containers if you want to collect mulch. As an alternative, residents could place trees out with weekly trash collections until Saturday, February 7, at the exact location where trash is collected. If the tree was not collected on trash day, call 311. There was no Christmas tree mulching or collection on Monday, January 19. ([Baltimore City DPW: Closings in Observance of Martin Luther King Jr. Day](https://www.baltimorecity.gov/publicworks/news-and-media/dpw-offices-and-sanitation-yards-closed-in-observance-of-martin-luther-king-jr-day))
+**Sisson Street:** bring the tree to 2840 Sisson Street, 9 a.m. to 5 p.m., Monday through Saturday. Remove ornaments, tinsel and other decorations, and bring bags or containers if you want to collect mulch. There is no mulching on New Year's Day, Friday, January 1, 2027.
 
-Confirm this season's end date and hours with 311 or DPW before you drive or set a tree out.
+For curbside pickup, call 311 to schedule it before you set the tree out.
 
 For a side-by-side look at every option, including the Christmas week 2026 schedule, see [Christmas tree pickup in Baltimore](/baltimore-md/christmas-tree-disposal/).
 

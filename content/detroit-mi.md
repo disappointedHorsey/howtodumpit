@@ -150,7 +150,7 @@ Questions? Call the DPW Solid Waste Division at **(313) 876-0004**. ([City of De
 
 ## Christmas Trees {#christmas-trees}
 
-**Christmas tree short answer:** The City of Detroit Department of Public Works has announced Christmas tree pickup for the first two weeks of January. 2026-27 details were not published as of November 10, 2026.
+**Christmas tree short answer:** Last season, the City of Detroit Department of Public Works collected Christmas trees at the curb during the first two full weeks of January. 2026-27 details were not published as of December 22, 2026.
 
 **Last season:** A City news post dated December 9, 2025, said "Christmas trees will be collected during the first two weeks of January." The post did not list set-out rules, size limits or drop-off sites on the page we read. ([City of Detroit: Christmas Tree Pick-up Information](https://detroitmi.gov/news/christmas-tree-pick-information))
 

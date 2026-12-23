@@ -131,6 +131,8 @@ The City also says home electronics may go in regular refuse or a bulky appointm
 
 **Holiday collection:** The City's refuse crews observe only two holidays, Christmas Day and New Year's Day. Last season, gray carts due on a holiday stayed out until serviced, while missed blue and green cart pickups were **not** made up, and all City drop-off sites closed on both days. ([2025-2026 Holiday Trash Collection Schedules](https://www.honolulu.gov/env/2025-2026-holiday-trash-collection-schedules/)) For this season, the City's site now says there will be **no refuse collection, and all City refuse facilities will be closed, on Christmas Day (Friday, December 25, 2026) and New Year's Day (Friday, January 1, 2027)** (checked December 8, 2026). A 2026-27 Christmas tree notice had not been posted.
 
+For drop-off site hours, the City composting contractor and the condo bulk-delivery rule, see [Christmas tree disposal in Honolulu](/honolulu-hi/christmas-tree-disposal/). A 2026-27 tree notice was still not posted on December 22, 2026.
+
 If you can't cut the tree or get it to a site, a junk removal company listed on this page may offer Christmas tree pickup. HowToDumpIt does not haul anything. See our [Christmas Tree Disposal](/christmas-tree-disposal/) guide for other cities.
 
 ## Frequently Asked Questions {#faq}
