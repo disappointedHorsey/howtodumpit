@@ -10,7 +10,7 @@
 <link rel="icon" href="/static/brand/favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="icon" href="/static/brand/howtodumpit-monogram.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/static/brand/apple-touch-icon.png">
-<link rel="stylesheet" href="/static/style.css?v=20261223-ux">
+<link rel="stylesheet" href="/static/style.css?v=20261224-ux2">
 $json_ld</head>
 <body>
 <a class="skip" href="#main">Skip to Content</a>
@@ -53,7 +53,7 @@ $extras
     if(meMarker)meMarker.remove();
     meMarker=L.marker([me.lat,me.lon],{icon:L.divIcon({className:'map-you',html:'<span></span>',iconSize:[20,20],iconAnchor:[10,10]}),title:'You'}).addTo(map);
     var b=JSON.parse(box.getAttribute('data-pins')).map(function(p){return [p.lat,p.lon];});b.push([me.lat,me.lon]);
-    map.fitBounds(b,{padding:[30,30],maxZoom:14});
+    map.fitBounds(b,{paddingTopLeft:[64,40],paddingBottomRight:[36,44],maxZoom:14});
   }
   function rank(lat,lon,label,origin){
     me={lat:lat,lon:lon};
@@ -101,6 +101,7 @@ $extras
     s.onload=function(){
       box.innerHTML='';box.className+=' is-map';
       map=L.map(box,{scrollWheelZoom:false,dragging:!L.Browser.mobile});  /* on phones one finger scrolls the page; two fingers move the map */
+      map.attributionControl.setPrefix('<a href="https://leafletjs.com">Leaflet</a>');
       L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,
         attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(map);
       var b=[];
@@ -109,7 +110,7 @@ $extras
           .addTo(map).on('click',function(){var li=document.getElementById('place-'+p.n);if(li)li.scrollIntoView({block:'center'});});
         b.push([p.lat,p.lon]);
       });
-      map.fitBounds(b,{padding:[30,30],maxZoom:14});
+      map.fitBounds(b,{paddingTopLeft:[64,40],paddingBottomRight:[36,44],maxZoom:14});
       showMe();
     };
     s.onerror=function(){load.disabled=false;load.textContent='Show the Map';say('The map did not load. The list below still works.');};

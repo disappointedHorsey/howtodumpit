@@ -5,7 +5,7 @@ short: Privacy & Cookie Policy
 ---
 # Privacy & Cookie Policy
 
-**Last updated: October 28, 2026**
+**Last updated: December 24, 2026**
 
 HowToDumpIt (howtodumpit.com) is a free information guide to getting rid of junk legally and cheaply. This page explains, in plain words, what information we collect, how cookies and affiliate links work on this site, and the choices you have.
 
