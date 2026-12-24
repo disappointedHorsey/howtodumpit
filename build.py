@@ -3,6 +3,7 @@
 Usage: .venv/bin/python build.py   (or ./build.sh)"""
 import datetime, difflib, html, json, math, pathlib, re, shutil, string, urllib.parse
 import markdown, yaml
+import ux
 
 ROOT = pathlib.Path(__file__).parent
 CONTENT, OUT, TPL, STATIC = ROOT/"content", ROOT/"public", ROOT/"templates", ROOT/"static"
@@ -848,6 +849,9 @@ def main():
                         mh = re.search(r'<h2 id="mattresses"[^>]*>.*?</h2>', body_html, re.S)
                         if mh:
                             body_html = body_html[:mh.end()] + HAULER_POINTER + body_html[mh.end():]
+            # Contents index, split title, section icons and the drop-off map
+            # section (ux.py), 12/24/2026.
+            body_html = ux.city_ux(body_html, meta)
             body_html += nearby_cities_html(u, pages)
         parent_url = f"/{meta['parent_city']}/" if meta.get("parent_city") else ""
         parent_meta = next((m for pu, m, _, _ in pages if pu == parent_url), None) if parent_url else None
@@ -867,6 +871,12 @@ def main():
             if block:
                 i = body_html.find("<h2")
                 body_html = (body_html[:i] + block + body_html[i:]) if i > 0 else (block + body_html)
+            # Title band and a contents index from the page's own headings (ux.py).
+            body_html, has_toc = ux.item_ux(body_html)
+        if not meta.get("city") and parent_meta is None:
+            has_toc = False
+            if u != "/":
+                body_html = ux.split_h1(body_html)   # title band on every other page
         hero = ""
         if u == "/":
             hero = ('<section class="hero"><div class="wrap"><h1>' + html.escape(meta.get("hero", meta["title"])) + '</h1><p>'
@@ -891,6 +901,7 @@ def main():
             updated_line=(f'<p class="updated">Last updated: {us_date(newest)}</p>' if meta.get("list_children")
                           else f'<p class="updated">Last verified: {html.escape(meta["verified_note"])}</p>' if meta.get("verified_note")
                           else f'<p class="updated">Last verified: {us_date(meta["verified"])}</p>' if meta.get("verified") and u != "/" else ""),
+            extras=(ux.TO_CONTENTS if (meta.get("city") or has_toc) else ""),
             year=datetime.date.today().year)
         out = prefix_links(mark_current(out, u))
         dest = OUT / u.strip("/") / "index.html"

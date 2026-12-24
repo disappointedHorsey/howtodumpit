@@ -11,7 +11,8 @@ HowToDumpIt (howtodumpit.com) is a free information guide to getting rid of junk
 
 ## The Short Version
 
-- You can read every page without giving us any personal information. There are no accounts and no forms.
+- You can read every page without giving us any personal information. There are no accounts.
+- City guides have an optional map and drop-off finder. Nothing loads from a map service, and your location is not used, until you tap a button. See [Maps and the Drop-Off Finder](#maps-and-the-drop-off-finder).
 - Our own pages don't set cookies. We use GoatCounter, a privacy-friendly visitor counter with no cookies and no personal data, and Google Search Console (no code or cookies on our pages). We don't use advertising or tracking scripts.
 - Some links are affiliate or referral links. If you click one, the partner's site may set its own cookies, and we may earn a commission at no extra cost to you.
 - We don't sell your personal information or share it for targeted advertising.
@@ -20,13 +21,27 @@ HowToDumpIt (howtodumpit.com) is a free information guide to getting rid of junk
 
 ## Information We Collect
 
-**When you browse.** Our pages don't use forms, accounts, ad networks, social media widgets or embedded videos. The small scripts on the site (the city search box and the pricing calculator for haulers) run only in your browser and don't send what you type anywhere. We also load GoatCounter to count visits; see [Visitor Counts and Search Console](#visitor-counts-and-search-console) below.
+**When you browse.** Our pages don't use accounts, ad networks, social media widgets or embedded videos. The city search box and the pricing calculator for haulers run only in your browser and don't send what you type anywhere. The drop-off finder on city guides works differently, and only when you use it; see the maps section below. We also load GoatCounter to count visits; see [Visitor Counts and Search Console](#visitor-counts-and-search-console) below.
 
 **Our web host.** The site is hosted on GitHub Pages. GitHub says that when a GitHub Pages site is visited, the visitor's IP address is logged and stored for security purposes. GitHub handles that data under the [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). We don't receive these logs.
 
 **When you email us.** If you email us, we receive your email address, your name if you include it, and whatever you write. We use it only to reply and, for haulers and charities, to set up and manage a listing or partnership. Our email is handled by our email service providers.
 
 **Partner contact features.** We don't currently run call-tracking numbers or quote forms on this site. If we add them, so you can contact a local hauler through us, we'll update this page before they go live.
+
+## Maps and the Drop-Off Finder
+
+City guides can show a map of official drop-off sites and sort them by distance from you. All of it is optional, and none of it runs until you tap a button.
+
+**Show the Map.** When you tap Show the Map, your browser loads map images straight from OpenStreetMap's servers, run by the OpenStreetMap Foundation. Like any web server, they receive your IP address and the address of the page you are on. See the [OpenStreetMap Foundation Privacy Policy](https://osmfoundation.org/wiki/Privacy_Policy). The map code itself (Leaflet) is served from our own site.
+
+**Use My Location.** If you tap Use My Location and allow it in your browser, the page reads your location to work out the straight-line distance to each drop-off site. That happens in your browser. Your location is not sent to us, and we don't store it.
+
+**ZIP code or address search.** If you type a ZIP code or address and tap Find, what you typed is sent to OpenStreetMap's address search (Nominatim), also run by the OpenStreetMap Foundation, to turn it into a point on the map. We don't receive or store it.
+
+**Directions.** A Directions button opens Google Maps in a new tab or in your maps app. If you used the finder first, the link includes your starting point so the route can begin there. Google handles that under the [Google Privacy Policy](https://policies.google.com/privacy).
+
+We don't set cookies for any of this.
 
 ## Cookies and Tracking
 
@@ -68,7 +83,7 @@ In the past 12 months we have collected these categories of personal information
 | Identifiers | Your IP address, logged by our web host (GitHub Pages) when you visit | Collected automatically by our host | Site security, handled by GitHub |
 | Professional or commercial information | For haulers and charities who contact us: business name, city served, what you haul or accept, and anything else you choose to send | You | To set up and manage a listing or partnership |
 
-We don't collect sensitive personal information (such as Social Security numbers, financial account details, precise location, health information or account logins). GoatCounter visitor counts are not personal information: they are aggregate page-view stats with no cookies and no personal data.
+We don't collect sensitive personal information (such as Social Security numbers, financial account details, precise location, health information or account logins). If you use the drop-off finder's Use My Location button, your location stays in your browser; we never receive it. GoatCounter visitor counts are not personal information: they are aggregate page-view stats with no cookies and no personal data.
 
 ### How We Use It
 

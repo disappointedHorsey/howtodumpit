@@ -17,6 +17,36 @@ listings:
   cost: 'Free for City of Miami residents (per City illegal-dumping page)'
   details: '1290 NW 20th Street. Monday to Friday 8 a.m. to 4 p.m., Saturday 8 a.m. to noon; closed Sunday, Martin Luther King Jr. Day and Christmas. Bring one proof of City of Miami residency. One trip per day, no more than a pickup truck load; no commercial vehicles or contractor materials.'
   source: https://www.miami.gov/My-Home-Neighborhood/Garbage-Recycling/About-Mini-Dump-and-Bulky-Trash
+places:
+# Drop-off sites for the map section. Every fact here is already in this guide.
+# lat/lon: US Census Geocoder (Public_AR_Current), looked up 2026-12-22 US.
+# South Dade had no match there, so it has no pin: never guess a location.
+- name: City of Miami Mini Dump
+  address: 1290 NW 20th Street, Miami, FL
+  lat: 25.794886
+  lon: -80.216751
+  takes: [Mattresses, Furniture, Appliances, Electronics]
+  not_taken: No paint or chemicals
+  cost: Free
+  who: City of Miami residents only
+  hours: Mon to Fri 8 to 4, Sat 8 to noon
+  source: https://www.miami.gov/My-Home-Neighborhood/Garbage-Recycling/About-Mini-Dump-and-Bulky-Trash
+- name: Home Chemical Collection Center, West Dade
+  address: 8801 NW 58th Street, Doral, FL 33178
+  lat: 25.826321
+  lon: -80.339814
+  takes: [Paint, Chemicals, Electronics]
+  not_taken: No appliances
+  who: Miami-Dade residents only
+  hours: Wed to Sun 9 to 5
+  source: https://www.miamidade.gov/global/service.page?Mduid_service=ser1464798615648535
+- name: Home Chemical Collection Center, South Dade
+  address: 23707 SW 97th Avenue, Gate B, Homestead, FL 33032
+  takes: [Paint, Chemicals, Electronics]
+  not_taken: No appliances
+  who: Miami-Dade residents only
+  hours: Wed to Sun 9 to 5
+  source: https://www.miamidade.gov/global/service.page?Mduid_service=ser1464798615648535
 partners:
 - tier: basic
   name: HSDO Junk Removal

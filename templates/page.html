@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<html lang="en" data-look="a"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>$title | $site_name</title>
 <meta name="description" content="$description">
 <link rel="canonical" href="$canonical">
@@ -10,7 +10,7 @@
 <link rel="icon" href="/static/brand/favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="icon" href="/static/brand/howtodumpit-monogram.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/static/brand/apple-touch-icon.png">
-<link rel="stylesheet" href="/static/style.css?v=20261113-haulers">
+<link rel="stylesheet" href="/static/style.css?v=20261223-ux">
 $json_ld</head>
 <body>
 <a class="skip" href="#main">Skip to Content</a>
@@ -29,6 +29,94 @@ $after</article></main>
 <p>Some links are affiliate links (marked sponsored). We may earn a commission at no extra cost to you.</p>
 <p class="small"><a href="/">Home</a> &middot; <a href="/mattress-disposal/">Junk Removal</a> &middot; <a href="/for-haulers/">For Haulers</a> &middot; <a href="/about/">About</a> &middot; <a href="/become-a-featured-partner/">Become a Recommended Partner</a> &middot; <a href="mailto:adam@howtodumpit.com">Contact</a> &middot; <a href="/privacy/">Privacy</a> &middot; <a href="/privacy/#do-not-sell-or-share-my-personal-information">Do Not Sell or Share My Personal Information</a> &middot; <a href="/sitemap.xml">Sitemap</a> &middot; &copy; $year $site_name</p>
 </div></footer>
+$extras
+<script>
+/* City guides: Contents button, and the drop-off finder and map (12/24/2026). */
+(function(){
+  var toc=document.getElementById('contents'),btn=document.getElementById('to-contents');
+  if(toc&&btn&&'IntersectionObserver' in window){
+    new IntersectionObserver(function(es){btn.hidden=es[0].isIntersecting;}).observe(toc);
+  }
+  var list=document.getElementById('place-list');
+  if(!list)return;
+  var status=document.getElementById('near-status'),box=document.getElementById('map-box'),
+      credit=document.getElementById('map-credit'),cards=[].slice.call(list.children),
+      PREVIEW=window.HTDI_PREVIEW||null,map=null,me=null,meMarker=null;
+  function say(t){status.textContent=t;}
+  function credits(t){if(!credit)return;credit.hidden=false;if(credit.textContent.indexOf(t)<0)credit.textContent=(credit.textContent?credit.textContent+' ':'')+t;}
+  function miles(a,b,c,d){var R=3958.8,r=Math.PI/180,x=Math.sin((c-a)*r/2),y=Math.sin((d-b)*r/2),
+    h=x*x+Math.cos(a*r)*Math.cos(c*r)*y*y;return 2*R*Math.asin(Math.sqrt(h));}
+  function showMe(){
+    if(!me)return;
+    if(PREVIEW){var dot=document.getElementById('preview-you');if(dot)dot.removeAttribute('hidden');return;}
+    if(!map||!window.L)return;
+    if(meMarker)meMarker.remove();
+    meMarker=L.marker([me.lat,me.lon],{icon:L.divIcon({className:'map-you',html:'<span></span>',iconSize:[20,20],iconAnchor:[10,10]}),title:'You'}).addTo(map);
+    var b=JSON.parse(box.getAttribute('data-pins')).map(function(p){return [p.lat,p.lon];});b.push([me.lat,me.lon]);
+    map.fitBounds(b,{padding:[30,30],maxZoom:14});
+  }
+  function rank(lat,lon,label,origin){
+    me={lat:lat,lon:lon};
+    cards.forEach(function(li){
+      var d=li.querySelector('.place-dist'),a=li.querySelector('.place-actions a');
+      if(li.getAttribute('data-lat')){
+        var m=miles(lat,lon,+li.getAttribute('data-lat'),+li.getAttribute('data-lon'));li._m=m;
+        d.textContent=(m<10?m.toFixed(1):String(Math.round(m)))+' miles away in a straight line';
+      }else{li._m=Infinity;d.textContent='Not on the map, so no distance';}
+      d.hidden=false;
+      if(a)a.href=a.href.split('&origin=')[0]+'&origin='+encodeURIComponent(origin);
+    });
+    cards.slice().sort(function(x,y){return x._m-y._m;}).forEach(function(li){list.appendChild(li);});
+    say('Nearest first, measured from '+label+'. Directions now start there.');
+    showMe();
+  }
+  document.getElementById('near-loc').addEventListener('click',function(){
+    if(PREVIEW){rank(PREVIEW.lat,PREVIEW.lon,PREVIEW.label,PREVIEW.lat+','+PREVIEW.lon);return;}
+    if(!navigator.geolocation){say('This browser cannot share a location. Type your ZIP code instead.');return;}
+    say('Finding you...');
+    navigator.geolocation.getCurrentPosition(function(p){
+      rank(p.coords.latitude,p.coords.longitude,'your location',p.coords.latitude+','+p.coords.longitude);
+    },function(){say('Location is off or was not allowed. Type your ZIP code instead.');},{maximumAge:600000,timeout:10000});
+  });
+  document.getElementById('near-form').addEventListener('submit',function(ev){
+    ev.preventDefault();
+    var q=document.getElementById('near-q').value.replace(/\s+/g,' ').trim();
+    if(!q){say('Type a ZIP code or address first.');return;}
+    if(PREVIEW){say('The address search only works on the live site. Tap Use My Location to see a sample.');return;}
+    say('Looking that up...');
+    fetch('https://nominatim.openstreetmap.org/search?format=jsonv2&limit=1&countrycodes=us&q='+encodeURIComponent(q))
+      .then(function(r){return r.json();})
+      .then(function(j){
+        if(!j||!j.length){say('We could not find that. Try a ZIP code.');return;}
+        credits('Address search: OpenStreetMap contributors.');
+        rank(+j[0].lat,+j[0].lon,q,q);
+      })
+      .catch(function(){say('The address search is not answering. Try Use My Location.');});
+  });
+  var load=document.getElementById('map-load');
+  if(load)load.addEventListener('click',function(){
+    load.disabled=true;load.textContent='Loading the map...';
+    var css=document.createElement('link');css.rel='stylesheet';css.href='/static/vendor/leaflet/leaflet.css';document.head.appendChild(css);
+    var s=document.createElement('script');s.src='/static/vendor/leaflet/leaflet.js';
+    s.onload=function(){
+      box.innerHTML='';box.className+=' is-map';
+      map=L.map(box,{scrollWheelZoom:false,dragging:!L.Browser.mobile});  /* on phones one finger scrolls the page; two fingers move the map */
+      L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,
+        attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(map);
+      var b=[];
+      JSON.parse(box.getAttribute('data-pins')).forEach(function(p){
+        L.marker([p.lat,p.lon],{icon:L.divIcon({className:'map-pin',html:'<span>'+p.n+'</span>',iconSize:[32,32],iconAnchor:[16,16]}),title:p.name})
+          .addTo(map).on('click',function(){var li=document.getElementById('place-'+p.n);if(li)li.scrollIntoView({block:'center'});});
+        b.push([p.lat,p.lon]);
+      });
+      map.fitBounds(b,{padding:[30,30],maxZoom:14});
+      showMe();
+    };
+    s.onerror=function(){load.disabled=false;load.textContent='Show the Map';say('The map did not load. The list below still works.');};
+    document.head.appendChild(s);
+  });
+})();
+</script>
 <script>
 (function(){var s=document.getElementById('city-select');if(!s)return;s.addEventListener('change',function(){if(s.value)location.href=s.value;});})();
 </script>
